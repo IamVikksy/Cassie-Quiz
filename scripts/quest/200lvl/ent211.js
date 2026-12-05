@@ -1,309 +1,3306 @@
-// Initialize the global container if it doesn't exist yet
+// Initialize the global container if it does not exist yet
 window.CourseQuestions = window.CourseQuestions || {};
 
-// Assign this course's questions array directly
+// ENT 211: Entrepreneurship and Innovation — Compiled Question Bank (300 questions)
 window.CourseQuestions["ent211"] = [
-{ q: "You are launching a low-cost campus laundry service. Interviews show that students value predictable pickup times more than premium packaging, while competitors focus on expensive same-day delivery. Which business-model decision best reflects this insight?", o: ["Copy competitors’ premium same-day delivery", "Invest first in attractive packaging and a physical store", "Offer free service indefinitely to maximize adoption", "Promise reliable scheduled pickups and price affordably"], a: 3, h: "Think about what customers explicitly stated they care about most instead of blindly copying what competitors do." },
-  { q: "You are developing an app that connects surplus restaurant food with students. Your prototype attracts downloads, but few users complete purchases. What should you do next according to Lean Startup thinking?", o: ["Build every planned feature before collecting more feedback", "Measure the purchase barrier, revise the MVP, and test again", "Abandon the idea because downloads do not guarantee profitability", "Increase advertising immediately to compensate for low conversion"], a: 1, h: "Lean startup principles suggest looking at user data to see where people drop off rather than guessing or quitting." },
-  { q: "You are considering a reusable-water social enterprise for a low-income community. The venture earns revenue, creates local collection jobs, and reduces plastic waste. Which evaluation best reflects the appropriate measure of success?", o: ["Financial sustainability, social impact, and environmental improvement", "Number of beneficiaries alone, regardless of operating losses", "Revenue alone, because social benefits are separate from business performance", "Amount of publicity generated, regardless of measurable outcomes"], a: 0, h: "Consider how a true social enterprise has to balance making money with doing good for both people and the planet." },
-  { q: "You are formalizing a Nigerian fashion business that has growing sales, several employees, and plans to attract investors. Which legal structure is generally most suitable for separating business liabilities from the owner’s personal assets?", o: ["Incorporated trustee for a profit-making fashion venture", "Sole partnership with unlimited personal liability", "Informal business name with no registration", "Private company limited by shares"], a: 3, h: "Look for the standard corporate structure that provides a legal shield between corporate debts and personal assets." },
-  { q: "You manage a food-delivery operation and discover that orders are frequently late despite having enough delivery staff. Which first step best applies operations-management principles?", o: ["Map the process, identify the bottleneck, and test a targeted improvement", "Increase menu prices to offset customer dissatisfaction", "Advertise faster delivery before changing the operation", "Hire additional delivery staff immediately without analyzing the current process"], a: 0, h: "Operations management always starts by looking closely at where the workflow actually stalls instead of throwing random guesses at symptoms." },
-  { q: "You run a student-film platform whose free users generate valuable viewing data, while only a small percentage pay for advanced editing tools. Investors ask why the free tier is not a failure. Which explanation best identifies the model?", o: ["Franchise: users license an identical physical outlet", "Freemium: free basic access with paid premium features", "Direct sales: sales agents earn commissions on demonstrations", "Subscription: every user pays a recurring fee"], a: 1, h: "Think of business models where a basic version costs nothing to build scale, while the spicy advanced features cost money." },
-  { q: "You discover that campus vendors lose sales because customers cannot find reliable information about stock and prices. Before building a full marketplace, what should you do to test whether the opportunity is real?", o: ["Register a company and purchase large inventory immediately", "Interview users, examine alternatives, and test a simple MVP", "Focus on branding before validating customer behavior", "Assume demand exists because the problem sounds widespread"], a: 1, h: "Before spending real cash, go talk to people and test a lightweight prototype to see if the pain point is real." },
-  { q: "You are comparing two campus ventures. Venture X has strong technical skills but no repeat customers; Venture Y has modest technology but loyal users and dependable delivery. Which analysis is most defensible?", o: ["Rank both only by the originality of their initial ideas", "Evaluate the complete value proposition, customer response, operations, and finances", "Choose Venture Y because loyalty makes further analysis unnecessary", "Select Venture X because superior technology always guarantees a competitive advantage"], a: 1, h: "Don't get blinded by fancy tech or sheer loyalty alone; a holistic look at how the whole system runs is safer." },
-  { q: "You operate a small catering business and discover that cash is declining even though the income statement shows a profit. Which financial investigation should come first?", o: ["Assume the profit figure proves the business is financially healthy", "Buy equipment immediately to convert accounting profit into cash", "Increase reported revenue by recording expected future orders", "Examine cash flows, receivables, inventory, and short-term obligations"], a: 3, h: "Profit on paper doesn't pay the bills if the money is tied up elsewhere or hasn't actually landed in the account." },
-  { q: "You are designing a campus waste-collection enterprise. Students want convenience, recyclers need predictable supply, and the university requires measurable environmental results. Which business-model design best balances these interests?", o: ["Rapid expansion before testing collection reliability and unit economics", "Free collection funded only by uncertain donations", "Scheduled collection, recycler partnerships, user fees, and impact tracking", "High fees without considering student participation or recycling capacity"], a: 2, h: "Look for the option that checks every stakeholder's box—convenience, steady supply, and clear metrics." },
-  { q: "You are evaluating a campus tutoring platform. Students praise its social impact, but tutors leave because payments are delayed and operating costs exceed revenue. What should you prioritize before scaling?", o: ["Donations as the permanent substitute for earned revenue", "More publicity to compensate for persistent cash shortages", "More beneficiaries without changing the operating model", "Financial sustainability alongside measurable social impact"], a: 3, h: "Good vibes don't pay staff salaries; you need a model that keeps the lights on while doing good." },
-  { q: "You are launching a locally produced snack, but a competitor already sells a similar product successfully. Your research shows customers dislike the competitor’s inconvenient distribution. Which opportunity have you identified?", o: ["A need to invent an entirely unrelated product", "Evidence that copying the competitor’s full model is safest", "Proof that the product category has no viable demand", "A delivery and access gap within an existing market"], a: 3, h: "When someone else makes a product but makes it hard to buy, you aren't inventing a new product—you're fixing a logistical headache." },
-  { q: "You are managing a student creative agency. A client complains about missed deadlines, while team members blame one another and continue accepting new projects. Which operational response is most appropriate?", o: ["Define the workflow, assign responsibilities, set capacity limits, and monitor cycle time", "Accept more projects to increase revenue and motivate the team", "Replace the entire team before examining the process", "Prioritize marketing efforts to increase brand visibility and drive more incoming client revenue"], a: 0, h: "Chaos usually stems from lack of structured processes and biting off more than you can chew; look for operational control." },
-  { q: "You created a distinctive name and visual identity for a film-streaming venture. A rival begins using a confusingly similar name for related services. Which protection is most directly relevant?", o: ["Registering and enforcing a trademark", "Using copyright to protect every business idea", "Registering an industrial design for the service name", "Patenting the company’s customer database"], a: 0, h: "Think about the specific legal shield designed to protect brand names, logos, and distinct visual identities from impostors." },
-  { q: "You are choosing between two expansion proposals for a student-owned media business. One promises rapid growth but depends on unstable exchange rates and a single foreign supplier. How should you assess it responsibly?", o: ["Identify, evaluate, treat, and monitor the financial and supply risks", "Transfer every risk to employees without changing the business model", "Reject all expansion because entrepreneurial ventures must avoid uncertainty", "Accept it because higher potential returns eliminate the need for controls"], a: 0, h: "Hope is not a strategy; external vulnerabilities require active risk management rather than blind optimism." },
-  { q: "You are developing a low-cost solar study lamp for rural students. Field tests show strong demand, but users cannot afford the full price upfront. Which model best preserves access while supporting sustainability?", o: ["Selling only to wealthy urban customers", "Premium pricing to recover development costs quickly", "Pay-per-use or installment payments with maintenance support", "Free distribution without a replacement or revenue plan"], a: 2, h: "How do you make something accessible to people with limited immediate cash without giving it away as unsustainable charity?" },
-  { q: "You are leading a university innovation ecosystem. Several incubators, firms, government agencies, and researchers attend events, but they rarely share knowledge or coordinate projects. What intervention addresses the deeper weakness?", o: ["Create shared goals, communication channels, and collaborative governance", "Implement metrics that focus solely on the total number of events hosted", "Give one organization complete control over all innovation decisions", "Increase the number of participants without changing relationships"], a: 0, h: "Getting people into the same room means nothing if there are no connective tissues or incentives for actual teamwork." },
-  { q: "You are preparing a pitch for a campus film-production startup. Your team has an exciting concept, but interviews reveal that customers value fast delivery and predictable pricing more than advanced visual effects. How should you respond?", o: ["Reframe the value proposition around speed and price, then test an MVP", "Target investors before resolving the customer-value mismatch", "Preserve the original concept because creative ambition comes first", "Add more effects to justify a higher price"], a: 0, h: "If the market tells you they want something different from your artistic vision, you better pivot to what actually drives value." },
-  { q: "You are managing a growing online marketplace. A major supplier offers lower prices but demands exclusive access, while smaller suppliers provide resilience and product variety. Which decision best reflects strategic business-model thinking?", o: ["Reject all large suppliers to avoid every possible risk", "Compare cost savings with dependency risk, flexibility, and customer value", "Choose suppliers based only on personal relationships", "Accept exclusivity because the lowest supplier price always wins"], a: 1, h: "Putting all your eggs in one cheap basket has hidden dangers; weigh the short-term discount against long-term lock-in." },
-  { q: "You are reviewing an entrepreneur’s idea for a platform connecting unemployed graduates with short-term creative work. The idea is attractive, but the founder has not defined who pays, how workers are verified, or how matching occurs. What is the most important next step?", o: ["Assume social impact serves as sufficient proof of the business model's viability", "Clarify the customer segments, value proposition, key activities, and revenue streams", "Launch nationwide advertising before defining the operating model", "Seek a patent for the general concept of online matching"], a: 1, h: "Before you launch anything, you need to map out the basic fundamentals of how the engine actually makes sense and runs." },
-  { q: "A campus filmmaker has a creative idea, but interviews reveal no urgent customer need and no realistic payment method. What most clearly separates an idea from an opportunity?", o: ["Social enthusiasm, regardless of financial feasibility", "Validated need, feasible value creation, and a viable path to capture value", "Originality alone, regardless of customer demand", "High technical complexity and advanced innovation, regardless of user benefit"], a: 1, h: "A cool thought in your head is just an idea; it only becomes a true business opportunity when someone actually needs it and can pay for it." },
-  { q: "A startup’s sales are rising, but customers increasingly complain about defects and refunds. Which decision best reflects responsible innovation management?", o: ["Reduce testing because defects are an unavoidable cost of innovation", "Raise prices to compensate for returns without changing production", "Accelerate promotion to capture market share and outpace operational issues", "Slow expansion, diagnose quality failures, and improve the process before scaling"], a: 3, h: "Throwing more fuel on a burning engine just makes a bigger fire; fix your quality before trying to conquer the whole market." },
-  { q: "A university wants an innovation ecosystem that produces lasting impact rather than isolated competitions. Which design principle is most important?", o: ["Repeated collaboration among academia, industry, government, and society", "More ideas without systems for validation, implementation, or learning", "One-time funding contests judged only by pitch performance", "Centralized decision-making with minimal external participation"], a: 0, h: "Think about the triple helix or quadruple helix model—real ecosystems require ongoing interaction between multiple societal sectors." },
-  { q: "A social enterprise must choose between serving many people briefly or serving fewer people with measurable, lasting improvement. Which judgment best reflects the triple-bottom-line approach?", o: ["Prioritize profit because social goals are secondary after launch", "Compare depth of impact, environmental effects, and financial sustainability", "Prioritize publicity because reputation is the main impact indicator", "Maximize beneficiary numbers even if outcomes cannot be verified"], a: 1, h: "A balanced sustainable approach weighs depth, planet, and profit instead of chasing empty vanity metrics." },
-  { q: "A Nigerian startup has registered with the CAC but sells regulated health products without sector approval and keeps incomplete records. What is the deepest legal and managerial lesson?", o: ["CAC registration automatically authorizes every product category", "Informal records are sufficient while a business remains small", "Business registration does not replace sector compliance and proper record-keeping", "Regulatory compliance is only necessary once a company seeks foreign investment"], a: 2, h: "Getting corporate affairs registration doesn't give you a free pass to ignore industry-specific regulators like NAFDAC or keep messy books." },
-  { q: "A student marketplace has many users but loses money on every transaction. Investors suggest rapid expansion to gain scale. What should the founders examine first?", o: ["Unit economics and whether scale can eventually improve contribution margins", "Expansion speed as the primary measure of business viability", "Brand awareness as a substitute for a sustainable revenue model", "User growth as proof that profitability will automatically follow"], a: 0, h: "If you lose money on every single sale, selling a million more just means going broke faster unless your unit economics fix themselves." },
-  { q: "A social enterprise distributes free water filters but cannot maintain them after installation. Communities become dependent on repeated donations. Which redesign best addresses the underlying problem?", o: ["Replace the social mission with a premium product for wealthy customers", "Increase donation frequency while keeping communities outside of operational decisions", "Combine affordable revenue, local maintenance capacity, and measurable health outcomes", "Measure success mainly by the number of filters distributed"], a: 2, h: "Handouts create dependency; true long-term solutions bake local ownership and maintenance into the model." },
-  { q: "A university innovation hub has excellent facilities but repeatedly funds projects with impressive presentations and weak implementation. Which change would most improve its selection process?", o: ["Fund the largest number of ideas to avoid responsibility for difficult choices", "Rank projects by presentation quality because communication predicts success", "Select the most technically sophisticated proposal in every funding round", "Assess evidence of need, feasibility, execution capability, and measurable impact"], a: 3, h: "A smooth talker with a slick slide deck can fool judges, but you need to evaluate whether they can actually execute." },
-  { q: "A creative startup’s founders disagree about whether to protect an unreleased product concept through secrecy or public disclosure. What is the most strategically sound initial approach?", o: ["Identify the relevant IP, assess registration requirements, and use confidentiality controls", "Publicize the concept immediately because ideas cannot be protected", "Keep every business detail secret indefinitely, including from essential partners", "File for patent protection immediately, regardless of whether the concept meets novelty requirements"], a: 0, h: "Before shouting your secret from the rooftops or locking it in a vault, figure out what kind of intellectual property protection actually fits." },
-  { q: "A campus delivery venture faces rising fuel costs, unreliable suppliers, and changing student demand. Which response best demonstrates entrepreneurial risk management?", o: ["Transfer responsibility to delivery workers without changing the venture’s controls", "Avoid all uncertainty by stopping operations until market conditions stabilize", "Accept every risk because uncertainty is inseparable from entrepreneurship", "Map exposures, prioritize risks, diversify where useful, and monitor residual risk"], a: 3, h: "Professional risk management isn't about hiding under a desk or blindly hoping; it's about systematically mapping and mitigating threats." },
-  { q: "A student media startup has strong audience growth but relies on unpaid contributors, inconsistent quality, and borrowed equipment. Which diagnosis best distinguishes traction from a sustainable business?", o: ["Prioritize mission-driven growth over rigorous financial and operational analysis", "Treat audience growth as proof that the model is already sustainable", "Solve quality problems only after reaching national scale", "Validate unit economics, operational capacity, and a repeatable value-delivery system"], a: 3, h: "Having a lot of eyeballs on your content doesn't pay the rent if your underlying operations and economics are held together by sticky tape." },
-  { q: "A university incubator wants to use AI to rank early-stage ventures. Some projects have limited data but may address underserved communities. What is the most responsible role for AI in the selection process?", o: ["Let the algorithm decide because data-based rankings are automatically neutral", "Replace qualitative evaluation because social impact cannot be measured reliably", "Exclude projects with limited historical data to improve predictive accuracy", "Use AI as decision support alongside transparent human judgment and inclusion criteria"], a: 3, h: "Algorithms can assist and crunch data, but human context and empathy are required to avoid blind spots." },
-  { q: "A filmmaker sells a low-cost subscription service. Customers join during promotions but cancel after one month because new content is irregular. Which problem is most fundamental?", o: ["Promotional activity should stop because acquisition is the only problem", "The subscription price is necessarily too low to support customer loyalty", "Customers should be required to remain subscribed for a longer period", "The value-delivery system fails to sustain engagement and customer lifetime value"], a: 3, h: "If people leave as fast as they sign up, your leaky bucket is a value-delivery problem, not just an acquisition problem." },
-  { q: "A cooperative of student photographers shares equipment and profits equally, but decisions are slow and members contribute unevenly. Which intervention best protects the cooperative model while improving performance?", o: ["Clarify member roles, contribution rules, decision rights, and shared accountability", "Distribute equal profits regardless of effort to preserve complete equality", "Replace shared ownership with one founder’s control to maximize speed", "Remove formal rules because cooperation depends on personal trust"], a: 0, h: "Shared ownership doesn't mean zero structure; you need clear rules of engagement so free-riders don't sink the ship." },
-  { q: "A social enterprise must choose between a grant-funded pilot and an investor-funded expansion. The pilot has uncertain demand but could reveal whether the model works. What is the strongest strategic choice?", o: ["Accept expansion capital immediately because scale creates validation", "Avoid all external funding to ensure the enterprise remains entirely self-sustaining through revenue", "Use the grant to expand broadly before measuring outcomes or operating capacity", "Use staged funding: validate the model first, then seek growth capital if evidence supports it"], a: 3, h: "De-risk your assumptions with smaller pilot funds before pouring massive growth capital into an unproven engine." },
-  { q: "A startup discovers that its “sustainable” packaging reduces plastic but requires imported materials, raises prices, and excludes low-income customers. What is the most rigorous entrepreneurial response?", o: ["Maintain the packaging since the environmental benefit alone proves sustainability", "Reassess the whole value system across environmental, social, and financial effects", "Remove the social mission because affordability conflicts with sustainability", "Measure success only through the quantity of plastic eliminated"], a: 1, h: "True sustainability isn't just about one green metric while ignoring social exclusion and economic strain." },
-  { q: "A university innovation hub has excellent facilities but weak participation from firms, students, government, and communities. What is the deepest explanation for its underperformance?", o: ["Government ownership alone guarantees ecosystem effectiveness", "Infrastructure without active relationships does not create an innovation ecosystem", "Stronger branding can substitute for stakeholder interaction", "Increasing the number of physical facilities will automatically generate collaboration"], a: 1, h: "You can build the flashiest glass building on campus, but without active human networks, it's just an expensive ghost town." },
-  { q: "A founder repeatedly improves a product based on enthusiastic comments from friends, yet independent users do not pay for it. Which reasoning error is most evident?", o: ["Assuming innovation requires a patent before market testing", "Believing that a larger advertising budget will prove product-market fit", "Confusing positive opinions with validated willingness to pay", "Treating customer feedback as irrelevant to product development"], a: 2, h: "Friends will always clap for your hustle and say nice things, but compliments don't count as cash in the bank." },
-  { q: "A Nigerian enterprise operates profitably but ignores tax filings, employee obligations, and required sector permits. Its owner argues that social impact justifies non-compliance. What principle best challenges this reasoning?", o: ["Profitability compensates for failure to meet regulatory requirements", "Social enterprises are exempt from ordinary business regulation", "Informal compliance is acceptable if the social value created is sufficiently high", "Social purpose does not remove legal, ethical, and governance responsibilities"], a: 3, h: "Doing good work in the community doesn't grant you immunity from tax laws and statutory obligations." },
-  { q: "An entrepreneur must choose between preserving a failing original plan and changing direction after evidence shows that customers value a different outcome. Which decision best reflects entrepreneurial learning?", o: ["Preserve the mission while pivoting the model toward validated customer value", "Follow customer requests without testing whether the revised model is viable", "Abandon the venture because the original assumption was wrong", "Preserve the plan unchanged to demonstrate commitment"], a: 0, h: "Stubbornly sticking to a broken plan is how ventures die; adapt your tactical model while staying true to your core mission." },
-  { q: "As a Film and Multimedia student, how can writing for the media most strategically strengthen an entrepreneurial film venture?", o: ["Prioritize poetic language even when it obscures the audience’s problem and desired outcome", "Translate audience insight into clear, platform-specific stories that create and communicate value", "Treat one script as universally suitable for every platform, audience, and communication context", "Separate storytelling from business design because commercial value is created only through distribution"], a: 1, h: "Media writing creates business value when it translates deep audience insights into tailored, compelling narratives that hit home across different channels." },
-  { q: "A student filmmaker wants to create a social enterprise documenting neglected community histories. How should the venture reconcile artistic integrity, social mission, and financial survival?", o: ["Design a model where ethical storytelling, community participation, measurable impact, and earned revenue reinforce one another", "Prioritize audience engagement and reach, even if it requires compromising community consent or using exploitative representations", "Depend on grants so that financial considerations never influence creative or social decisions", "Treat commercial success as evidence that the social mission has been achieved"], a: 0, h: "A sustainable creative social enterprise makes sure that art, ethics, community voice, and financial sustainability feed into each other." },
-  { q: "A short-film platform has strong creative content but cannot retain users. Which diagnosis best reflects business-model analysis rather than artistic judgment alone?", o: ["Replace the subscription model automatically because cancellation proves subscriptions are unsuitable", "Assume retention depends only on improving cinematography and visual effects", "Examine whether the value proposition, customer relationship, channel, and revenue logic produce sustained engagement", "Increase content volume without testing why users leave or what they value"], a: 2, h: "Don't just blame the camera work when retention drops; analyze the whole architecture of how you build relationships and deliver recurring value." },
-  { q: "A film startup receives an opportunity to use generative AI in production. What decision best demonstrates responsible innovation?", o: ["Reject the tool entirely to ensure that human creativity and artificial intelligence never coexist in production", "Evaluate desirability, technical feasibility, commercial viability, authorship, bias, and stakeholder consent", "Adopt the tool immediately because technological novelty creates innovation by itself", "Use AI only to reduce labour costs, regardless of quality, rights, or social consequences"], a: 1, h: "Responsible tech adoption requires looking beyond hype to balance market feasibility, creative ethics, bias, and rights." },
-  { q: "A student film collective has talented members but repeatedly misses deadlines and disputes revenue distribution. Which entrepreneurial intervention addresses the underlying governance problem?", o: ["Divide revenue equally without linking rewards to responsibilities or agreed contributions", "Focus on external promotion first, assuming visibility will resolve internal coordination failures", "Allow the most talented filmmaker to make all decisions to eliminate disagreement", "Establish shared vision, defined roles, decision rights, transparent finances, and review mechanisms"], a: 3, h: "Internal teamwork collapses without clear governance rules covering who does what, how decisions get made, and how profits are split." },
-  { q: "As a Film and Multimedia student, how can you use writing for the media to turn a creative concept into an entrepreneurial opportunity?", o: ["Maintain a consistent message across platforms, as high-quality content resonates universally with audiences.", "Treat strong artistic expression as sufficient evidence of market demand", "Align audience insight, narrative form, platform, value proposition, and measurable response", "Separate storytelling from business design until after production is completed"], a: 2, h: "Turning a raw script idea into a real market opportunity requires matching the story form and medium directly to audience demand." },
-  { q: "A documentary project gives a marginalized community visibility but also exposes participants to stigma and unwanted public attention. Which principle should guide the filmmaker’s entrepreneurial and creative decisions?", o: ["Treat positive audience reactions as proof that the representation was ethical", "Balance narrative purpose with informed consent, dignity, risk, and community agency", "Assume public interest automatically overrides individual consent", "Prioritize realism because ethical concerns weaken documentary authenticity"], a: 1, h: "Ethical filmmaking keeps participant safety, informed consent, and dignity above dramatic storytelling or cheap audience exposure." },
-  { q: "A film startup has several possible audiences: festivals, schools, streaming viewers, and advocacy organizations. Its limited resources prevent it from serving all of them equally. What is the most rigorous strategic approach?", o: ["Target the largest population without assessing willingness to pay or distribution access", "Address every audience simultaneously to avoid limiting the project’s potential", "Let the production team define the target audience after the film is completed", "Select a priority segment, test its needs, and adapt the offering and channel accordingly"], a: 3, h: "When resources are tight, zero in on your primary customer niche first, test what they actually care about, and expand later." },
-  { q: "A student film collective receives funding from a sponsor whose values conflict with the film’s social message. What should the team analyze before accepting the funding?", o: ["Funding size alone, because larger capital always increases creative freedom", "Immediate production needs alone, because ethical concerns can be handled later", "Potential publicity benefits, as controversy can be leveraged to guarantee increased audience attention", "Mission alignment, editorial independence, stakeholder effects, obligations, and long-term sustainability"], a: 3, h: "Taking cash from a conflicted sponsor can kill your credibility; evaluate whether the check is worth compromising your core mission." },
-  { q: "A multimedia venture publishes compelling stories but cannot explain how its activities create, deliver, or capture value. What conceptual weakness does this reveal?", o: ["A compelling story automatically functions as a complete business model", "Strong communication has not yet been translated into a coherent business model", "Revenue planning is unnecessary when the venture has cultural or social value", "Business-model analysis applies only to physical products, not creative enterprises"], a: 1, h: "Telling great stories is only half the battle; you still need a structural vehicle to sustain the operation financially." },
-  { q: "As a Film and Multimedia student, how can writing for the media become a form of entrepreneurial value creation rather than merely a production skill?", o: ["Convert audience insight into ethically persuasive stories, platform-fit formats, and measurable value", "Treat polished language as sufficient evidence of audience demand", "Separate writing from monetization because commercial value begins only after distribution", "Use one message unchanged across all media because consistency eliminates strategic uncertainty"], a: 0, h: "Writing moves from a simple execution skill to business value creation when it directly aligns storytelling with strategic audience response." },
-  { q: "A filmmaker documents a community whose members disagree about how they should be represented. What approach best combines creative authorship with responsible enterprise?", o: ["Allow the director’s artistic vision to override disagreement for narrative coherence", "Treat representation as negotiated stewardship involving consent, voice, risk, and accountability", "Let majority audience preference determine which community perspective is legitimate", "Avoid community participation entirely to preserve documentary objectivity"], a: 1, h: "Responsible documentary management treats vulnerable subjects as active partners in stewardship, not just passive story material." },
-  { q: "A multimedia startup receives impressive engagement metrics, but its content reinforces stereotypes that attract attention. What should critical evaluation examine first?", o: ["Whether social consequences are irrelevant if advertisers continue to pay", "Whether controversy should be intensified because it reliably increases reach", "Whether higher engagement automatically proves the communication strategy is successful", "Whether attention is creating ethical, social, and sustainable value rather than harmful visibility"], a: 3, h: "Viral attention generated through harmful outrage or cheap stereotypes isn't positive value creation—it's toxic exposure." },
-  { q: "A student film platform wants to serve both free viewers and professional subscribers. Which business-model question is most analytically important?", o: ["Whether all users should receive identical features to ensure perceived fairness across the platform", "Whether free access eliminates the need to understand customer willingness to pay", "Whether premium pricing alone can transform ordinary content into superior value", "How each segment receives distinct value and how the platform captures sustainable revenue from it"], a: 3, h: "Multi-tiered platforms must clearly define what basic users get for free versus what paying members receive to justify their subscription." },
-  { q: "A film collective has a powerful mission but repeatedly changes projects whenever sponsors offer funding. What does this reveal about its entrepreneurial challenge?", o: ["Mission drift is acceptable whenever funding increases production quality", "Sponsor influence is always beneficial because external funding improves strategic clarity", "A stronger logo and promotional campaign will resolve the underlying governance problem", "Its value proposition and governance are insufficiently protected against mission drift"], a: 3, h: "Chasing external money wherever it blows leads to mission drift if your core governance doesn't protect your original direction." },
-  { q: "As a Film and Multimedia student, how can writing for the media create value across film, social media, and streaming platforms?", o: ["Adapt one core meaning to each platform’s audience, format, and communication logic", "Measure success only by immediate views and shares", "Reuse identical wording everywhere to preserve message consistency", "Prioritize visual effects because writing has limited value in multimedia"], a: 0, h: "Cross-platform storytelling works best when you keep the main message intact while tailoring the format to how each platform consumes content." },
-  { q: "A documentary team wants to tell a powerful story about a vulnerable community. Which ethical tension requires the deepest consideration?", o: ["Treating filmmaker neutrality as possible once filming begins", "Assuming public interest automatically overrides participant privacy", "Balancing narrative authority with consent, dignity, truth, and community agency", "Allowing emotional impact to justify any editing decision"], a: 2, h: "Filmmakers must constantly balance their artistic authority against respect for the truth, community voice, and participant consent." },
-  { q: "A student film project attracts large audiences but receives no sustainable income. What critical question should the team ask?", o: ["Whether attention is being converted into a viable value-capture mechanism", "Whether social impact makes revenue design unnecessary", "Whether production quality alone determines financial sustainability", "Whether larger audiences will automatically produce profitability later"], a: 0, h: "Huge traffic is useless for venture survival if you don't have a mechanism built in to capture a portion of that value as revenue." },
-  { q: "A film collective disagrees about whether to accept a sponsor whose funding may influence editorial choices. Which analysis is most appropriate?", o: ["Prioritize the sponsor’s public popularity over the specific terms of the funding agreement", "Reject all sponsorship because commercial partnerships inherently corrupt art", "Accept the funding because financial support always expands creative freedom", "Examine mission alignment, power, independence, obligations, and long-term consequences"], a: 3, h: "Evaluating sponsorships requires weighing creative independence and long-term reputation against short-term capital needs." },
-  { q: "A multimedia entrepreneur discovers that audiences interpret the same story differently across cultural contexts. What should this insight change?", o: ["The belief that audience disagreement indicates communication failure alone", "The assumption that one universal interpretation is strategically efficient", "The decision to avoid cultural specificity in order to reach everyone", "The research, framing, language, distribution, and feedback process"], a: 3, h: "Cultural variance isn't a glitch; it means you need to adjust how you research, frame, translate, and distribute content for different regions." },
-  { q: "Why is a business model better understood as a system rather than merely a revenue plan?", o: ["It links value creation, delivery, and capture across interdependent activities", "It describes only the price charged to customers", "It replaces strategy by specifying the firm’s long-term destination", "It is equivalent to a detailed implementation schedule"], a: 0, h: "Think beyond just billing people; a real model connects how you build, give, and take value as an entire machine." },
-  { q: "In Christensen’s disruptive innovation theory, why might an incumbent ignore an emerging entrant initially?", o: ["The incumbent ignores it because disruption requires no business-model change", "The entrant begins with simpler performance and lower margins in an unattractive segment", "The entrant succeeds mainly by offering more sophisticated features at a higher price", "The entrant immediately serves the incumbent’s most profitable customers"], a: 1, h: "Big companies usually scoff at cheap, low-margin stuff until it creeps up and eats their lunch." },
-  { q: "Why is business-model innovation distinct from ordinary product improvement?", o: ["It is limited to redesigning logos and promotional messages", "It occurs only when a firm invents entirely new technology", "It concerns only making an existing product technically superior", "It changes how multiple elements of who, what, how, or why are configured"], a: 3, h: "It's not just tweaking the product; it's redesigning the whole architectural recipe of how the business operates." },
-  { q: "Why can a social enterprise not be evaluated solely by its financial surplus?", o: ["Its primary purpose combines financial sustainability with measurable social or environmental value", "Its impact is assumed whenever it operates as a registered nonprofit", "Its success is measured exclusively by the total number of individuals or communities it manages to reach", "Its revenues and costs are irrelevant because its mission replaces business discipline"], a: 0, h: "Making money is great, but if you're a social enterprise, you also have a dual mission for people or the planet." },
-  { q: "Why does the Build–Measure–Learn cycle reduce entrepreneurial uncertainty more effectively than extensive initial planning alone?", o: ["It prioritizes completing the original plan over changing the business model", "It eliminates uncertainty before the first product is released", "It treats customer feedback as a secondary concern until the product is fully commercialized", "It tests critical assumptions through small experiments and uses evidence for iteration"], a: 3, h: "Guessing inside a conference room for months beats running real, fast reality checks with actual users." },
-  { q: "Why does a business model need to connect value creation, delivery, and capture?", o: ["To replace operational process design", "To show only how products are promoted", "To provide a detailed profile of the founder’s unique leadership style and personal traits", "To explain how the venture converts a customer problem into sustainable economic value"], a: 3, h: "It’s the triad of solving a headache, getting it to the user, and actually staying in business by getting paid." },
-  { q: "What distinguishes an opportunity-driven entrepreneur from a necessity entrepreneur?", o: ["Deliberately pursuing an identified or created opportunity", "Operating exclusively within an established corporation", "Starting only after losing paid employment", "Prioritizing lifestyle flexibility over market opportunity"], a: 0, h: "Are you jumping because you had no choice, or because you spotted a sweet gap and ran for it?" },
-  { q: "Why can disruptive innovation initially appear inferior to incumbent offerings?", o: ["It demands premium pricing to offset the high costs of radical research and development", "It immediately satisfies the incumbent’s most demanding customers", "It always begins with the industry’s most advanced technology", "It targets overlooked customers with simpler, cheaper, and more accessible performance"], a: 3, h: "Disrupters usually start basic and cheap, appealing to people big players ignore." },
-  { q: "Why is an MVP valuable in a Lean Startup process?", o: ["It represents the final product with every planned feature", "It eliminates the need for customer research after launch", "It tests the riskiest assumptions with minimal resources before full-scale commitment", "It serves as a rigid blueprint that prevents any future modification of the original idea"], a: 2, h: "Don't build the whole rocket ship before checking if it even floats; test the core risk cheap and fast." },
-  { q: "Why is the triple bottom line especially important for evaluating a social enterprise?", o: ["It measures success primarily through charitable donations received", "It treats environmental outcomes as unrelated to business operations", "It assesses people, planet, and profit as interconnected performance dimensions", "It replaces financial sustainability with beneficiary totals"], a: 2, h: "Three pillars—social, environmental, and financial—hold up the whole operation." },
-  { q: "Why is an entrepreneur’s willingness to take calculated risks theoretically different from gambling?", o: ["It eliminates uncertainty through complete prior knowledge", "It guarantees profit whenever the opportunity is innovative", "It combines uncertainty with information, evaluation, and deliberate control", "It involves accepting risk without any assessment of potential outcomes"], a: 2, h: "Vegas is about blind luck, but entrepreneurship involves studying the odds and pulling tactical levers." },
-  { q: "How does Schumpeter’s concept of creative destruction explain entrepreneurship’s contribution to economic development?", o: ["New combinations displace existing structures while creating new products, markets, and organizations", "Innovation benefits the economy only when it maintains the stability of existing market structures", "Entrepreneurs preserve established industries by avoiding disruptive changes", "Economic growth occurs mainly when firms minimize innovation and competition"], a: 0, h: "Old things die so fresh, better innovations can rise from the ashes." },
-  { q: "Why can an ecosystem with many actors still fail to produce innovation?", o: ["Participation without coordination, knowledge exchange, and complementary action creates weak ecosystem connectivity", "A high density of actors inherently triggers intense competition that stifles the potential for meaningful collaboration", "Innovation ecosystems fail whenever they contain more than one central institution", "Physical infrastructure alone guarantees knowledge transfer and venture creation"], a: 0, h: "Having lots of people in the same room means zip if nobody is actually collaborating or sharing notes." },
-  { q: "What is the theoretical distinction between creativity and innovation in entrepreneurship?", o: ["Creativity and innovation are interchangeable terms for invention", "Creativity generates novel possibilities; innovation implements them to create usable value", "Creativity requires market adoption; innovation requires no practical application", "Creativity is commercial implementation; innovation is imaginative speculation"], a: 1, h: "Having a brilliant dream is creativity; actually building it so it works in the real world is innovation." },
-  { q: "Why should opportunity evaluation examine both market attractiveness and the entrepreneur’s strategic fit?", o: ["A promising market may still fail if the venture lacks relevant capabilities, resources, or alignment", "Strategic fit matters only after the business has achieved profitability", "Market size is secondary to the technical skills and specialized expertise possessed by the entrepreneur", "Personal passion guarantees the ability to compete in any attractive market"], a: 0, h: "A gold mine is useless if you don't have the tools or skills to dig the gold out." },
-  { q: "Why is the Business Model Canvas analytically useful beyond listing business activities?", o: ["It serves as a comprehensive and detailed financial statement for the entire enterprise", "It focuses only on internal resources and operations", "It replaces market validation with a visual summary", "It exposes interdependencies among value, customers, resources, costs, and revenues"], a: 3, h: "It maps how all the moving parts talk to and affect each other on a single page." },
-  { q: "Why can a firm’s strong internal capability become a weakness under changing environmental conditions?", o: ["Internal strengths remain advantageous regardless of environmental change", "A capability is a weakness whenever it requires investment", "External threats and market shifts primarily impact newly established businesses and small startups", "Capabilities create advantage only when aligned with external opportunities and customer needs"], a: 3, h: "Being the master of a dying art won't save you when the world changes its tune." },
-  { q: "What is the central theoretical difference between a business strategy and a business model?", o: ["Strategy is limited to promotion; the model is limited to production", "Strategy describes daily tasks; the model sets long-term organizational goals", "Strategy defines competitive direction; the model explains the value-creation mechanism", "Strategy tracks past financial results; the model predicts future tax liabilities"], a: 2, h: "Strategy is your game plan against rivals; the model is how the whole money-making machine operates." },
-  { q: "Why does customer service have strategic value beyond resolving individual complaints?", o: ["It is an operational cost with no effect on future revenue", "It matters only when product quality is already perfect", "It influences retention, lifetime value, reputation, referrals, and competitive differentiation", "It functions primarily as a mechanism to reduce the necessity for extensive market research and testing"], a: 2, h: "Keeping a customer happy isn't just about fixing a bug; it's the engine of long-term loyalty and word-of-mouth gold." },
-  { q: "Why is a business opportunity stronger than an untested entrepreneurial idea?", o: ["It is more original, regardless of customer willingness to pay", "It is defined by technical complexity rather than market relevance", "It requires substantial capital before its feasibility can be assessed", "It combines a validated need with feasible value delivery and value capture"], a: 3, h: "Ideas are cheap fantasies; opportunities have real proof that people want it and can pay for it." },
-  { q: "A Nigerian creative startup has grown from a student film collective into a registered company. It now receives income from streaming licenses, sponsorships, and production services, but its founders mix personal and business funds, miss tax deadlines, and cannot explain whether each project is profitable. What integrated action should management take first?", o: ["Separate accounts, maintain reliable records, prepare statements, and establish tax-compliance controls", "Reorganize the company as a non-profit entity to bypass standard tax obligations and financial reporting rules", "Measure success only through audience growth and social-media engagement", "Seek more sponsorship before correcting financial and compliance weaknesses"], a: 0, h: "Mixing your personal money with business funds and ignoring taxes is a fast track to disaster; you need clean books and proper accounts first." },
-  { q: "A university wants to establish an innovation ecosystem for film, animation, and digital media. It has studios and lecturers, but students, industry partners, government agencies, and communities rarely collaborate. Which design is most likely to create a functioning ecosystem?", o: ["Expand physical facilities while maintaining informal governance and existing social relationships", "Define a coordinating entity, shared objectives, collaboration mechanisms, and measurable indicators", "Organize isolated pitch competitions without long-term incubation or follow-up", "Give the university exclusive control over all projects and intellectual property"], a: 1, h: "Fancy buildings don't build ecosystems; structured coordination, shared goals, and real collaboration do." },
-  { q: "A documentary venture plans to distribute a film about displaced families. The team expects strong international demand, but participants fear retaliation, some footage was recorded without clear consent, and a sponsor wants final editorial approval. What should the founders do before commercialization?", o: ["Reassess consent, participant risk, editorial independence, rights, and the venture’s ethical value proposition", "Release the film quickly because international demand makes the opportunity commercially valid", "Eliminate all community perspectives to mitigate potential legal risks and reputational complications", "Allow the sponsor editorial control because funding overrides concerns about independence"], a: 0, h: "Never sacrifice participant safety, ethics, and editorial independence just because an international audience is waiting." },
-  { q: "A campus streaming platform has thousands of free users, but its premium conversion rate is low. Interviews reveal that students value access to local films, while professional creators value analytics, licensing tools, and reliable payments. Which redesign best applies customer segmentation and business-model thinking?", o: ["Offer distinct value propositions and pricing for viewers and professional creators", "Provide identical premium features to all users to minimize segment complexity", "Charge viewers more because free users are not valuable customers", "Focus on creator analytics and abandon the audience segment"], a: 0, h: "Different customer groups want different things; segment your offering so each group gets tailored value." },
-  { q: "A film-production enterprise is considering a large loan to purchase equipment. Its forecasts assume stable exchange rates, full equipment utilization, immediate customer payments, and no production delays. Which evaluation best reflects responsible financial and risk management?", o: ["Replace cash-flow analysis with projected revenue and audience estimates", "Stress-test assumptions, assess cash flow and repayment capacity, and define risk controls", "Approve the loan because ownership of equipment automatically creates profitability", "Borrow the maximum available amount before competitors acquire similar equipment"], a: 1, h: "Unrealistic assumptions will break you; always stress-test your cash flow against unexpected delays or currency shifts." },
-  { q: "A Nigerian animation studio has grown through freelance contracts but now wants recurring revenue, stronger intellectual-property ownership, and predictable production planning. Its founders are considering selling one-off projects, licensing original characters, launching a subscription library, or franchising branded learning centres. Which strategic analysis best supports the decision?", o: ["Choose the model with the highest possible price per transaction", "Adopt subscriptions because recurring revenue eliminates production and retention risks", "Compare customer value, ownership, scalability, cash-flow timing, capabilities, and legal implications", "Prioritize franchising as it provides an immediate mechanism for protecting the studio's creative rights"], a: 2, h: "Evaluate the whole picture—scalability, ownership, cash flow, and team capabilities—before locking into a new revenue model." },
-  { q: "A community film initiative receives a grant to train unemployed youths in cinematography. After six months, it reports the number of workshops held and participants registered, but cannot show whether trainees gained jobs, income, skills, or continued access to equipment. Which evaluation improvement is most appropriate?", o: ["Measure only the number of films produced because quality and livelihoods are subjective", "Distinguish inputs, activities, outputs, outcomes, and longer-term social impact", "Treat participant registration as proof of successful employment impact", "Replace impact measurement with testimonials from the project’s sponsors"], a: 1, h: "Counting workshop attendees isn't the same as proving real, long-term impact on their livelihoods and skills." },
-  { q: "A student-owned post-production company is profitable on paper but frequently cannot pay editors on time. Clients often delay payment, the company holds expensive unused equipment, and founders use project deposits for personal expenses. What diagnosis and response are most appropriate?", o: ["Eliminate bookkeeping because the income statement already shows profitability", "Purchase more equipment to signal growth and attract larger clients", "Analyze operating cash flow, receivables, asset utilization, and financial controls", "Increase reported profit by recording unpaid client invoices as available cash"], a: 2, h: "Profit on paper doesn't pay salaries if cash is locked up in unpaid invoices or misused deposits; check your liquidity." },
-  { q: "A media startup’s founder hires friends for key roles despite their limited skills. Deadlines are missed, responsibilities overlap, and employees hesitate to challenge the founder. Which organizational change best supports a vision-centric enterprise?", o: ["Retain all friends because personal loyalty is more important than technical competence", "Centralize every decision with the founder to prevent conflicting ideas", "Reward employees equally regardless of contribution to preserve team harmony", "Define competence-based roles, shared goals, accountability, feedback, and decision rights"], a: 3, h: "Friendship doesn't substitute for competence; professional ventures need clear roles, accountability, and merit." },
-  { q: "A Nigerian streaming startup plans to use music, film clips, logos, and photographs sourced online. The founders believe that publicly accessible material is free to use commercially. What should they do before launching the platform?", o: ["Use the material freely because online publication transfers ownership to the public", "Identify rights holders, obtain permissions or licenses, and document permitted uses", "Rely on attribution alone because credit always replaces copyright permission", "Register the startup’s trademark and assume this protects all third-party content"], a: 1, h: "Just because it's online doesn't mean it's free to steal; always check copyrights and secure proper licenses." },
-  { q: "You are hiring a producer for a major film company. A project has strong audience interest but no clear revenue path. What should the candidate investigate before approving production?", o: ["Creative originality alone", "Customer segment, value proposition, channels, costs, and revenue streams", "The total size of the target audience and current market trends", "Sponsor interest without financial analysis"], a: 1, h: "Buzz and hype won't pay production bills; you need a solid business model mapping out costs and revenue." },
-  { q: "You are interviewing a production manager whose team repeatedly misses delivery dates. Which response best demonstrates operations-management competence?", o: ["Demand longer working hours without process analysis", "Map the workflow, identify bottlenecks, assign responsibilities, and track cycle time", "Replace staff without reviewing the operating system", "Scale up marketing efforts to drive demand before addressing the production delays"], a: 1, h: "Don't just crack the whip for overtime; map out where the process is choking and fix the operational bottleneck." },
-  { q: "A film company wants to release a documentary featuring vulnerable participants. What should its executive producer require before distribution?", o: ["Audience popularity as a substitute for participant consent", "Sponsor approval and financial backing as the primary ethical safeguard", "Informed consent, rights clearance, risk assessment, and editorial safeguards", "Verbal approval from the lead actor only"], a: 2, h: "Protecting vulnerable subjects requires rigorous informed consent, risk clearance, and ethical safeguards." },
-  { q: "You are interviewing a creative director for a social-impact film venture. How should the candidate assess success?", o: ["Social-media impressions without outcome evidence", "Financial sustainability, audience outcomes, community impact, and environmental effects", "The total number of film festival invitations and industry awards received during the year", "Box-office revenue alone"], a: 1, h: "A true social enterprise looks at the full triple bottom line—money, people, and community impact." },
-  { q: "A film startup has a distinctive title, logo, and original screenplay. Which protection strategy should the candidate recommend?", o: ["Trademark the brand, protect the screenplay through copyright, and document ownership", "Patent the screenplay’s storyline", "Use copyright to protect the company’s general business idea and its underlying concepts", "Rely on public release as proof of ownership"], a: 0, h: "Different assets need different legal shields: trademarks for brands, copyright for original creative writing." },
-  { q: "You are hiring a film producer to develop a documentary venture. Which evidence best demonstrates that the proposed project is an opportunity rather than merely an idea?", o: ["Intense personal passion for the subject matter without any customer evidence", "Validated audience need, feasible delivery, and a sustainable revenue path", "An original concept with no audience research", "A large production budget without a business model"], a: 1, h: "Passion is nice, but a real opportunity requires validated demand, execution feasibility, and a path to cash flow." },
-  { q: "You are appointing a production operations manager. Which metric combination would best reveal whether the studio is improving performance without sacrificing quality?", o: ["Cycle time, defect rate, customer satisfaction, and cost per unit", "Total equipment value and employee seniority", "Advertising reach and founder popularity", "Social-media followers and number of creative meetings"], a: 0, h: "Look for operational metrics that track speed, error rates, client happiness, and cost efficiency." },
-  { q: "A film company wants to commercialize characters developed by its creative team. What should you verify before licensing or merchandising them?", o: ["Ownership records, contributor agreements, trademark status, and usage rights", "Patent registration for the characters’ personalities", "Copyright protection for all business activities and creative uses", "Audience popularity alone"], a: 0, h: "Make sure your intellectual property rights are ironclad and contributed properly before you start selling merchandise." },
-  { q: "You are interviewing a head of development for a social-impact film company. Which proposal best reflects responsible innovation?", o: ["Co-create with affected communities, test the concept, protect participants, and measure outcomes", "Prioritize emotional impact and viral reach, even if participants cannot review potential risks", "Launch nationally before testing the story with intended audiences", "Define impact only by awards and media attention"], a: 0, h: "Responsible innovation works with the community, tests ideas safely, and measures real outcomes rather than chasing viral shock value." },
-  { q: "A film studio is deciding whether to accept a partnership with a streaming platform. Which analysis should guide the executive decision?", o: ["Compare strategic fit, audience access, rights surrendered, revenue terms, and long-term dependence", "Focus on immediate cash and ignore ownership of future content", "Accept the largest offer regardless of exclusivity terms", "Reject all potential partnerships to ensure that independent firms maintain total control of distribution"], a: 0, h: "Weigh short-term paydays against long-term rights, exclusivity lock-in, and strategic independence." },
-  { q: "Which statement best explains the relationship between a business model, business strategy, and business plan?", o: ["The business model explains value creation, strategy sets direction, and the plan specifies implementation steps", "The business model lists milestones, strategy records transactions, and the plan identifies customers", "The business model focuses only on profit, strategy describes daily operations, and the plan replaces market research", "The business model is a legal document, strategy is a financial statement, and the plan is a marketing slogan"], a: 0, h: "Think about the distinction between how a machine makes money, where the company wants to go, and the written step-by-step roadmap." },
-  { q: "A social enterprise differs most clearly from a traditional charity and a conventional business because it:", o: ["Avoids measuring financial performance because social goals cannot be evaluated financially", "Prioritizes shareholder profit while treating social impact as an optional activity", "Relies solely on philanthropic donations and does not engage in the sale of any products or services to generate revenue", "Uses commercial activities to pursue a social or environmental mission and reinvests much of its profit for impact"], a: 3, h: "Look for the hybrid model that earns its own money through trading while keeping a social mission at its core." },
-  { q: "Which sequence correctly represents the entrepreneurial process presented in the course?", o: ["Identify a gap, generate an idea, evaluate the opportunity, develop a plan, implement flexibly, and appraise or modify", "Write a business plan, select a logo, launch immediately, seek feedback, and define the target market later", "Create a product, set a price, borrow money, expand internationally, and evaluate competitors afterward", "Obtain funding, register a company, advertise widely, hire employees, and identify a customer problem"], a: 0, h: "A logical journey always starts with spotting an unsolved problem or market gap before writing plans or spending cash." },
-  { q: "Why is disruptive innovation different from ordinary sustaining innovation?", o: ["It always starts as a premium product for the most demanding customers", "It improves an incumbent’s existing product without changing markets or customer access", "It often begins with a simpler, cheaper solution for overlooked customers and may eventually displace established competitors", "It refers exclusively to high-tech inventions and does not involve changes to business models or market structures"], a: 2, h: "Disruption typically creeps in from the bottom of the market with accessible, low-cost alternatives before threatening market leaders." },
-  { q: "Which approach best demonstrates sound financial and operational management in a new venture?", o: ["Keep accurate records, prepare budgets, monitor cash flow and operational metrics, and improve processes using feedback", "Measure success mainly through sales volume while ignoring quality, productivity, customer satisfaction, and cash position", "Avoid financial statements and formal performance indicators until the business becomes profitable", "Focus on revenue alone because expenses, assets, liabilities, and process efficiency can be assessed later"], a: 0, h: "Good management requires holistic tracking—combining neat bookkeeping, cash flow monitoring, and continuous feedback loops." },
-  { q: "A Nigerian fashion entrepreneur wants to formalize a growing clothing and styling venture. Explain the most appropriate legal considerations before choosing an entity and beginning operations.", o: ["Register only a trademark because trademark registration automatically creates a company and satisfies all tax obligations", "Compare business names, partnerships, and companies; register with CAC; clarify ownership, liability, objects, directors, tax duties, and relevant IP or sector permits", "Incorporate as a public company immediately because every venture must raise capital from the general public", "Delay formal registration and trade informally, as Nigerian law allows businesses to postpone official incorporation until they reach a certain number of employees."], a: 1, h: "Formalizing in Nigeria requires navigating CAC entity options, liability bounds, tax obligations, and proper licensing." },
-  { q: "A startup has identified a campus problem but has limited funds and uncertain demand. Explain how design thinking, JTBD, Lean Startup, and idea-generation tools can be combined responsibly.", o: ["Ask AI to generate the final solution, treating its output as market validation and replacing user research", "Develop a comprehensive long-term plan immediately and avoid experimentation, as early changes may suggest a lack of management discipline.", "Understand users and their jobs, define the problem, generate alternatives, build an MVP, test and measure evidence, then refine or pivot", "Use brainstorming alone, select the most creative idea, and scale it before interviewing potential users"], a: 2, h: "Combine deep user empathy with cheap experiments, building a simple prototype to gather real evidence before scaling." },
-  { q: "A business is experiencing late deliveries, excess inventory, inconsistent quality, and rising unit costs. As operations manager, develop a diagnostic and improvement approach.", o: ["Purchase more equipment before measuring bottlenecks, process capacity, or whether technology fits the workflow", "Reduce staff and material spending uniformly, even if this lowers quality, slows delivery, or increases customer complaints", "Map inputs, transformation activities, and outputs; assign people, processes, and technology; track cycle time, throughput, defects, utilization, and cost per unit; then apply PDCA", "Launch an aggressive marketing campaign to boost customer awareness and sales volume, assuming that increased demand will eventually offset the current operational inefficiencies and costs."], a: 2, h: "Operational fixes demand process mapping, bottleneck detection, tracking metrics like cycle time, and applying iterative improvement loops." },
-  { q: "A social enterprise wants to demonstrate that it is creating genuine impact rather than merely making sales. Explain how it should define and evaluate success.", o: ["Measure only annual profit because social impact is assumed whenever a business sells a useful product", "Combine financial sustainability with measurable outcomes for people and the planet, such as beneficiaries reached, community empowerment, and environmental improvement", "Reinvest every payment into operations regardless of financial controls, impact evidence, or the enterprise’s ability to survive", "Rely solely on qualitative testimonials, as social and environmental outcomes are too complex to be captured by standardized quantitative indicators or metrics."], a: 1, h: "True impact measurement balances economic viability with verified, positive outcomes for communities and the ecosystem." },
-  { q: "An entrepreneur is preparing to launch a product in a competitive Nigerian market. Explain how market research, segmentation, marketing communication, and branding should inform the go-to-market plan.", o: ["Treat branding as a logo alone and evaluate the launch only by advertising reach, without tracking conversion, repeat purchase, or referrals", "Prioritize aggressive promotional activities and brand awareness campaigns before conducting field research, validating customer needs, or establishing a pricing and distribution strategy for the market.", "Target the entire population with one message because segmentation reduces potential customers and weakens brand visibility", "Define the qualified target market, study customers and competitors through desk and field research, select a suitable marketing mix and channels, communicate a clear difference, and measure results"], a: 3, h: "A solid go-to-market plan starts with field research and segmentation before picking marketing channels and tracking customer conversion." },
-  { q: "Explain how a Nigerian entrepreneur should distinguish tax evasion from tax avoidance while meeting tax-compliance obligations.", o: ["Both are illegal because every tax-reduction strategy is prohibited", "Filing returns is optional when the business keeps informal financial records", "Evasion involves illegal falsification of records, whereas avoidance relies on legal methods, but compliance requires strict adherence to law", "Evasion is illegal concealment; avoidance uses lawful planning; compliance requires registration, records, returns, and timely payment"], a: 3, h: "One is an illegal attempt to hide income, while the other uses tax laws strategically to minimize liabilities legally." },
-  { q: "Compare patents, trademarks, copyright, and industrial designs, and explain how a creative enterprise should protect its intellectual property.", o: ["Copyright protects only company names; trademarks protect technical inventions; patents protect advertisements", "Patents protect inventions; trademarks identify brands; copyright protects creative works; designs protect product appearance", "Registration of one IP category automatically protects every other category", "Legal protection is granted to any original idea immediately upon its conception, regardless of whether it is registered or documented."], a: 1, h: "Match the legal protection tool to what it actually guards: technical function, brand identity, creative expression, or visual aesthetic." },
-  { q: "Explain how SWOT, PESTEL, and Porter’s Five Forces provide different but complementary perspectives for evaluating a new venture.", o: ["SWOT measures only national politics; PESTEL evaluates employee performance; Five Forces prepares financial statements", "All three frameworks focus exclusively on internal strengths and do not examine competitors, regulation, or market forces", "SWOT combines internal and external factors; PESTEL scans the macro-environment; Five Forces examines industry competition", "SWOT and PESTEL are identical tools, while Five Forces is used only for calculating tax liabilities"], a: 2, h: "Think of how internal capabilities, broad macro-environmental shifts, and direct industry competitor dynamics fit together." },
-  { q: "A university wants to build an innovation and entrepreneurship ecosystem. Explain how the university, government, industry, and an entity operating the ecosystem should contribute.", o: ["The university should work alone, because external actors reduce academic independence and innovation quality", "Government should fund every startup indefinitely, while firms should avoid sharing expertise or research facilities to protect their own interests.", "Universities provide talent and knowledge; government enables policy and finance; firms co-create and commercialize; the EOE coordinates support", "The EOE should replace entrepreneurs by owning all ventures and making every operational decision"], a: 2, h: "A functional quadruple-helix ecosystem relies on clear, complementary roles between talent, policy, corporate muscle, and hub coordination." },
-  { q: "Explain how an entrepreneur should identify, assess, and treat business risks while balancing risk-taking with responsible decision-making.", o: ["Transfer every risk to insurers, including market and strategic risks that are not normally insurable", "Identify and analyze risks, assess likelihood and impact, choose treatment such as avoidance, reduction, transfer, or retention, then monitor", "Ignore all residual risks after implementing controls, as the primary goal of risk management is to eliminate every possible source of uncertainty.", "Accept every risk because successful entrepreneurship requires unlimited risk-taking"], a: 1, h: "Systematic risk management relies on evaluating likelihood versus severity and selecting appropriate responses like mitigation or transfer." },
-  { q: "A student wants to turn a campus transportation problem into a viable venture. Explain how the student should move from an observed need to an opportunity, while testing whether the idea fits the market and the founder’s capabilities.", o: ["Treat a personal inconvenience as proof of sufficient market demand", "Select a unique idea, secure initial funding, and delay customer research until after the product launch", "Copy an existing service exactly, because innovation requires a completely new product", "Validate the gap, generate alternatives, assess customers and competitors, test an MVP, and refine the concept"], a: 3, h: "Moving from an idea to a real business opportunity requires validating that real demand exists and testing a minimal working version." },
-  { q: "Compare necessity-driven, opportunity-driven, social, lifestyle, technology-based entrepreneurship, and intrapreneurship, explaining how their motivations and operating contexts differ.", o: ["Necessity responds to limited alternatives; opportunity exploits possibilities; social pursues mission; lifestyle supports desired living; technopreneurship leverages technology; intrapreneurship occurs inside an organization", "Lifestyle entrepreneurs are primarily focused on building high-growth technology firms, whereas technopreneurs are defined by their exclusive operation within large, established corporate structures.", "Necessity entrepreneurs seek only social impact, while social entrepreneurs start businesses solely after losing employment", "Intrapreneurs own all organizational assets personally, while opportunity entrepreneurs avoid calculated risks"], a: 0, h: "Focus on what pushes or pulls the founder into business—whether it's survival, market gaps, corporate innovation, or passion." },
-  { q: "A Nigerian enterprise plans to expand but faces unreliable infrastructure, policy changes, limited skilled labour, and strong competition. Explain how internal and external environmental analysis can guide its strategic response.", o: ["Separate controllable internal capabilities from external forces, then use SWOT, PESTEL, and competitive analysis to match strengths with opportunities and manage threats", "Use SWOT only to list weaknesses and ignore political, economic, technological, and legal conditions", "Classify all environmental factors as internal, assuming that management can eventually control every force through proactive organizational adjustments and resource allocation.", "Focus exclusively on competitors because infrastructure and regulation have no strategic relevance"], a: 0, h: "Strategic analysis balances what you can control inside your company against external macroeconomic and market realities." },
-  { q: "A business has rising sales but repeatedly lacks cash to pay suppliers and employees. Explain why financial records and the major financial statements are necessary for diagnosing and managing this problem.", o: ["Budgeting is a tool used only after a company achieves profitability and does not assist in the planning or management of short-term cash requirements.", "The balance sheet records only sales, while the income statement lists assets and liabilities at one date", "Profit automatically equals available cash, so a balance sheet and cash-flow statement are unnecessary", "The income statement shows performance, the balance sheet shows financial position, and cash-flow records reveal timing of inflows and outflows"], a: 3, h: "Remember that paper profit doesn't mean cash in hand; separate tracking of profitability, assets, and cash movement is essential." },
-  { q: "A new enterprise wants to grow responsibly while reducing exposure to legal, financial, operational, and reputational problems. Explain how formalization, intellectual-property protection, customer service, and operational controls work together to support sustainability.", o: ["Register appropriately, comply with tax and sector rules, protect relevant IP, keep reliable records, standardize processes, monitor risks, and use customer feedback", "Treat customer service as a separate function from operations, as customer complaints do not provide useful data for improving internal processes or standardizing workflows.", "Protect the business mainly through secrecy, avoiding documentation, partnerships, feedback, and formal accountability", "Prioritize rapid expansion first and address registration, taxes, complaints, and IP only after the business becomes large"], a: 0, h: "Long-term venture survival depends on combining legal compliance, structural IP protection, tight operational controls, and active feedback." },
-  { q: "You are designing a campus social enterprise that collects plastic waste and converts it into useful products. Explain how you would balance social mission, financial sustainability, stakeholder responsibilities, and measurable impact.", o: ["Rely solely on donations and treat sales revenue as proof that social impact is unnecessary for the enterprise's long-term success.", "Measure success only by the number of products sold, without tracking employment, waste reduction, or community benefits", "Identify the root problem, sell viable products, create jobs, reinvest profits, and measure people, planet, and profit outcomes", "Maximize profit first and consider waste reduction only after the enterprise becomes financially successful"], a: 2, h: "A balanced social venture treats the triple bottom line—people, planet, and profit—as interconnected goals rather than choosing just one." },
-  { q: "You are developing a creative film brand and discover that a competitor is using your original poster design and campaign slogan without permission. Explain the ethical and practical steps you should take.", o: ["Copy one of the competitor’s works in retaliation because infringement cancels the original owner’s rights", "Assume that publishing your creative work online automatically voids all existing intellectual property protections and legal rights to the design.", "Publicly threaten the competitor immediately without preserving evidence or checking whether protection applies", "Document ownership, investigate the relevant copyright and trademark protections, seek legal advice, and pursue proportionate enforcement"], a: 3, h: "Ethical IP enforcement starts with gathering solid proof of original ownership and getting legal guidance before acting." },
-  { q: "You are asked to launch an online service for students, but your team has limited resources, incomplete information, and conflicting ideas. Explain how you would use ideation, teamwork, ethical AI use, and Lean Startup methods to reach a responsible decision.", o: ["Treat AI-generated suggestions as verified facts and disclose no limitations to users or teammates", "Build the most complex version immediately so that competitors cannot imitate the concept", "Clarify the user problem, generate diverse ideas, use AI as an aid, test a small MVP, collect evidence, and revise collaboratively", "Defer to the most senior team member's intuition to avoid the time and cost of user research or experimentation."], a: 2, h: "Lean methodology combined with AI tools works best when you test a simple prototype against actual user evidence." },
-  { q: "You are managing a growing enterprise whose employees are talented but work in an uncoordinated way. Explain how you would move the organization from a person-centric model to a vision-centric model while protecting trust and accountability.", o: ["Keep all important information with the founder to preserve control and prevent employees from challenging decisions", "Share the mission, clarify roles, delegate responsibly, create feedback systems, align incentives, and distribute knowledge", "Replace collaboration with strict supervision because a shared vision reduces the need for leadership", "Give employees complete freedom without shared objectives, performance standards, or mechanisms for resolving conflicts"], a: 1, h: "Moving from individual reliance to a vision-driven culture requires shared goals, clear delegation, and open communication." },
-  { q: "You are evaluating whether to accept funding for an innovative venture from an investor who offers rapid growth but demands unclear control rights. Explain how you would make an ethical and commercially sound decision.", o: ["Accept the funding immediately to ensure the venture has sufficient capital to launch operations and avoid any potential delays in the product development cycle.", "Hide financial weaknesses and contract conditions from co-founders to secure the money quickly", "Assess strategic fit, risk, cash-flow needs, ownership, governance, legal terms, investor credibility, and long-term stakeholder effects before agreeing", "Reject all investment because entrepreneurs should use only personal savings and family contributions"], a: 2, h: "Don't take fast money blindly; look closely at governance terms, equity dilution, alignment of values, and legal risks." },
-  { q: "You are choosing a legal structure for a growing Nigerian creative studio with co-founders, employees, outside investors, and significant contractual risk. Explain what you should evaluate before registration and why a private company limited by shares may be more suitable than a business name or informal partnership.", o: ["Form a public company immediately because only public companies may legally employ staff or sign commercial contracts", "Choose a business name because it automatically provides limited liability and investor-ready share capital", "Compare ownership, liability, capital, governance, objects, CAC registration, tax, contracts, and future investment needs", "Avoid registration until the studio becomes profitable because legal status is unrelated to liability, taxation, or credibility"], a: 2, h: "Pick a structure that shields personal liability and accommodates equity shares for incoming investors as you scale." },
-  { q: "You are planning a campus food-delivery venture and must determine whether its target market is large enough and legally reachable. Explain how you would move from total population to a realistic target and penetrated market.", o: ["Define the target market only by age because demographic segmentation is the only valid segmentation method", "Narrow by interest, purchasing power, legal eligibility, chosen segment, and actual customers reached", "Count social-media followers as the penetrated market even when they have not purchased or used the service", "Treat everyone on campus as the target market regardless of need, income, location, or legal eligibility"], a: 1, h: "A realistic market analysis filters the total campus population down to those who are actually interested, eligible, and willing to buy." },
-  { q: "You are responsible for improving a small manufacturing business whose output is increasing but whose customers report defects and delayed delivery. Explain how you would use operations metrics and continuous improvement without sacrificing quality for speed.", o: ["Replace the process immediately without establishing baseline data, identifying causes, or checking whether the change works", "Measure only employee hours because operational performance depends mainly on labour input", "Maximize throughput alone and accept higher defects as an unavoidable cost of growth", "Track productivity, defect rate, cycle time, throughput, utilization, customer satisfaction, and cost; test improvements through PDCA"], a: 3, h: "Quality operations rely on key process indicators—like cycle time and defect rates—paired with continuous Plan-Do-Check-Act cycles." },
-  { q: "You are managing a social enterprise that receives grant funding but wants to become less dependent on donations. Explain how its business model, impact measurement, and governance should evolve.", o: ["Develop market revenue, reinvest mission-aligned profits, report social and environmental outcomes, and maintain transparent accountability", "Report only success stories and exclude negative outcomes to protect the organization’s reputation with funders", "Replace the social mission with profit maximization once sales become the main source of revenue", "Maintain current grant reliance and avoid commercial activity, as trading is fundamentally incompatible with a social enterprise mission."], a: 0, h: "Transitioning away from total grant reliance requires building earned-income streams while remaining accountable to your social mission." },
-  { q: "You are selecting an innovation for investment after your team generates several attractive ideas. Explain how you would evaluate the ideas ethically and commercially before committing scarce resources.", o: ["Test desirability, technical feasibility, financial viability, risks, stakeholder effects, IP position, and evidence from an MVP or experiment", "Prioritize the most original concept automatically, as high levels of novelty and uniqueness are the primary drivers of customer demand and market success.", "Choose the idea with the largest projected market without checking implementation capability, ethics, regulation, or competition", "Reject ideas that require experimentation because a strong business plan should eliminate uncertainty before any testing begins"], a: 0, h: "Evaluate innovations using the classic triad—desirability, feasibility, and viability—backed by real experimental evidence." },
-  { q: "You are advising a Nigerian startup that wants to sell packaged food, use a distinctive brand name, employ staff, and raise investment. Develop a compliance roadmap that protects consumers, the founders, and the enterprise while avoiding both unlawful non-compliance and unnecessary regulatory duplication.", o: ["Avoid formalization until the product has achieved national sales, because early compliance creates no operational or reputational value", "Register only the business name, as food safety regulations and tax obligations are only triggered once the company secures external investment and begins scaling.", "Register with CAC, obtain applicable tax registration and permits, address NAFDAC/SON requirements, protect the brand, keep records, and file/pay obligations", "Obtain a trademark and assume it replaces CAC registration, product certification, tax registration, and consumer-safety compliance"], a: 2, h: "A thorough compliance plan covers company registration, tax filings, brand protection, and food regulatory approvals like NAFDAC." },
-  { q: "You are leading a student venture whose first idea is popular with the team but has not been validated. Explain how you would use the IR3 model, Design Thinking, SCAMPER, and the Six Thinking Hats without allowing creativity to become unstructured speculation.", o: ["Gain inspiration, research users and context, represent and prototype alternatives, refine with evidence, and use structured perspectives to test assumptions and risks", "Move directly from inspiration to launch, since research and refinement are unnecessary when the team is passionate", "Start with the Black Hat to reject uncertain ideas, then avoid prototyping until every possible weakness in the initial concept has been thoroughly eliminated.", "Use Green Hat brainstorming as the entire process, because evaluation and research suppress creativity"], a: 0, h: "Structured creativity blends open ideation and user empathy with critical testing perspectives to validate key assumptions." },
-  { q: "You are considering a low-cost digital service for underserved users that may eventually challenge an established provider. Explain how to distinguish genuine disruptive innovation from ordinary product improvement and identify the ethical risks of pursuing rapid adoption.", o: ["Focus exclusively on high-end market segments by delivering superior performance to premium customers, thereby ignoring the needs of underserved or low-income users.", "Target overlooked users with a simpler accessible model, test a sustainable value network, and protect privacy, inclusion, safety, and truthful communication", "Ignore regulatory and social consequences because a disruptive venture is justified whenever it makes an incumbent obsolete", "Call any technologically advanced premium product disruptive, regardless of its customers, price, market entry, or effect on incumbents"], a: 1, h: "Disruption serves lower-tier or unserved markets with affordable accessibility while maintaining ethical safeguards around data and safety." },
-  { q: "You are a founder deciding whether to accept a loan, equity investment, grant, or crowdfunding for a new creative enterprise. Compare the funding sources and design a decision that preserves financial sustainability, honest disclosure, and appropriate control.", o: ["Prioritize grants with no reporting requirements, as non-repayable funding carries no ethical or accountability obligations for the founder.", "Prefer debt for every startup because equity never affects ownership or governance", "Choose the largest available amount because excess capital always improves survival and reduces financial risk", "Match funding to stage, cash flow, risk, repayment capacity, dilution, investor expectations, eligibility, and transparent use of funds"], a: 3, h: "Tailor your capital choice to your current growth stage, cash generation potential, equity dilution tolerance, and repayment ability." },
-  { q: "You are coordinating a partnership between a university, a private company, government agencies, and a community organization to solve a local environmental problem. Explain how you would create shared value while managing power differences, intellectual property, accountability, and long-term sustainability.", o: ["Define success only by the number of partnerships formed, without measuring environmental outcomes, inclusion, or sustained implementation", "Agree on mission, roles, decision rights, resources, benefit sharing, IP ownership, safeguards, impact indicators, and review mechanisms", "Let the company control all decisions because commercial efficiency automatically guarantees community benefit", "Share all research and personal data publicly without consent because open collaboration removes privacy and ownership concerns"], a: 1, h: "Cross-sector collaborations stay healthy when roles, governance rights, IP ownership, and mutual impact benchmarks are clear up front." },
-  { q: "You are developing a campus venture and discover that students want convenience, vendors want more customers, and the university requires safe, accountable operations. How would you use the Business Model Canvas to connect the venture’s stakeholders, activities, costs, channels, relationships, and revenue into one coherent model?", o: ["Link customer segments and value propositions to channels, relationships, key resources, activities, partners, costs, and revenues", "Start with revenue streams and add customer segments, key partners, and social impact metrics only after the venture has launched.", "Treat the canvas as a business plan containing detailed milestones, budgets, and legal contracts", "Separate every canvas block so that each can be optimized without considering its effects on the others"], a: 0, h: "The Business Model Canvas brings structure by mapping how value delivery, partner activities, customer channels, and finances intersect." },
-  { q: "You are managing a service business after receiving an angry complaint from a customer who was treated discourteously by one of your employees. Explain how you should respond while protecting the customer relationship and improving the team’s performance.", o: ["Stay calm, listen actively, acknowledge the emotion, clarify the issue, resolve it, thank the customer, follow up, and coach the team", "Offer an automatic refund without investigating the facts or correcting the underlying service failure", "Delegate the issue to another department and avoid documenting the complaint to prevent any negative impact on the company's reputation.", "Defend the employee immediately and explain why the customer’s tone makes the complaint invalid"], a: 0, h: "Handling complaints well involves listening with empathy, fixing the immediate issue, following up, and coaching your staff." },
-  { q: "You are launching a creative product for a narrowly defined audience with limited promotional funds. Explain how segmentation, positioning, branding, and marketing communication should guide your launch and subsequent evaluation.", o: ["Select a meaningful segment, define a clear difference, choose suitable media, coordinate the message, and track conversion, repeat purchase, and referral", "Focus on visual identity and celebrity endorsements while delaying customer research and performance measurement to maximize initial brand awareness and impact.", "Target everyone with the same message because broad reach always produces the strongest positioning", "Use only paid mass media because digital, personal, public-relations, and direct channels cannot support a professional launch"], a: 0, h: "Bootstrapped marketing requires targeting a specific niche, delivering a clear value message, and tracking conversion metrics." },
-  { q: "You are deciding whether a proposed innovation should be introduced into a community where it may create jobs but could also displace workers, increase waste, or expose users to data risks. How would you make a responsible innovation decision?", o: ["Approve it if projected profit exceeds the estimated social cost, regardless of who bears the harm", "Consult only the founding team, since external stakeholders may oppose innovation for emotional or uninformed reasons", "Reject the proposal immediately, as all forms of innovation inherently create disruption and therefore cannot be ethically justified in a responsible framework.", "Assess desirability, feasibility, viability, environmental and social effects, privacy, affected stakeholders, alternatives, and mitigation before implementation"], a: 3, h: "Responsible innovation considers tech viability alongside community impact, data privacy, stakeholder views, and harm mitigation." },
-  { q: "You are building a new enterprise but lack some technical, financial, and managerial capabilities. Explain how networking, mentoring, NGOs, professional associations, and support institutions can help without weakening your own responsibility as an entrepreneur.", o: ["Identify capability gaps, seek targeted training and mentorship, use networks and support agencies, and retain responsibility for decisions and execution", "Outsource all strategic decisions to mentors and external experts, as they should be held accountable for the venture’s eventual results and long-term success.", "Approach support institutions only for funding, since training, partnerships, market access, and technical assistance are secondary", "Build a private network of people with similar backgrounds and avoid diverse collaborators to reduce disagreement and protect the original idea"], a: 0, h: "Use ecosystem support to plug skill gaps and learn, but keep ultimate accountability and strategic leadership in your own hands." },
-  { q: "Which financial statement shows a business’s assets, liabilities, and equity at a specific date?", o: ["Cash-flow statement", "Balance sheet", "Income statement", "Marketing budget"], a: 1, h: "Think of the financial snapshot showing what a company owns versus what it owes at a single moment in time." },
-  { q: "Which condition is essential for an invention to qualify for patent protection?", o: ["Copyright registration, tax payment, and incorporation", "Brand recognition, market share, and customer loyalty", "Novelty, inventive activity, and industrial application"], a: 2, h: "A patent requires your creation to be brand new, involve a real inventive step, and be practical to use." },
-  { q: "Which risk-treatment technique involves passing a risk to another party, such as through insurance?", o: ["Risk diversification", "Risk avoidance", "Risk transfer", "Risk retention"], a: 2, h: "When you buy insurance, you shift the financial burden of a loss off your balance sheet onto someone else." },
-  { q: "What is the main purpose of a Minimum Viable Product in Lean Startup practice?", o: ["Test key assumptions with a basic usable offering", "Launch the complete product with every planned feature", "Replace customer research with internal expert judgment", "Maximize early production before measuring demand"], a: 0, h: "An MVP isn't the final shiny product; it's the simplest prototype meant to gather real user evidence fast." },
-  { q: "Which statement best describes an intrapreneur?", o: ["An employee who develops entrepreneurial initiatives within an existing organization", "An independent founder who assumes all personal risk for a new business venture", "A donor who funds nonprofit projects without commercial objectives", "A franchise customer who purchases products for personal use"], a: 0, h: "Think of someone who acts like a startup founder, but operates safely inside the corporate walls of an established firm." },
-  { q: "Which financial record best helps an entrepreneur identify who owes the business and whom the business owes?", o: ["Comprehensive customer satisfaction surveys", "Brand identity guidelines", "Production layout plan", "Accounts receivable and payable records"], a: 3, h: "Focus on the sub-ledgers that track unpaid customer bills coming in and vendor invoices waiting to go out." },
-  { q: "What is the main distinction between transformed and transforming resources in operations?", o: ["Transformed resources supervise workers; transforming resources become finished goods", "Transformed resources are outputs; transforming resources are customer complaints", "Transformed resources are always financial; transforming resources are always physical", "Transformed resources are changed; transforming resources perform the change"], a: 3, h: "One group is the raw material or customer being processed, while the other is the staff or machinery doing the processing." },
-  { q: "Which feature most clearly distinguishes a franchise model from a direct-sales model?", o: ["A salesperson earns commission without using another organization’s operating system", "A customer receives a basic service free and pays only for premium features", "A subscriber pays recurring fees for continued access to a service", "A franchisee uses an established business model and pays licensing or revenue-based fees"], a: 3, h: "Look for the setup where an independent operator pays to run an exact replica of a proven brand and playbook." },
-  { q: "In the diffusion of innovation theory, which factor refers to how easily potential users can test an innovation before fully adopting it?", o: ["Complexity", "Observability", "Compatibility", "Trialability"], a: 3, h: "This property measures whether buyers can give the product a test drive without jumping all-in first." },
-  { q: "Which statement best distinguishes an idea from a business opportunity?", o: ["An idea is commercially viable whenever it can be described in a business plan", "An idea becomes an opportunity simply when it is technically original", "An opportunity is an idea supported by evidence of need, feasibility, and value creation", "An opportunity requires no market evidence if the founder is passionate"], a: 2, h: "Ideas live in your head, while real opportunities have proven market demand, practical execution, and cash capture." },
-  { q: "Which financial statement explains how cash moved into and out of a business during a period?", o: ["Statement of changes in equity", "Balance sheet", "Cash-flow statement", "Income statement"], a: 2, h: "This statement tracks actual physical currency flowing into and out of operational, investing, and financing activities." },
-  { q: "What is the primary purpose of a budget in financial management?", o: ["Replace all financial statements", "Determine a company’s trademark rights", "Record only historical transactions", "Plan, control, and evaluate income and expenditure"], a: 3, h: "A budget serves as a forward-looking operational compass to set spending limits and track actual performance." },
-  { q: "Which Nigerian institution is primarily responsible for registering and regulating companies?", o: ["Corporate Affairs Commission", "Securities and Exchange Commission", "National Agency for Food and Drug Administration and Control", "Nigerian Export Promotion Council"], a: 0, h: "This is the statutory federal body tasked with managing the registration of business names and incorporated companies in Nigeria." },
-  { q: "Which type of tax is normally included in the price paid by the final consumer?", o: ["Corporate income tax", "Progressive tax", "Direct tax", "Indirect tax"], a: 3, h: "Consumption taxes like Value Added Tax (VAT) fall into this category because they are passed down to the end buyer." },
-  { q: "Which stage of the creative process involves testing whether an idea is realistic and useful?", o: ["Verification", "Illumination", "Incubation", "Germination"], a: 0, h: "After the sudden 'aha!' moment strikes, this final phase puts the raw idea to trial through logical evaluation." },
-  { q: "Which activity best demonstrates business model innovation rather than only product innovation?", o: ["Replacing an old machine with a newer equivalent", "Changing how value is created, delivered, and captured", "Improving the packaging of an existing product", "Increasing production speed with the same business model"], a: 1, h: "Instead of just tweaking the item on the shelf, this involves altering the fundamental architecture of the enterprise." },
-  { q: "What is the main purpose of customer segmentation?", o: ["Selling one identical offer to the entire population", "Classifying only employees by organizational rank", "Grouping customers with similar needs for targeted strategies", "Measuring profit without studying customer characteristics"], a: 2, h: "Divide and conquer—breaking a broad market into distinct sub-groups so you can tailor your messaging and product fit." },
-  { q: "Which example best represents a speculative risk?", o: ["A warehouse fire that can only cause financial loss", "Investing in a venture that may produce a gain or a loss", "A routine production task with a guaranteed outcome", "A compulsory tax payment with a known amount"], a: 1, h: "Unlike pure risks that only result in loss, this type of risk carries the conscious chance of either win or lose." },
-  { q: "What is the principal role of a business incubator or ecosystem operator?", o: ["Coordinating support, resources, mentoring, and connections for ventures", "Replacing founders as permanent owners of supported ventures", "Preventing firms from collaborating outside the university", "Providing only unrestricted grants without monitoring progress"], a: 0, h: "An incubator acts as a supportive hub providing young startups with facilities, guidance, and networking." },
-  { q: "Which option best explains why customer feedback is important in entrepreneurship?", o: ["It proves that every complaint is caused by the customer", "It guarantees profitability once feedback has been collected", "It eliminates the need for market research and testing", "It helps refine, refocus, and improve the offering"], a: 3, h: "Real end-user reactions reveal flaws, confirm value propositions, and direct your next product iteration." },
-  { q: "A student filmmaker wants to protect an original short film, poster, and production-company name. Which protection is most appropriate for each?", o: ["Patent for the film, copyright for the company name, and trademark for the filming technique", "Industrial design for the company name, patent for the script, and copyright for the logo only", "Trademark for the film, patent for the poster, and copyright for the company name", "Copyright for the film, industrial design for the poster’s appearance, and trademark for the company name"], a: 3, h: "Match each asset to its proper legal shield: copyright for original artistic work, industrial design for visual aesthetics, and trademark for business branding." },
-  { q: "A campus food-delivery startup has limited funds and uncertain demand. What is the most appropriate first step?", o: ["Purchase delivery vehicles for full-scale operations", "Launch across the entire city before collecting feedback", "Build a small MVP and test it with selected students", "Prepare a five-year expansion plan before testing the service"], a: 2, h: "When capital is scarce and demand is unproven, start small with a lightweight prototype to gather real user feedback fast." },
-  { q: "A business has strong sales but cannot pay suppliers on time. Which issue should the owner investigate first?", o: ["Employee uniforms and office decoration", "Trademark registration and brand colour selection", "Social-media follower growth and advertising frequency", "Cash-flow timing and working-capital management"], a: 3, h: "High sales don't matter if the timing of your cash inflows and working capital doesn't align with when bills are due." },
-  { q: "A Nigerian packaged-food venture wants to sell legally and protect consumers. Which action is most appropriate?", o: ["Register only a social-media account for the brand", "Obtain relevant registration, tax compliance, and product-safety approvals", "Begin nationwide sales and address regulation after receiving complaints", "Obtain a trademark and assume it replaces product certification"], a: 1, h: "Selling packaged food legally in Nigeria requires CAC business registration, tax compliance, and regulatory safety clearance like NAFDAC." },
-  { q: "A founder wants to reduce dependence on one supplier after repeated shortages. Which risk response is most suitable?", o: ["Diversify suppliers and monitor supply-chain exposure", "Transfer the entire business to the supplier through a franchise agreement", "Retain the risk without changing procurement practices", "Eliminate all production until the original supplier recovers"], a: 0, h: "Don't put all your eggs in one basket; spread your procurement risks by bringing on backup suppliers." },
-  { q: "A student venture wants to serve low-income customers while remaining financially sustainable. Which pricing approach best fits this goal?", o: ["A free service model that lacks a long-term revenue generation strategy", "Price below cost indefinitely", "Affordable pricing with sufficient margin to cover costs and sustain impact", "Premium pricing aimed only at wealthy customers"], a: 2, h: "Sustainable social ventures must set prices high enough to cover operating costs and maintain impact, while keeping products accessible." },
-  { q: "A business is deciding whether to expand into another country. Which factor is most relevant to its macro-environment analysis?", o: ["Founder’s personal ambition", "Internal office layout and employee seating arrangements", "Employee lunch schedule", "Exchange rates, laws, political stability, and cultural preferences"], a: 3, h: "Macro-environmental analysis looks at external PESTEL forces like foreign currency rates, legal frameworks, and political stability." },
-  { q: "A creative team is stuck because members criticize every idea immediately. Which brainstorming principle should they apply first?", o: ["Reject unusual suggestions", "Defer judgment and generate many ideas before evaluation", "Focus on selecting the first idea that seems feasible", "Allow only senior members to contribute"], a: 1, h: "Effective brainstorming separates wild idea generation from critical evaluation by putting judgment on hold during early stages." },
-  { q: "A startup’s prototype receives positive user comments, but few users return after trying it. What should the founders investigate?", o: ["Retention, recurring needs, user experience, and the value proposition", "Patent duration before studying user behaviour", "Office rent only", "Marketing budget, brand identity, and internal office culture"], a: 0, h: "When users don't come back, look closely at your retention loops, product UX, and whether you're solving a recurring need." },
-  { q: "A social enterprise wants to prove that its recycling programme creates environmental value. Which indicator is most appropriate?", o: ["The level of enthusiasm shown by the founder", "Quantity of waste diverted from landfill", "Size of the office space", "Number of internal meetings held"], a: 1, h: "Look for a clear, quantifiable metric that directly measures environmental impact, such as total diverted waste volume." },
-  { q: "A Nigerian startup wants to export locally made fashion products. Which support institution is most directly relevant?", o: ["National Agency for Food and Drug Administration and Control (NAFDAC)", "Corporate Affairs Commission (CAC)", "Nigerian Copyright Commission (NCC)", "Nigerian Export Promotion Council (NEPC)"], a: 3, h: "Identify the dedicated federal agency in Nigeria responsible for promoting and facilitating non-oil commercial exports." },
-  { q: "A team wants to improve an existing service by removing unnecessary steps and combining useful features. Which SCAMPER actions are most relevant?", o: ["Reverse and Substitute only", "Eliminate and Combine", "Observe and Verify", "Adapt and Put to Another Use only"], a: 1, h: "SCAMPER stands for Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, and Reverse—pick the two that match cutting and merging steps." },
-  { q: "A business wants to know how efficiently it converts inputs into outputs. Which measure should it use?", o: ["Utilization = Revenue / Equity", "Profitability = Liabilities / Assets", "Productivity = Output / Input", "Liquidity = Defects / Output"], a: 2, h: "Efficiency in operations measures the ratio of total finished goods or services generated relative to the resources put in." },
-  { q: "A founder wants to understand the emotional, social, and functional reasons customers choose a product. Which framework is most suitable?", o: ["Porter’s Five Forces", "PESTEL analysis", "Jobs-to-Be-Done framework", "Balance sheet analysis"], a: 2, h: "This framework evaluates the specific 'job' a customer is hiring a product to perform in their life across functional and social dimensions." },
-  { q: "A company repeatedly receives complaints about slow service. Which customer-service pillar should it improve most directly?", o: ["Responsiveness", "Capital structure", "Market segmentation", "Industrial design"], a: 0, h: "Addressing delays directly involves sharpening how quickly and attentively your team responds to user needs." },
-  { q: "A campus laundry startup is receiving many first-time customers but few repeat orders. Which action best addresses the problem?", o: ["Investigate service reliability, customer feedback, convenience, and personalization", "Increase advertising efforts without examining the current customer experience", "Replace loyal customers with new target segments", "Reduce communication to avoid creating customer expectations"], a: 0, h: "Low repeat usage points to a breakdown in the core customer experience, reliability, or post-service engagement." },
-  { q: "A Nigerian creative business wants to use copyrighted music in a commercial film. What should it do before publication?", o: ["Change the song’s speed so copyright no longer applies", "Obtain permission or an appropriate license from the rights holder", "Use the music freely because the film is locally produced", "Credit the musician and assume permission is unnecessary"], a: 1, h: "Using third-party creative property in a commercial project legally requires securing an explicit usage license or permission." },
-  { q: "A startup’s sales are growing, but its gross profit is falling. Which financial analysis should management perform first?", o: ["Review revenue, cost of goods sold, pricing, and gross-profit margin", "Expand the product line to drive more sales without checking unit economics", "Compare social-media followers with competitors", "Treat higher sales as proof that profitability is improving"], a: 0, h: "When top-line revenue rises but gross profit shrinks, investigate your direct product costs (COGS) and unit margins." },
-  { q: "A student team is designing an affordable water-filtering venture for rural communities. Which approach best reflects human-centred design?", o: ["Empathize with users, define the need, prototype, test, and iterate", "Adapt an existing urban model without assessing local community needs", "Launch nationwide after receiving approval from the project team", "Select the most advanced technology before studying users"], a: 0, h: "Human-centered design puts user empathy first, followed by iterative problem definition, prototyping, and community testing." },
-  { q: "A small enterprise wants to reduce errors when fulfilling online orders. Which operational improvement is most appropriate?", o: ["Launch aggressive marketing campaigns to offset the costs of incorrect deliveries and returns", "Remove quality checks to speed up order processing", "Map the ordering process, identify bottlenecks, standardize tasks, and monitor error rates", "Hire more staff without measuring where errors occur"], a: 2, h: "Fixing operational mistakes requires mapping out the process step-by-step, finding failure points, and standardizing tasks." },
-  { q: "A university-backed innovation ecosystem has many workshops, grants, and networking events, yet participating ventures rarely survive beyond their first year. As the proposed ecosystem operator, diagnose the deeper problem and redesign the intervention.", o: ["Align mission, actor roles, selection criteria, mentoring, finance, measurable outcomes, and post-incubation support", "Fund every proposal equally and avoid evaluation to preserve inclusion", "Let the university manage all ventures independently of government, industry, and communities", "Increase the frequency of workshops and assume that high activity volume serves as a proxy for ecosystem effectiveness"], a: 0, h: "A functional ecosystem needs structured alignment from startup selection through mentoring, funding, and post-incubation survival, rather than vanity events." },
-  { q: "A film startup receives investment to build an ambitious streaming platform, but its founders disagree about ownership, decision rights, and how investor returns will be achieved. Before spending the funds, what should they do?", o: ["Spend quickly because speed matters more than written agreements in innovative ventures", "Give the investor unlimited control because providing capital creates automatic management rights", "Formalize governance, ownership, milestones, use of funds, reporting, exit terms, and dispute-resolution mechanisms", "Divide shares equally without considering contribution, risk, intellectual property, or future financing"], a: 2, h: "Before burning capital, solidify legal governance, shareholder rights, milestones, and clear exit strategies in writing." },
-  { q: "A social enterprise claims to empower unemployed youth through recycling, but its records show rising revenue alongside unsafe work, low wages, and increasing environmental contamination. How should its performance be evaluated and corrected?", o: ["Combine financial, social, worker-safety, and environmental indicators, then redesign operations and governance", "Close the enterprise immediately because social enterprises must never experience operational trade-offs", "Report only beneficiaries trained and exclude negative results to protect stakeholder confidence", "Declare success because increased revenue proves that the social mission is being achieved"], a: 0, h: "A genuine social impact audit evaluates worker welfare and environmental footprint alongside profit, driving operational redesign when trade-offs fail." },
-  { q: "A Nigerian creative entrepreneur operates informally, mixes personal and business money, has no written contracts, and relies on a popular brand name that has not been checked for prior use. She wants to attract investors and license her work. What sequence best reduces her exposure?", o: ["Register only the brand name because it automatically protects finances, contracts, and creative works", "Separate finances, document ownership and contracts, conduct IP searches, formalize appropriately, and maintain compliant records", "Secure investment immediately and rely on the investor’s legal team to reconstruct all business records and contracts after the deal", "Keep operations informal to preserve flexibility and rely on verbal agreements with collaborators"], a: 1, h: "Investment readiness requires cleaning up accounting, searching IP availability, formalizing ownership contracts, and maintaining legal compliance." },
-  { q: "A campus platform has strong student demand but cannot serve users reliably during examinations because its processes depend on one founder, manual approvals, and inconsistent suppliers. What should management do before scaling?", o: ["Reduce quality checks and supplier requirements to maximize speed and accommodate demand", "Maintain the founder as the sole decision-maker to ensure the original vision remains intact while the company expands its user base", "Standardize processes, delegate roles, diversify critical suppliers, use suitable technology, and monitor capacity and service metrics", "Increase promotion immediately so demand will create pressure for the team to improve"], a: 2, h: "Scaling a manual bottleneck will cause a collapse; you must delegate responsibilities, standardize processes, and diversify key suppliers first." },
-  { q: "A Nigerian creative enterprise has strong artistic talent but repeatedly misses deadlines, loses track of client deposits, and cannot explain why profitable projects produce little cash. As an adviser, which integrated intervention best addresses the underlying problem?", o: ["Prepare only an annual income statement, as project schedules and cash timing are often unrelated to overall financial performance", "Establish documented workflows, project milestones, budgeting, cash-flow tracking, role accountability, and post-project reviews", "Increase promotional spending to generate enough additional sales to conceal operational and cash-management weaknesses", "Replace the creative team immediately, assuming talent rather than process design is the principal cause of every failure"], a: 1, h: "Operational bottlenecks and cash bleed require structured workflows, milestone tracking, dedicated cash accounting, and clear accountability." },
-  { q: "A university innovation hub receives applications from students, firms, and community groups. A politically influential applicant pressures the hub to bypass evaluation, while an AI tool predicts that another project will fail. What governance approach best protects the ecosystem’s legitimacy?", o: ["Publicly release all confidential proposals to allow community voting to replace expert evaluation and formal accountability mechanisms", "Accept the influential applicant and use the AI prediction as the final decision because both sources reduce administrative effort", "Use transparent criteria, independent evaluators, documented conflicts-of-interest rules, human review of AI outputs, and feedback to applicants", "Reject all external applicants to ensure that the university retains complete control over ecosystem resources"], a: 2, h: "Legitimate selection governance pairs objective criteria and independent evaluation with human review of algorithmic predictions." },
-  { q: "A social enterprise produces low-cost solar lanterns, but its “buy one, give one” model has created disposal problems and local retailers fear losing their livelihoods. How should the founders redesign the model?", o: ["Focus solely on household access to light, as downstream waste and local livelihood effects fall outside the enterprise’s primary mission and core social metrics.", "Study the full lifecycle and stakeholder effects, co-design with communities, create repair or recovery systems, and track impact beyond units distributed", "Eliminate local retailers from the model because social enterprises should prioritize beneficiaries over all commercial stakeholders", "Increase donations per sale because a larger distribution volume automatically offsets environmental and market-side harms"], a: 1, h: "Avoid market distortion and waste by examining product lifecycles, incorporating local trade partners, and building recovery solutions." },
-  { q: "A Nigerian animation studio is offered a distribution contract that promises international exposure but grants the distributor broad rights, indefinite control over adaptations, and unclear payment terms. What should the founders do before signing?", o: ["Accept immediately because international exposure is more valuable than ownership or predictable revenue", "Sign the contract immediately to secure exposure and attempt to resolve the ambiguity regarding adaptation rights and payment terms through informal discussions later.", "Reject the agreement automatically because creative enterprises should never license intellectual property to distributors", "Conduct legal and commercial due diligence, define rights and territory, set payment and reporting terms, protect IP, and negotiate termination provisions"], a: 3, h: "Protect creative assets by scrutinizing license terms, defining territory bounds, ensuring transparent payout schedules, and setting clear exit rules." },
-  { q: "A venture has validated customer demand, but its founders disagree about whether to pursue rapid expansion, remain a lifestyle business, or prioritize social impact. Which decision process best resolves the conflict?", o: ["Combine all objectives without prioritization, assuming that an enterprise can maximize lifestyle, scale, and impact simultaneously without trade-offs", "Let the founder with the largest financial contribution determine the mission without consulting other stakeholders", "Choose rapid growth by default because validated demand proves that scaling is the only rational entrepreneurial objective", "Clarify mission, founder goals, target customers, growth assumptions, impact priorities, resources, governance, and measurable decision criteria"], a: 3, h: "Strategic founder alignment requires explicitly weighing core mission, personal expectations, growth capabilities, and governance criteria." },
-  { q: "A Nigerian creative cooperative is deciding whether to register as a partnership, business name, or company limited by shares. Its founders want shared ownership, limited personal liability, future investment, and clear continuity if one founder exits. What analysis should guide the decision?", o: ["Compare liability, ownership, capital raising, governance, continuity, CAC requirements, and tax implications", "Use an informal partnership because written governance and registration are unnecessary when founders trust one another", "Form a public company because any venture seeking investment must immediately invite public subscriptions", "Select a business name because it automatically provides limited liability and transferable shares"], a: 0, h: "Corporate structure selection hinges on evaluating personal liability protection, share transferability, CAC compliance, and equity investment readiness." },
-  { q: "A campus marketplace has thousands of registered users but low transaction volume. Interviews reveal that students browse the platform for discounts, vendors struggle with fulfilment, and buyers distrust product quality. How should the founders diagnose and redesign the model?", o: ["Separate awareness from conversion, test trust and fulfilment assumptions, refine the value proposition, and align partners, processes, and revenue", "Treat registration numbers as proof of product-market fit and increase advertising to generate transactions", "Remove vendor accountability and let buyers manage quality disputes individually", "Implement permanent price reductions across all categories, assuming that low transaction volume is caused solely by a lack of sufficient student discounts."], a: 0, h: "User registration does not equal active utilization; diagnose the gap between initial interest and conversion by fixing fulfillment and platform trust." },
-  { q: "A film entrepreneur receives a grant to develop a documentary but uses part of it for unrelated personal expenses. The documentary later earns revenue, yet the project cannot account for its spending. What principles should guide correction and future management?", o: ["Categorize all spending as production costs, arguing that any expense incurred by the founder indirectly supports the enterprise's growth.", "Hide the expenditure because admitting misuse would damage the founder’s reputation and future funding prospects", "Treat the grant as unrestricted personal income because the project eventually generated revenue", "Restore accountability through separate accounts, complete records, budget variance analysis, disclosure, and agreed corrective action"], a: 3, h: "Financial integrity requires strict separation of personal and business accounts, transparent record-keeping, and full grant disclosure." },
-  { q: "A startup’s founders claim that their mobile platform is disruptive because it uses artificial intelligence, but it targets premium customers with a more expensive and complex service than incumbent providers. How should the claim be evaluated?", o: ["Reject the possibility of innovation because the platform serves an existing market", "Classify it as disruptive because premium pricing demonstrates superior performance and market ambition", "Examine its initial customers, accessibility, business model, value network, and displacement path rather than its technology label", "Classify it as disruptive automatically because any application of AI represents a significant technological discontinuity in the market"], a: 2, h: "Disruption is defined by market entry strategy and accessible business models—not just by slapping an AI label on an expensive premium product." },
-  { q: "A university ecosystem wants to support ventures from prototype to scale, but its funding committee uses the same criteria at every stage. Early ideas are rejected for lacking revenue, while mature firms receive grants without proving growth needs. What redesign is most appropriate?", o: ["Use stage-specific criteria: potential and learning for early projects, validation and governance for operating firms, and scalability for growth funding", "Evaluate only technical novelty because market, governance, financial, and social considerations can be addressed after funding", "Mandate that every applicant must demonstrate consistent profitability and proven revenue streams before they are eligible to receive any form of institutional support", "Allocate funding equally because differentiated assessment creates unfair advantages between applicants"], a: 0, h: "Effective incubation funding applies distinct evaluation metrics for early problem-fit exploration versus late-stage operational scaling." },
-  { q: "A student-led streaming platform has strong user growth but no clear revenue logic. It offers free access, attracts advertisers, pays creators, and is considering premium features. Analyze how the founders should redesign the model so that growth, value delivery, costs, and revenue remain coherent.", o: ["Separate creator payments from the business model because they are operational rather than strategic", "Use subscription revenue only, regardless of users’ willingness to pay", "Map segments, propositions, channels, partners, activities, costs, and freemium or advertising revenue", "Treat user growth as sufficient evidence of profitability"], a: 2, h: "A multi-sided media platform must map its Business Model Canvas so that creator payouts, user value, ad sales, and freemium tiers balance out." },
-  { q: "A Nigerian social enterprise employs young people to collect recyclable waste. Its revenue is rising, but impact reports count training sessions rather than sustained employment, income improvement, or waste reduction. Investors disagree about whether the enterprise is succeeding. What evaluation system is most defensible?", o: ["Combine financial, employment, income, waste-reduction, and long-term empowerment indicators", "Rely on qualitative testimonials from the founding team to validate the enterprise's social mission", "Use revenue as the sole objective indicator", "Count workshops as proof of lasting employment impact"], a: 0, h: " defensible impact assessment measures long-term socio-economic outcomes—like wage gains and waste reduction—rather than surface activity counts." },
-  { q: "A creative startup’s founders disagree about whether to protect a new compression algorithm, its name, and its interface design. They have limited funds and fear public disclosure. What intellectual-property strategy is most appropriate?", o: ["Publish the algorithm immediately to ensure public disclosure, which strengthens all subsequent intellectual property claims.", "Copyright the algorithm and assume this prevents all technical imitation", "Patent the company name and keep all visual design unprotected", "Classify each asset, assess patentability and secrecy, register the brand, document ownership, and use confidentiality controls"], a: 3, h: "Smart IP management aligns specific legal tools to specific assets—using trade secrecy for core algorithms, trademarks for brand names, and copyrights for interface code." },
-  { q: "A campus delivery venture is profitable during ordinary weeks but collapses during examinations because demand surges, riders are unavailable, and suppliers miss deadlines. What operations strategy best addresses the problem without permanently overinvesting?", o: ["Maintain ordinary capacity and accept delays as unavoidable seasonal conditions", "Reduce orders during examinations without studying customer needs or contribution margins", "Invest in maximum permanent capacity to match peak demand levels, ensuring all potential orders are met regardless of cost", "Forecast demand, plan capacity, use flexible staffing, qualify backup suppliers, and monitor throughput and service levels"], a: 3, h: "Seasonal demand spikes require agile operational capacity planning—using flexible labor pools and backup suppliers rather than heavy fixed overhead." },
-  { q: "A university, government agency, private studio, and community group jointly develop an animation-training hub. The private studio wants exclusive access to talent, the community wants affordable participation, and the university wants publications and IP ownership. How should the partnership be structured?", o: ["Avoid written agreements to preserve collaboration and prevent early conflict", "Grant the private studio full control, as commercial investment should dictate all legitimate priorities and strategic decisions.", "Establish shared objectives, decision rights, access rules, IP terms, benefit sharing, safeguards, and measurable outcomes", "Give the university ownership of all outputs because academic institutions generate the knowledge"], a: 2, h: "Multi-stakeholder partnerships require formal governance agreements covering shared goals, IP ownership, talent access, and community access rights." },
-  { q: "A Nigerian social enterprise converts discarded plastic bottles into construction materials while employing low-income waste collectors. Which combination best explains its business model and success criteria?", o: ["Social mission, earned revenue, profit reinvestment, and triple-bottom-line impact", "Government ownership, tax collection, and dependence on permanent public subsidies", "Charitable donations, unrestricted profit distribution, and financial performance alone", "Traditional business objectives, shareholder dividends, and no measurable social outcomes"], a: 0, h: "A social enterprise uses market trading to fund its environmental/social goals while tracking people, planet, and profit." },
-  { q: "A student team proposes a campus food-delivery platform. They identify unreliable delivery, interview students and vendors, build a basic ordering prototype, measure repeat orders, and modify the service based on results. Which interpretation is most accurate?", o: ["It is primarily a business-plan process because customer testing occurs only after launch", "It is brainstorming because all iterative activities are forms of idea generation", "It combines design thinking with Lean Startup experimentation and customer-centred validation", "It represents disruptive innovation automatically because it uses a digital platform"], a: 2, h: "Look at how user interviews feed into building a prototype (MVP), testing assumptions, and iterating based on real user data." },
-  { q: "An established hotel chain offers increasingly sophisticated rooms and expensive services, while a new competitor provides simple, low-cost accommodation to previously underserved travellers and later attracts mainstream customers. Why does this most closely represent disruptive innovation?", o: ["The incumbent is disruptive because higher quality always displaces simpler alternatives", "The entrant is sustaining innovation because it improves the incumbent’s existing premium service", "The entrant is radical innovation because every low-cost service creates a completely new industry", "The entrant begins with a simpler, lower-cost offering in an overlooked segment before moving upward"], a: 3, h: "Disruption enters through simpler, cheaper entry points targeting low-end or unserved segments before rising to challenge incumbents." },
-  { q: "A fashion entrepreneur in Nigeria wants to formalise a growing brand, employ staff, protect its name, and attract external investors. Which legal and strategic approach is most appropriate?", o: ["Incorporate immediately as a public company, as external investment requires a formal public listing process", "Register a suitable entity with the CAC, protect relevant IP, maintain records, and comply with tax obligations", "Register only the brand name because entity formation and tax compliance are unrelated", "Operate indefinitely as an informal business because registration is required only for public companies"], a: 1, h: "Formalizing a brand in Nigeria requires Corporate Affairs Commission (CAC) registration, tax filings, and IP rights protection." },
-  { q: "A startup reports strong sales but repeatedly lacks cash to pay suppliers. Its income statement shows a profit, while its cash-flow statement shows negative operating cash flow. Which conclusion and managerial response are most defensible?", o: ["Negative operating cash flow means the firm has no revenue and should immediately liquidate", "The balance sheet alone determines liquidity, so cash-flow analysis is unnecessary while assets exceed liabilities", "Profit does not equal liquidity; the firm should analyse receivables, inventory, payables, and cash-flow timing", "The profit figure proves the business is financially healthy; only marketing expenditure requires review"], a: 2, h: "Paper profits do not guarantee cash in the bank if revenue is tied up in uncollected receivables or inventory." },
-  { q: "A university seeks to build an innovation and entrepreneurship ecosystem that remains effective beyond individual projects. Which governance arrangement best reflects the course material?", o: ["A private accelerator operating independently, with success measured solely by the number of startups created", "A flexible, university-linked coordinating entity connecting government, industry, investors, researchers, and society through measurable, cyclical phases", "A centralized university office that maintains strict control over all strategic decisions and limits external actors to the role of occasional financial donors", "A government grant programme focused only on distributing seed funding without monitoring or collaboration"], a: 1, h: "An effective ecosystem model relies on an operating entity to link quadruple-helix stakeholders through continuous collaboration." },
-  { q: "A startup has validated its minimum viable product and has recurring customers, but requires substantial capital to expand production and enter new regions. Which financing stage and evaluation logic are most appropriate?", o: ["Series C funding, which is automatically granted once the company has completed its registration with the CAC and established a local presence", "A charitable grant, assessed only by the project’s social mission and not by repayment or investor returns", "A growth-oriented investment round, supported by evidence of market validation, cash-flow capacity, governance, compliance, and scalability", "Pre-seed funding, assessed mainly by the founder’s enthusiasm before any market evidence is required"], a: 2, h: "Scaling beyond an initial MVP requires growth capital backed by unit economics, revenue traction, and legal governance." },
-  { q: "An entrepreneur discovers that a competitor has copied the business’s logo, reproduced its promotional videos, and marketed a similar technical invention without permission. Which protection strategy correctly distinguishes the relevant intellectual-property rights?", o: ["Copyright protection for the logo, trademark protection for the videos, and industrial design protection for every invention", "Patent protection for the videos, copyright protection for the invention, and trademark protection only for physical products", "Trademark protection for the logo, copyright protection for the videos, and patent protection for a qualifying invention", "Industrial design protection for all copied materials, because every commercial creation is an industrial design"], a: 2, h: "Match each IP asset: brand logos use trademarks, creative video productions use copyright, and novel inventions use patents." },
-  { q: "A social enterprise wants to reduce urban waste while remaining financially sustainable. It plans to sell recycled products, employ disadvantaged youth, measure waste diverted and jobs created, and reinvest most profits. Which analysis best captures the enterprise’s strategic logic?", o: ["It is a cooperative only if every customer receives equal ownership and voting rights", "It integrates a social mission, earned revenue, reinvestment, and people–planet–profit performance measures", "It is a conventional business because selling products prevents it from being classified as socially oriented", "It is a traditional charity because its social impact is more important than maximizing shareholder dividends"], a: 1, h: "Social enterprises marry commercial trade with a triple-bottom-line metric system (people, planet, and profit)." },
-  { q: "A Nigerian entrepreneur is assessing whether to launch a solar-powered cold-storage service for small farmers. Which evaluation approach demonstrates the most rigorous entrepreneurial opportunity analysis?", o: ["Rely primarily on personal passion because strong motivation compensates for uncertainty in the external environment", "Conduct a SWOT analysis alone, as internal strengths and weaknesses are the only factors that fully determine if a new business opportunity is viable.", "Combine customer and competitor research with PESTEL, SWOT, financial projections, regulatory review, operational feasibility, and pilot testing", "Launch immediately after identifying demand, postponing licensing, cash-flow planning, and process design until expansion"], a: 2, h: "Thorough opportunity screening requires combining internal capabilities, macro-environmental factors (PESTEL), and market testing." },
-  { q: "A Nigerian university wants to establish an innovation ecosystem that can evolve from early experimentation into a mature, self-sustaining network. Which design best reflects the ecosystem model in the course?", o: ["A private incubator focused on startup survival, without public-sector coordination or knowledge-sharing mechanisms", "A one-time grant scheme managed by the university, with success measured only by the number of ideas submitted", "A centralized research unit that excludes firms and communities until technologies are fully commercialized, focusing solely on internal academic development.", "A phased, cyclical system led by an ecosystem-operating entity, linking universities, government, industry, society, finance, and measurable indicators"], a: 3, h: "Long-term ecosystems need a structured coordinating body that systematically connects academia, industry, government, and society." },
-  { q: "A project-selection system for an innovation ecosystem uses quantitative and qualitative indicators, expert assessment, transparent feedback, and artificial intelligence to estimate project outcomes. Which governance principle is most appropriate?", o: ["AI should make the final decision because algorithmic scoring eliminates all evaluator bias", "AI may support prediction and ranking, but transparent human evaluation and multidimensional criteria must remain decisive", "Quantitative indicators should be prioritized since social impact and sustainability are difficult to assess reliably", "Expert judgment should be avoided because subjective evaluation is incompatible with innovation funding"], a: 1, h: "Artificial intelligence serves best as analytical decision-support, leaving ultimate judgment to transparent human evaluation." },
-  { q: "A manufacturing firm introduces a digital inventory system, reorganizes supplier relationships, and shifts from bulk sales to a subscription-based replenishment service. How should this change be classified?", o: ["Radical technological innovation because every use of software creates a new industry", "Marketing innovation only, as the shift to a subscription model primarily alters how the firm communicates with its customers", "Business-model and structural innovation involving operations, value capture, and the firm’s position in the value network", "Incremental product innovation because the physical goods remain unchanged"], a: 2, h: "Altering operations, supply relationships, and monetization mechanisms constitutes a fundamental business-model innovation." },
-  { q: "An entrepreneur faces uncertain demand, unstable exchange rates, unreliable infrastructure, and possible regulatory changes. Which risk-management approach most accurately applies the course framework?", o: ["Identify and analyse risks, assess likelihood and impact, select treatments such as diversification or transfer, then monitor residual risk", "Transfer all risks through insurance, including market, reputational, and strategic risks that insurers cannot normally absorb", "Avoid all speculative risks entirely, as entrepreneurial ventures should focus exclusively on managing and mitigating insurable hazards.", "Retain every risk, because accepting uncertainty is the defining characteristic of entrepreneurship"], a: 0, h: "Comprehensive risk management maps out likelihood versus impact to decide whether to avoid, mitigate, transfer, or retain risks." },
-  { q: "A firm’s marketing campaign generates awareness and website visits, but few customers complete purchases or return for repeat transactions. Using the marketing funnel and hourglass models, what is the most defensible diagnosis?", o: ["The awareness stage has failed, so the firm should invest only in broader mass-media advertising", "Market segmentation is redundant since all website visitors are considered part of the firm's target market", "Advocacy has already been achieved because website traffic demonstrates customer loyalty", "Demand generation is occurring, but conversion and relationship-management stages require improvement"], a: 3, h: "High traffic means top-of-funnel awareness is fine; low purchases mean conversion and retention strategies are leaking." },
-  { q: "A social enterprise is financially viable but produces little measurable social benefit. Which conclusion best follows from the triple-bottom-line framework?", o: ["Profitability proves that the enterprise has achieved its primary social mission", "Financial sustainability alone is insufficient; people, planet, and profit outcomes must be assessed together", "Environmental performance can replace financial sustainability in evaluating success", "Social impact is a metric reserved for non-profits rather than revenue-generating business models"], a: 1, h: "The triple bottom line insists that financial survival cannot substitute for verifying actual social and environmental outcomes." },
-  { q: "A firm has strong internal capabilities but faces inflation, new regulations, and aggressive competitors. How should these factors be classified in a SWOT analysis?", o: ["Capabilities are strengths, while inflation, regulation, and rivalry are external threats", "Capabilities are opportunities, while inflation and regulation are internal weaknesses", "Inflation is a strength when it increases the firm’s nominal revenue", "Competitor activity is an internal weakness because management can respond to it"], a: 0, h: "In SWOT, internal factors (capabilities) are Strengths/Weaknesses, whereas external environmental factors are Threats." },
-  { q: "A company’s productivity rises after automation, but customer satisfaction falls because defects and response times increase. What does this reveal about operations management?", o: ["Higher output automatically demonstrates effective operations regardless of defects", "Customer satisfaction is a marketing concern and should not influence core operations decisions", "Automation eliminates the need to monitor process performance after implementation", "Productivity must be balanced with quality, speed, flexibility, and customer-value outcomes"], a: 3, h: "Operations management isn't just about maximizing speed or output volume; it must safeguard quality and customer satisfaction." },
-  { q: "An entrepreneur chooses a limited liability company rather than an informal business name before seeking investors and employing staff. Which rationale is strongest?", o: ["Incorporation removes the need for taxation, licensing, accounting, and regulatory compliance", "A limited company guarantees profitability because the owners’ liability is restricted", "Separate legal personality and limited liability can improve continuity, governance, and investor confidence", "A business name lacks the legal capacity to enter contracts, employ staff, or hold property in its own right"], a: 2, h: "A private limited company creates a legal barrier between corporate debts and personal assets while providing investor-ready shares." },
-  { q: "A university filmmaker uses generative AI to create a short film containing machine-generated visuals, licensed music, and a logo resembling a competitor’s trademark. Which principle should guide commercialization?", o: ["Trademark protection applies only to physical products and cannot affect film branding or logos", "Verify ownership and licensing, distinguish copyright from trademark issues, and obtain permission where required", "AI-generated content is automatically in the public domain and can be commercialized without any legal restrictions", "Copyright clearance is unnecessary if the filmmaker substantially edits the generated material"], a: 1, h: "Commercial releases demand auditing rights clearance for music licenses, AI usage boundaries, and trademark conflicts." },
-  { q: "A film-production student develops a streaming platform for African short films. The platform offers free access supported by advertising, while filmmakers pay for optional analytics, promotion, and audience-targeting tools. Which analysis most accurately explains the platform’s business model and strategic risk?", o: ["A two-sided freemium platform combining advertising revenue with premium creator services; it must balance audience growth, creator value, and platform costs", "A franchise model because filmmakers use the platform to distribute independently produced content", "A subscription-based model where all participants pay a recurring fee for continuous access to the platform's content and distribution services.", "A direct-sales model because advertising is equivalent to selling films individually to viewers"], a: 0, h: "Consider how multi-sided platforms connect viewers and creators using free ad-supported tiers alongside paid premium tools." },
-  { q: "A multimedia startup wants to produce an interactive documentary about coastal erosion. It involves filmmakers, climate researchers, local residents, software developers, funders, regulators, and distribution partners. Which approach best reflects effective innovation-ecosystem development?", o: ["Maintain a closed production cycle within the film department, only engaging local communities for promotional testimonials once the final cut is complete.", "Use an open, interdisciplinary network coordinated by an ecosystem-operating entity, with shared knowledge, measurable impact, and iterative co-creation", "Treat the project as a linear technology-transfer exercise in which researchers deliver completed findings to filmmakers", "Let the largest funder control the creative and research decisions because financial contribution establishes ecosystem leadership"], a: 1, h: "Look for the collaborative model that brings together diverse academic, community, and industry partners under shared governance." },
-  { q: "A film company discovers that audiences increasingly prefer short, mobile-first stories, while its traditional television advertising revenue is declining. It experiments with serialized vertical videos, tests different release schedules, measures completion rates, and changes its revenue model. Which interpretation is most theoretically defensible?", o: ["It combines environmental scanning, Lean Startup experimentation, and business-model innovation in response to changing audience behaviour", "It is merely product imitation because digital distribution cannot constitute innovation", "It is a simple promotional campaign, as audience analytics are unable to influence production decisions or the design of new revenue models.", "It is disruptive innovation automatically because all mobile content replaces television"], a: 0, h: "Notice how monitoring market shifts, running quick data-driven tests, and tweaking revenue streams work together." },
-  { q: "A documentary producer plans to use archival footage, interview recordings, music, photographs, and a recognizable brand logo. Before commercial release, which intellectual-property strategy is most appropriate?", o: ["Audit each asset, verify ownership and permitted use, obtain licences or permissions, and separately assess copyright, trademark, and moral-rights issues", "Rely on fair dealing for the complete film because educational or documentary purposes automatically permit unlimited reproduction", "Obtain copyright permission only for the music because all other documentary materials are factual and unrestricted", "Register the documentary’s title as a patent, as patents are the primary legal mechanism used to protect all creative works with significant commercial value."], a: 0, h: "Comprehensive IP clearance involves inspecting every single third-party element for copyright, trademark, or usage rights." },
-  { q: "A multimedia production company has rising revenue but repeatedly misses delivery deadlines, exceeds budgets, and receives complaints about inconsistent audio and visual quality. Which operations-management diagnosis is strongest?", o: ["The main problem is insufficient promotion because operational failures are caused primarily by weak audience awareness", "The company should maximize output further, since higher throughput will automatically correct quality and budget problems", "The firm needs defined production workflows, role clarity, capacity and cost monitoring, quality controls, and PDCA-based improvement", "The firm should replace all creative staff with automation because standardization eliminates the need for human operational judgment"], a: 2, h: "Operational stability requires clear process maps, bottleneck fixes, cost monitoring, and continuous quality loops." },
-  { q: "A final-year multimedia researcher is evaluating a proposed interactive documentary through the lens of entrepreneurial opportunity. The proposal addresses an identifiable audience need, uses existing production skills in a novel distribution format, has potential paying partners, and includes a realistic implementation plan. Which distinction best explains why the proposal is an opportunity rather than merely an idea?", o: ["It combines problem relevance, strategic fit, value creation, market evidence, and executable resources", "It remains only an idea until the project achieves profitability, regardless of validation or feasibility evidence", "It is an opportunity because any creative concept with technological novelty automatically has commercial value", "It is an opportunity only if it is completely original and has no similarity to existing media products"], a: 0, h: "An idea becomes an opportunity when backed by market validation, team capability, execution resources, and financial viability." },
-  { q: "A production company wants to introduce an AI-assisted editing workflow, but editors fear job displacement and resist adoption. Management conducts stakeholder analysis, explains the purpose of the change, provides training, pilots the system with one team, gathers feedback, and scales it gradually. Which change-management interpretation is most accurate?", o: ["It addresses the people side of change through communication, participation, capability development, experimentation, and staged implementation", "It is primarily a technology-acquisition decision because successful change depends on purchasing the most advanced software", "It is a marketing intervention because employee acceptance is mainly determined by external audience demand", "It should be imposed immediately because consultation increases resistance and delays the necessary speed of organizational transformation."], a: 0, h: "Effective change management focuses on bringing employees along through communication, training, pilot testing, and feedback." },
-  { q: "A film enterprise is deciding whether to accept funding from a streaming platform that offers substantial capital but requires exclusive rights, editorial influence, and control over international distribution. Which entrepreneurial and financial analysis is most appropriate?", o: ["Compare capital benefits with opportunity costs, control implications, IP consequences, strategic fit, risk exposure, and long-term value capture", "Accept the offer immediately, as securing the largest possible capital injection is the primary driver of maximizing total entrepreneurial returns.", "Reject the offer because external investment necessarily eliminates the founder’s ownership and creative participation", "Evaluate the offer only through immediate cash flow, since contractual control and intellectual property are non-financial issues"], a: 0, h: "Weigh immediate cash injections against long-term rights, artistic independence, and potential equity or revenue dilution." },
-  { q: "A multimedia company operates across documentary production, post-production services, online education, and branded content. Its founder retains all decisions, conceals financial information, and refuses to delegate creative or operational authority. Which organizational-development problem is most evident when assessed against the person-centric and vision-centric enterprise models?", o: ["Person-centric control is optimal for growth because secrecy protects innovation from imitation", "Delegation is unnecessary in creative enterprises because the founder’s artistic identity is the primary business asset", "Person-centric dependence limits scalability, succession, shared ownership of vision, and collective risk-taking", "Vision-centric leadership is excessive because employees should never participate in strategic decisions"], a: 2, h: "Relying entirely on a single founder creates operational bottlenecks and prevents the venture from scaling sustainably." },
-  { q: "A final-year student is assessing the viability of an immersive virtual-reality heritage project for Nigerian museums. The project requires specialized equipment, trained creators, community consent, copyright clearance, reliable connectivity, audience education, and a sustainable revenue model. Which evaluation framework would provide the most comprehensive basis for a launch decision?", o: ["Integrate desirability, technological feasibility, operational capability, legal and ethical compliance, market demand, financial sustainability, and social impact", "Prioritize visual novelty because audience interest guarantees adoption and resolves the project’s operational constraints", "Use only a competitor analysis because the absence of identical VR museums proves an uncontested market", "Initiate production immediately and defer community consultation, rights clearance, and financial planning until after the project has achieved a public release."], a: 0, h: "Look for a framework that combines user interest, technical feasibility, legal compliance, and financial sustainability." },
-  { q: "A Nigerian documentary studio is designing a platform that archives endangered oral histories, trains unemployed youth in digital production, and generates income through licensing, educational subscriptions, and commissioned work. It intends to reinvest surplus into community archiving and measure cultural preservation, employment, audience access, and financial viability. Which conceptualization most accurately captures the venture?", o: ["An intrapreneurial project because community beneficiaries participate in its production", "A traditional charity because cultural preservation is its principal objective", "A conventional profit-maximizing studio because licensing revenue determines its classification", "A social enterprise using a diversified revenue model and triple-bottom-line impact measures"], a: 3, h: "Look for the hybrid model that uses trading revenue to fund a social mission while measuring people, planet, and profit." },
-  { q: "A final-year filmmaker is deciding whether to commercialize an interactive film concept. Interviews reveal strong audience interest, but the prototype is expensive to operate, the proposed technology is unreliable in local production conditions, and no clear paying customer has been identified. Applying the desirability–feasibility–viability logic, what is the most defensible conclusion?", o: ["Audience enthusiasm establishes viability, so financial testing can follow commercialization", "Absence of an identified payer is irrelevant because social and cultural value guarantees sustainability", "Technical novelty establishes feasibility, even without reliable infrastructure or operational testing", "The concept has desirability evidence but requires further technical validation and a credible revenue model"], a: 3, h: "Strong user enthusiasm shows desirability, but unproven technology and missing business models mean feasibility and viability fail." },
-  { q: "A multimedia company’s post-production unit has increasing demand, but projects are delayed because editing, sound design, colour grading, approvals, and delivery lack defined handoffs. Management maps the workflow, identifies bottlenecks, pilots a revised sequence on one project, measures cycle time and rework, and standardizes successful changes. Which operations principle is being applied?", o: ["Financial control through comparing annual profit with the company’s balance-sheet equity", "Market segmentation through demographic classification of production clients", "Disruptive innovation through replacing all specialist roles with automated software", "Process improvement through workflow design, bottleneck analysis, metrics, and PDCA"], a: 3, h: "Fixing workflow handoffs and testing improvements uses standard process mapping, bottleneck detection, and PDCA loops." },
-  { q: "A streaming service commissions a Nigerian historical drama but requires the producer to sign a contract assigning worldwide exclusivity, sequel rights, merchandising rights, and control over promotional edits. Before accepting, the producer should primarily analyse which combination?", o: ["Tax classification alone, as exclusive distribution rights automatically transfer all legal and financial obligations to the streaming platform.", "Production quality alone, because a successful film can renegotiate all rights after release", "Contract scope, intellectual-property ownership, rights duration, creative control, revenue sharing, and strategic opportunity cost", "Audience demographics alone, because contractual rights do not affect the project’s business model"], a: 2, h: "Carefully analyze copyright retention, global territorial rights, derivative control, and strategic opportunity costs." },
-  { q: "A university-based film innovation ecosystem wants to evaluate whether its incubation programme is creating durable enterprises rather than merely producing attractive student pitches. Which indicator system would provide the strongest assessment?", o: ["Evaluate projects exclusively by initial creativity, since later operations and financial performance are outside the ecosystem’s responsibility", "Track venture survival, recurring revenue, customer validation, employment, intellectual-property activity, social impact, investment readiness, and founder independence", "Count pitch-event attendance and social-media impressions, since visibility is the primary indicator of ecosystem success", "Measure only the number of patents filed, as intellectual property serves as the definitive and singular outcome of all successful entrepreneurial activity within a university setting."], a: 1, h: "Durable success is measured by venture survival rates, recurring cash flows, real employment, and long-term viability." },
-  { q: "A film collective is developing a participatory documentary with rural communities. Residents contribute stories, review narrative interpretations, and help decide how the finished work will be distributed. The collective also plans to earn revenue from educational licensing while reinvesting part of the proceeds into local media training. Which analysis best captures the project’s entrepreneurial and ethical logic?", o: ["Product innovation only because the documentary’s format is more important than its governance model", "Direct sales because all social enterprises depend on one-time transactions with end users", "A traditional charity model, as community participation prevents the project from engaging in commercial licensing", "Co-creation-based social enterprise with shared stakeholder value, earned revenue, and participatory governance"], a: 3, h: "Combining community co-creation, shared governance, and commercial trading fits a participatory social enterprise." },
-  { q: "A Nigerian film startup has strong creative talent and access to university equipment but lacks distribution relationships, legal expertise, reliable funding, and a clear route to recurring revenue. Using the business-model framework, what is the most significant strategic diagnosis?", o: ["The startup should focus exclusively on branding before addressing its operational and financial architecture", "A strong value proposition is not sufficient; key partners, resources, channels, and revenue streams remain underdeveloped", "The startup is commercially ready because creative capability automatically supplies all other canvas components", "The main weakness is its customer segment, since distribution and financing do not belong in a business model"], a: 1, h: "Great talent and ideas (value proposition) will collapse without distribution channels, key partnerships, and revenue logic." },
-  { q: "A streaming platform uses audience data to recommend films, commission new productions, and adjust subscription tiers. However, it discovers that its dataset underrepresents low-connectivity communities and that recommendation algorithms repeatedly favour already popular content. Which response best reflects responsible innovation?", o: ["Audit data bias, protect privacy, include underserved users, test algorithmic effects, and balance commercial metrics with social responsibility", "Abandon all data analytics and predictive modeling, as ethical concerns regarding bias make data-driven innovation fundamentally incompatible with media.", "Maximize personalization because greater data collection automatically produces fairer recommendations", "Remove all human oversight because algorithmic decisions are more objective than editorial judgment"], a: 0, h: "Responsible AI implementation requires auditing dataset bias, ensuring digital inclusion, and balancing algorithms with human oversight." },
-  { q: "A production company is considering a low-cost mobile cinema service for communities without permanent theatres. The service begins with basic screenings in underserved locations, uses locally available equipment, and later adds premium content and sponsorship packages as demand grows. Which theoretical interpretation is most accurate?", o: ["A franchise model because community venues receive films and may participate in local screening operations", "Sustaining innovation because it improves the performance of established cinema chains for their existing customers", "Radical innovation because any mobile exhibition service creates an entirely new technological industry", "A potential low-end disruptive model that expands access before moving toward more demanding market segments"], a: 3, h: "Starting with simple, cheap services in unserved markets before upgrading features follows Christensen's disruption theory." },
-  { q: "A film incubator receives two proposals. Project X has an original concept but no tested audience, unclear rights ownership, weak cost estimates, and no implementation team. Project Y uses less novel technology but has validated customers, documented permissions, a capable multidisciplinary team, realistic budgets, and measurable social outcomes. Which funding decision best follows the ecosystem’s project-evaluation principles?", o: ["Reject Project Y because using existing technology cannot qualify as entrepreneurial innovation", "Prioritize Project X because the value of a novel concept should outweigh the need for legal, financial, operational, and market evidence", "Fund both equally because transparent evaluation requires identical funding regardless of project readiness", "Prioritize Project Y because innovation must be assessed alongside feasibility, ownership, capability, sustainability, impact, and execution readiness"], a: 3, h: "Incubators evaluate projects by balancing creative novelty with legal ownership, team execution capability, and market feasibility." },
-  { q: "A Nigerian film platform wants to serve low-bandwidth audiences while remaining financially sustainable. It plans compressed mobile-first content, offline viewing through partner hubs, free ad-supported access, paid premium access, and revenue-sharing agreements with creators. Which analysis best explains the venture’s integrated strategic design?", o: ["A multi-sided, freemium business model aligning accessibility, differentiated channels, creator partnerships, and diversified revenue streams", "A direct-sales model because each film is ultimately exchanged for monetary value by an audience member", "A disruptive model automatically, because low-bandwidth distribution alone guarantees displacement of established broadcasters", "A subscription-only model, as the inclusion of any paid premium access tier fundamentally classifies the entire platform as a subscription-based venture."], a: 0, h: "Look for the multi-faceted model that balances free/paid user tiers with creator partnerships and offline/online distribution." },
-  { q: "A film school evaluates its entrepreneurial curriculum and finds that students can generate innovative concepts but struggle with budgeting, licensing, customer research, production scheduling, and commercialization. Which interpretation most accurately applies the distinction between creativity and innovation?", o: ["Innovation is already complete because originality is the only necessary condition for an entrepreneurial result", "Commercialization belongs exclusively to finance, so it has no relationship with innovation capability", "Creativity is absent because the inability to achieve commercial success means that the initial ideas cannot be classified as truly creative or impactful.", "Creativity is present, but innovation capability is incomplete because ideas have not been converted into feasible, valuable, and implementable outcomes"], a: 3, h: "Creativity is generating novel ideas; innovation is executing those ideas into practical, feasible, and valuable outcomes." },
-  { q: "A documentary company is deciding whether to accept a government grant that requires open access, local employment, environmental reporting, and public-impact evaluation, or private investment that offers more capital but demands exclusive commercial rights. Which decision framework is most appropriate?", o: ["Choose the grant automatically because social objectives make commercial ownership and revenue considerations irrelevant", "Choose private investment automatically because exclusive rights eliminate the need for public accountability", "Prioritize the largest amount of capital available, as the total volume of funding is the primary determinant of long-term venture success and operational scaling.", "Compare funding sources through mission fit, stakeholder obligations, control and IP rights, financial sustainability, impact requirements, and opportunity cost"], a: 3, h: "Weighing funding options requires evaluating alignment with core mission, IP retention, stakeholder duties, and strategic trade-offs." },
-  { q: "A multimedia startup’s founder wants to protect a distinctive production brand, a novel compression process, an original documentary series, and a unique interface appearance. Which IP classification is most accurate?", o: ["Industrial design for the brand, trademark for the documentary series, copyright for the technical process, and patent for the interface appearance", "Copyright for the brand, patent for the documentary series, trademark for the technical process, and industrial design for all software functions", "Trademark for the brand, patent for the technical process, copyright for the series, and industrial design for the interface appearance", "Patent for the brand, copyright for the compression process, industrial design for the documentary series, and trademark for the interface appearance"], a: 2, h: "Match brand names to trademarks, technical processes to patents, artistic content to copyrights, and visual interfaces to industrial designs." },
-  { q: "A university-backed film accelerator wants to determine whether its support system is creating an effective innovation ecosystem rather than merely hosting isolated workshops. Which evidence would provide the strongest theoretical assessment?", o: ["Sustained collaboration among academia, industry, government, investors, and communities, supported by knowledge exchange, infrastructure, finance, measurable outcomes, and venture progression", "Extensive university research output and high volumes of academic publications, even in the absence of industry adoption, community participation, or enterprise formation", "A single successful startup, since one high-growth outcome proves the ecosystem is structurally effective", "High workshop attendance and large numbers of submitted ideas, regardless of collaboration quality or venture development"], a: 0, h: "A functioning ecosystem relies on active, multi-stakeholder collaboration, continuous knowledge transfer, and measurable venture growth." },
-  { q: "A Nigerian film studio is developing a cooperative streaming platform owned by independent producers, editors, actors, and community screening partners. Members contribute content or services, participate in major decisions, share surplus according to agreed rules, and collectively negotiate distribution contracts. Which analysis best identifies the dominant organizational and entrepreneurial model?", o: ["Cooperative social enterprise combining shared ownership, democratic governance, and earned revenue", "A franchise network managed by a central franchisor through strict licensing and royalty fee structures", "Traditional charity funded primarily through unrestricted donations", "Intrapreneurial unit owned by a conventional broadcaster"], a: 0, h: "Shared member ownership, democratic decision-making, and commercial revenue generation define a cooperative social enterprise." },
-  { q: "A film entrepreneur is assessing a proposed virtual-production facility. The project depends on imported equipment, exchange-rate stability, electricity supply, data-protection rules, skilled technicians, studio competitors, and changing audience demand. Which analytical sequence would most rigorously support the investment decision?", o: ["Porter’s Five Forces alone, omitting macro-environmental factors and internal resource assessments", "Demographic segmentation followed by immediate equipment acquisition", "PESTEL and competitive analysis, followed by capability, financial, legal, and operational assessment", "SWOT based only on the founder’s internal strengths and weaknesses"], a: 2, h: "Start with broad external PESTEL and industry market analysis before evaluating internal capabilities, cash flow, and legal readiness." },
-  { q: "A multimedia company wants to reduce dependence on a single streaming distributor. It plans direct-to-consumer releases, educational licensing, festival circulation, mobile cinema partnerships, and commissioned branded content. Which business-model innovation is most evident?", o: ["Reconfiguration of channels, customer segments, partnerships, and revenue streams", "Product imitation through minor improvements to an existing film or media asset", "Franchising through the sale of production rights to local operators", "Pure process innovation limited to faster editing and rendering"], a: 0, h: "Diversifying distribution routes, buyer types, and income sources involves reconfiguring channels, segments, and revenue streams." },
-  { q: "A film startup has completed a pilot documentary series and collected evidence of audience retention, willingness to pay, production costs, rights clearance, and partner interest. It now seeks investment to expand its catalogue and enter additional African markets. Which funding-readiness argument is strongest?", o: ["Validated demand and operational evidence reduce uncertainty, supporting growth financing subject to governance and financial due diligence", "High audience retention and proven willingness to pay negate the necessity of conducting thorough intellectual property and rights audits", "A completed pilot automatically qualifies the venture for equity finance regardless of cash flow or ownership structure", "Geographic expansion should precede financial modelling because scale itself determines profitability"], a: 0, h: "Proving real demand and operational feasibility de-risks the venture, making it ready for growth capital with proper due diligence." },
-  { q: "A final-year film researcher proposes an interactive archive that allows communities to control access to culturally sensitive recordings. The project includes informed consent, benefit-sharing, metadata protection, restricted permissions, and a revenue model for educational institutions. Which principle most accurately evaluates the proposal?", o: ["Ethical innovation integrating cultural rights, responsible data governance, stakeholder participation, and sustainable value creation", "Technological determinism, because stronger access-control software automatically resolves all social and cultural risks", "Commercial innovation alone, because educational licensing determines whether the project is ethically acceptable", "Copyright compliance alone, as community governance and informed consent are secondary to legal ownership in digital archive management."], a: 0, h: "Look for the approach that respects community cultural rights, data governance, and ethical consent alongside commercial sustainability." },
-  { q: "A Nigerian documentary startup is designing a platform that licenses short films to schools, offers free access to underserved communities through sponsored screenings, trains unemployed youth in production, and reinvests surplus into new community stories. Which evaluation best captures its strategic identity and performance logic?", o: ["A social enterprise measured through financial sustainability, social impact, and environmental responsibility", "A conventional studio measured exclusively by profit, market share, and shareholder returns", "A traditional charity measured mainly by donations received and beneficiaries reached", "A cooperative, as training beneficiaries inherently implies a model of shared ownership and democratic control"], a: 0, h: "A enterprise that earns revenue while serving social/cultural goals is evaluated using triple-bottom-line metrics." },
-  { q: "A film entrepreneur identifies a recurring problem: independent African filmmakers possess valuable content but lack reliable rights management, audience analytics, and international distribution. She proposes a platform, interviews stakeholders, maps existing alternatives, tests a manual service, measures willingness to pay, and revises the model before investing in software. Which theoretical sequence is most defensible?", o: ["Disruptive innovation, because any digital platform automatically displaces incumbent distributors", "Opportunity recognition, customer-centred ideation, MVP validation, and iterative business-model development", "Brainstorming alone, because generating a platform concept is sufficient evidence of opportunity", "Invention followed by immediate commercialization, with market research postponed until after launch"], a: 1, h: "Spotting a market gap, gathering user feedback, testing an MVP, and refining the business model follows a classic Lean process." },
-  { q: "A university film incubator is assessing a virtual-reality heritage project. The proposal has strong cultural value and an impressive prototype, but it lacks community consent, clear ownership of archival material, trained technical staff, reliable equipment access, a distribution strategy, and cost projections. Which funding decision best reflects rigorous ecosystem evaluation?", o: ["Require further validation of legal, ethical, operational, market, and financial feasibility before substantial funding", "Fund only the prototype, since technical demonstration proves the entire business model", "Fund immediately, as the project's high cultural significance outweighs its current lack of operational and financial planning", "Reject permanently because projects involving heritage content cannot be commercially viable"], a: 0, h: "Funding bodies require proof of legal ownership, community ethics, operational capabilities, and clear financial plans before committing major capital." },
-  { q: "A production company replaces a linear commissioning model with an open network involving filmmakers, universities, audience communities, technology firms, regulators, and investors. Projects are developed through repeated feedback, shared research, interdisciplinary teams, and co-created distribution strategies. Which ecosystem principle is most clearly demonstrated?", o: ["A shift from closed, linear innovation toward open, iterative, collaborative, challenge-driven co-creation", "A centralized governance model because all participants must follow the university’s original production plan", "A return to closed innovation because external actors are used only as specialist suppliers", "A purely technological ecosystem because collaboration is valuable only when it produces patented equipment"], a: 0, h: "Moving away from isolated internal development to collaborative, multi-stakeholder networks represents open co-creation." },
-  { q: "A film company reports rising gross revenue but declining cash balances. Its income statement shows accounting profit, while receivables are growing, inventory of production materials is excessive, supplier payments are accelerating, and several projects have long billing cycles. Which financial-management interpretation is most accurate?", o: ["The balance sheet equation proves that delayed customer payments cannot threaten operations", "The company is financially healthy because positive net profit guarantees sufficient cash", "Revenue growth negates the necessity for strict budget controls, receivables monitoring, and cash-flow forecasting", "Profitability and liquidity differ; working-capital control and cash-flow forecasting require urgent attention"], a: 3, h: "Accounting profit does not equal cash flow; unpaid invoices and bloated costs drain operational liquidity." },
-  { q: "A final-year film company is evaluating a proposed interactive documentary platform that combines user-generated local histories, university research, paid institutional licensing, sponsored public screenings, and community-controlled access to sensitive materials. Which analysis most accurately determines whether the venture is both innovative and responsible?", o: ["Treat audience novelty as sufficient evidence of innovation, postponing rights, governance, and revenue analysis until after launch", "Measure success only through ticket sales and licensing income, because cultural participation cannot be evaluated reliably", "Assess desirability, technical and operational feasibility, financial viability, stakeholder governance, IP and consent, and measurable cultural impact", "Prioritize patentability as the primary metric, assuming that technical protection inherently satisfies all social, ethical, and commercial requirements."], a: 2, h: "Evaluating a complex media venture requires testing market desirability, operational feasibility, financial viability, and ethical governance." },
-  { q: "A Nigerian multimedia startup has reached product–market fit but is considering rapid expansion into several African countries with different languages, regulations, payment systems, infrastructure conditions, and copyright regimes. Which strategic approach best applies the course concepts?", o: ["Focus exclusively on promotional spending, because market-entry barriers are primarily awareness problems", "Combine ecosystem partnerships, country-level PESTEL and market research, localization, legal compliance, staged experimentation, and scalable operations", "Prioritize rapid expansion to achieve scale first, assuming that market dominance will eventually resolve regulatory and operational uncertainties through sheer size.", "Replicate the original model unchanged, because standardization is always more efficient than adapting to local environments"], a: 1, h: "Cross-border expansion requires local PESTEL research, ecosystem partnerships, regulatory compliance, and regional product adaptation." },
-  { q: "A film cooperative wants to distribute members’ work through a subscription platform but faces disagreement over revenue allocation, editorial selection, ownership of jointly produced content, and the treatment of members who leave. Which governance mechanism best reflects sustainable entrepreneurial practice?", o: ["Allow the founding producer to retain final control, since centralized creative authority prevents all cooperative disputes", "Divide revenue equally without regard to contribution, rights ownership, or platform costs", "Establish transparent membership, voting, IP, revenue-sharing, conflict-resolution, exit, and accountability rules before scaling", "Defer governance design until the platform becomes profitable, because legal and organizational rules can be retrofitted without risk"], a: 2, h: "Sustaining a cooperative relies on setting up clear, transparent rules for voting rights, IP ownership, revenue splits, and dispute resolution." },
-  { q: "A university film incubator is comparing two ventures. One has highly original technology but no customer validation or operational team; the other uses existing tools to solve a documented distribution problem, has paying pilot users, clear rights, a capable team, and a realistic growth plan. Which conclusion best reflects innovation and opportunity evaluation?", o: ["Both ventures should receive identical funding because opportunity assessment should not distinguish readiness or execution capability", "The second venture is not innovative because using existing tools excludes business-model and application innovation", "The second venture may be the stronger opportunity because innovation depends on value creation and implementation, not novelty alone", "The first venture is automatically superior because radical technology always creates more entrepreneurial value than applied solutions"], a: 2, h: "Real entrepreneurial opportunity relies on practical execution, customer validation, and value creation—not just technological novelty." },
-  { q: "A multimedia enterprise is profitable but depends on one distributor, one major client, imported equipment, and a small number of technically specialized employees. A disruption to any one dependency could halt production. Which risk-management response is most comprehensive?", o: ["Retain all exposures because accepting risk demonstrates entrepreneurial confidence and maximizes potential returns", "Purchase insurance only, since market dependence, client concentration, and skills shortages are all insurable risks", "Avoid all expansion and new ventures, as effective risk management requires the total elimination of every potential source of uncertainty before any business operations begin.", "Map concentration and operational risks, diversify channels and clients, develop supplier and talent alternatives, transfer insurable exposures, and monitor residual risk"], a: 3, h: "Managing high dependency risks requires mapping operational vulnerabilities, diversifying clients/suppliers, and transferring insurable threats." },
-  { q: "A final-year multimedia producer plans a transmedia documentary about coastal erosion involving interactive maps, short films, community testimony, university research, and policy briefings. The project must create audience value, protect contributors, remain financially viable, and generate measurable environmental impact. Which strategic design best applies the course frameworks?", o: ["A product innovation project focused on visual originality and technical sophistication, assessed through creative metrics and high-fidelity media production standards.", "A stakeholder-co-created social enterprise using a portfolio business model, ethical IP governance, iterative validation, and triple-bottom-line indicators", "A traditional charity whose success depends primarily on grants and audience reach", "A disruptive venture automatically, because combining several media formats creates a new market"], a: 1, h: "Look for the holistic approach that balances community co-creation, ethical IP protection, iterative validation, and triple-bottom-line impact." },
-  { q: "A Nigerian film platform seeks to commercialize archival footage held by communities, universities, and private collectors. Some materials have unclear authorship, performers’ rights, cultural restrictions, and conflicting claims of ownership. Before building a licensing marketplace, what should the founders do?", o: ["Register the platform’s trademark and assume that this protects all footage uploaded by users", "Treat archival material as public domain because it is old and historically significant", "Establish a rights-clearance and provenance system, obtain informed permissions, define access conditions, and document revenue-sharing arrangements", "Rely on fair dealing principles for all commercial uses, arguing that the platform’s educational and cultural objectives exempt it from strict licensing."], a: 2, h: "Before commercial licensing, build clear rights-clearance protocols, get explicit permissions, and define revenue splits." },
-  { q: "A film company wants to reduce production waste and improve delivery reliability. It maps script development, budgeting, procurement, shooting, post-production, approvals, and distribution; identifies rework and idle time; then tests a revised workflow on a small production before adoption. Which analysis best explains this intervention?", o: ["Lean process improvement using transformation mapping, waste reduction, pilot testing, operational metrics, and PDCA", "Radical innovation because every reduction in production waste creates a new industry", "Market segmentation using demographic and psychographic classification of viewers to target specific audience segments", "Financial reporting because workflow mapping is equivalent to preparing an income statement"], a: 0, h: "Mapping workflows, eliminating waste, running pilot tests, and iterating follows Lean operations and PDCA cycles." },
-  { q: "A virtual production startup has a compelling creative concept but must choose between buying expensive equipment, renting studio capacity, partnering with a university laboratory, or outsourcing technical work. The decision depends on utilization, total cost of ownership, quality control, speed, flexibility, intellectual property, and future demand. Which operations-management principle is most relevant?", o: ["Select the most advanced technology because technical sophistication always maximizes operational competitiveness", "Outsource all technical activities to external suppliers to eliminate operational risk and ensure the highest level of creative quality and control", "Buy the equipment immediately because ownership is always cheaper than partnerships or capacity-sharing arrangements", "Align resources, technology, process design, capacity, and sourcing decisions with strategic cost, quality, speed, and flexibility objectives"], a: 3, h: "Operations management aligns technology choices and sourcing decisions directly with cost, speed, flexibility, and quality goals." },
-  { q: "A final-year filmmaker proposes an audience-funded platform for experimental African films. The platform will use staged crowdfunding, membership subscriptions, licensing, creator revenue shares, and community moderation. However, the founder has not defined decision rights, refund policies, data protection, financial controls, or procedures for handling failed projects. Which assessment is most defensible?", o: ["Multiple revenue streams guarantee viability, regardless of unresolved governance, execution, and customer-trust issues", "Community moderation substitutes for legal compliance, contractual terms, and formal data-protection obligations", "Crowdfunding eliminates the need for formal financial records and accountability because contributors voluntarily assume all project risks and potential losses.", "The model has promising revenue diversification but requires governance, accountability, risk controls, and transparent stakeholder obligations before implementation"], a: 3, h: "Having diverse revenue streams is great, but execution requires robust legal governance, risk management, and financial controls." },
-  { q: "A final-year multimedia team is designing a platform for immersive African storytelling. The platform will combine university research, community-owned archives, independent filmmakers, telecom partners, museums, advertisers, and subscription users. Its success depends not only on audience growth but also on equitable participation, cultural consent, technical interoperability, rights governance, and long-term financial sustainability. Which interpretation most accurately applies the innovation-ecosystem and business-model frameworks?", o: ["A social enterprise automatically, because any project involving cultural communities has a social mission", "A multi-actor, open innovation ecosystem requiring co-creation, complementary resources, ethical governance, and aligned value capture", "A conventional production chain where the platform owner maintains centralized control over all knowledge, rights, and strategic decisions.", "A disruptive innovation automatically, because immersive media must eventually displace conventional film distribution"], a: 1, h: "Bringing multiple partners together to co-create and share complementary assets forms an open innovation ecosystem." },
-  { q: "A Nigerian film archive wants to digitize culturally sensitive recordings and make selected materials available to researchers, filmmakers, and schools. Some communities permit educational access but prohibit commercial reuse; some recordings have multiple contributors; and several files contain personal information. Which governance architecture best reflects responsible entrepreneurship and intellectual-property practice?", o: ["Commercial licensing of the entire collection, with community concerns addressed only through retrospective compensation", "Open access for all materials, since digitization converts cultural records into public-domain resources", "Tiered access permissions, provenance records, informed consent, contributor agreements, privacy safeguards, and differentiated licensing", "A single copyright assignment to the archive, bypassing community consultation and usage restrictions to streamline commercial exploitation."], a: 2, h: "Managing sensitive, multi-contributor archives requires tiered access, provenance records, informed consent, and distinct licensing terms." },
-  { q: "A final-year film enterprise is profitable on individual productions but repeatedly loses money at portfolio level because budgets are approved without post-project review, overhead is allocated inconsistently, receivables are delayed, and cash is committed to several projects simultaneously. Which integrated management response is most appropriate?", o: ["Rely on annual net profit, assuming that project-level cash timing and cost variances are merely temporary accounting issues that do not require structural changes.", "Use project-level budgets, variance analysis, cost allocation rules, cash-flow forecasting, receivables controls, and portfolio-level investment decisions", "Increase production volume immediately, assuming scale will automatically absorb overhead and improve liquidity", "Replace financial controls with artistic review, since creative quality is the principal determinant of a film enterprise’s sustainability"], a: 1, h: "Portfolio-level cash bleed requires strict project budgeting, cost allocation, cash-flow forecasting, and receivables management." },
-  { q: "A university-backed media accelerator wants to move beyond idea competitions and build a pipeline from student concepts to independent, investable enterprises. It plans structured ideation, customer discovery, prototyping, rights audits, pilot launches, mentorship, financial training, investor readiness, and post-incubation monitoring. Which design most accurately reflects the entrepreneurial process and ecosystem approach?", o: ["A creativity programme focused on generating a large number of concepts without imposing commercial or operational criteria", "A university commercialization model that concludes once a prototype is demonstrated, regardless of market adoption, enterprise survival, or long-term scalability", "A staged venture-development system linking opportunity recognition, validation, implementation, financing, capability building, and measurable progression", "A funding scheme in which financial awards replace customer research, skills development, and iterative experimentation"], a: 2, h: "Building real ventures requires a staged pipeline connecting opportunity discovery, market validation, execution, and investor readiness." },
-  { q: "A film company is considering an AI-generated virtual actor for a long-running series. The technology could reduce production costs and enable localization, but it raises questions about performer consent, likeness rights, training-data provenance, audience disclosure, employment effects, and contractual ownership of outputs. Which decision framework is most defensible?", o: ["Adopt the system if production savings exceed implementation costs, since economic efficiency resolves the principal decision", "Assess technical feasibility, economic value, stakeholder rights, ethical impact, legal enforceability, transparency, and governance before deployment", "Reject it categorically because artificial intelligence cannot contribute to legitimate creative or entrepreneurial innovation", "Transfer all responsibility to the software provider, because the creator of the tool owns every legal and ethical consequence of its use"], a: 1, h: "Adopting AI tools responsibly requires evaluating technical viability, legal rights, ethical impacts, and performer consent." },
-  { q: "A Nigerian film collective is considering a cooperative ownership structure for a digital distribution platform. Members would contribute different combinations of capital, production labour, archival content, and audience access. They want democratic control, equitable benefit-sharing, transparent decision-making, and sufficient investment for growth. Which governance design best reconciles cooperative principles with enterprise sustainability?", o: ["Investor-majority voting, since external capital must always determine strategic control in a cooperative enterprise", "Equal profit distribution regardless of individual contribution, risk, operating costs, or the specific ownership of contributed archival content", "Member voting rights, contribution-based surplus rules, professional management, audited accounts, and clearly defined exit and IP provisions", "Founder-controlled governance with members treated as suppliers, because centralized authority is essential to cooperative efficiency"], a: 2, h: "Sustainable cooperatives combine democratic member voting with contribution-based profit sharing and transparent governance." },
-  { q: "A final-year documentary producer is offered a large international co-production agreement. The partner will provide financing, equipment, and distribution but requests exclusive worldwide rights, control over final edits, access to raw footage, and perpetual use of the director’s likeness for promotion. Applying entrepreneurial, legal, and financial reasoning, what should the producer do before accepting?", o: ["Evaluate the production budget and financing alone, as rights and likeness provisions are distinct from the core business model of the venture.", "Conduct rights, control, valuation, risk, tax, and opportunity-cost analysis; negotiate scope, duration, approvals, revenue, and termination terms", "Reject automatically because any co-production agreement prevents the original producer from retaining legal or creative interests", "Accept immediately because international distribution and high financing automatically outweigh restrictions on ownership and creative control"], a: 1, h: "Always analyze contract scope, rights duration, creative control trade-offs, and opportunity costs before giving up IP." },
-  { q: "A media company is designing a regional expansion strategy for a subscription video platform. Pilot data shows strong urban adoption but weak rural retention, high payment failure rates, limited broadband access, language differences, and uncertainty about local content regulation. Which strategic approach best reflects advanced market and operations analysis?", o: ["Segment by geography and behaviour, localize content and payment channels, test infrastructure partnerships, assess regulation, and scale through measured pilots", "Target only urban subscribers, because weak rural retention proves that rural audiences are not a viable market segment", "Expand rapidly through mass advertising, because awareness and customer acquisition will resolve payment, infrastructure, and regulatory constraints", "Implement a standardized nationwide service model, as uniform branding and pricing structures minimize operational complexity and ensure consistent brand identity across regions."], a: 0, h: "Targeted expansion requires geographical segmentation, localized content/payments, infrastructure tests, and regulatory compliance." },
-  { q: "A university-based film venture has developed a working prototype for an AI-assisted subtitling tool. Tests show high technical accuracy, but independent filmmakers report that the pricing is unaffordable, translation quality varies across minority languages, and users distrust the handling of uploaded footage. Which innovation-evaluation conclusion is most defensible?", o: ["Technical feasibility is demonstrated, but desirability, inclusiveness, trust, and viability require further validation and redesign", "User distrust is irrelevant because data governance is an operational issue rather than part of the value proposition", "The prototype is market-ready because technical performance is the only essential condition for innovation commercialization", "The tool should be priced higher to signal quality, regardless of affordability or underserved-language performance"], a: 0, h: "Technical capability (feasibility) means nothing if pricing, user trust, and inclusivity (desirability/viability) are broken." },
-  { q: "A film-and-multimedia ecosystem has generated many prototypes but few surviving enterprises. Interviews reveal weak mentorship, limited investor confidence, poor customer discovery, unclear IP ownership, inadequate bookkeeping, and no post-incubation monitoring. Which intervention most directly addresses the ecosystem’s structural weakness?", o: ["Build a staged support pipeline covering validation, IP, finance, mentorship, investor readiness, operations, and post-incubation performance tracking", "Increase the number of pitch competitions, since more public presentations will independently correct enterprise-development weaknesses", "End university participation and transfer all responsibility to investors, since ecosystems mature when academic actors withdraw from commercialization support", "Fund only the most technologically advanced prototypes, because technical novelty is the principal predictor of venture survival"], a: 0, h: "Fixing high venture failure rates requires building an end-to-end support pipeline from validation to post-incubation tracking." },
-  { q: "A final-year film student is designing a cross-platform documentary ecosystem in which audiences contribute footage, local archivists verify provenance, universities provide research, telecom firms support distribution, and community organizations govern culturally sensitive access. The project must create public value while generating licensing income and preserving participant rights. Which theoretical model best explains its design?", o: ["Open, challenge-driven co-creation with distributed governance and hybrid value capture", "Product innovation measured only by audience size", "Traditional non-profit model relying on philanthropic donations and centralized management", "Closed innovation with linear technology transfer"], a: 0, h: "Combining crowd-sourced footage, research, distributed access rules, and mixed income models represents open, challenge-driven co-creation." },
-  { q: "A multimedia startup has developed a technically impressive immersive installation but has not identified a paying customer, tested accessibility, secured venue partners, or estimated maintenance costs. Its founders argue that technological novelty establishes a strong business opportunity.", o: ["Audience curiosity and technical novelty serve as sufficient indicators of a viable market opportunity", "Novelty requires validation of desirability, feasibility, viability, strategic fit, and resource requirements", "Prototype completion proves commercial readiness", "Patentability guarantees market demand"], a: 1, h: "Technological novelty alone is not an opportunity; it requires market validation across desirability, feasibility, and viability." },
-  { q: "A documentary producer receives funding from several sources: a government grant requiring public access, an investor demanding exclusive commercial rights, and community partners requiring consent over cultural materials. The producer must avoid mission drift while preserving financial sustainability. Which decision framework is most appropriate?", o: ["Prioritize investor returns over community and public obligations", "Select the largest funder as the automatic strategic leader", "Categorize all incoming funding as unrestricted capital to simplify the decision-making process", "Compare stakeholder obligations, rights, control, revenue, impact, compliance, and opportunity cost"], a: 3, h: "Managing competing funder demands requires comparing stakeholder duties, legal rights, revenue trade-offs, and mission alignment." },
-  { q: "A film company wants to measure whether its innovation programme creates durable value rather than isolated creative outputs. It tracks prototype conversion, customer validation, venture survival, recurring revenue, employment, IP governance, community benefit, environmental effects, and founder independence. Which measurement logic is being applied?", o: ["Single-metric creative productivity and output assessment", "Multi-dimensional innovation and ecosystem-performance assessment", "Audience-reach measurement only", "Purely financial investment appraisal"], a: 1, h: "Tracking survival, IP, jobs, financial health, and social impact applies a holistic, multi-dimensional ecosystem metric system." },
-  { q: "A Nigerian multimedia enterprise is formalizing a partnership among a director, an editor, a software developer, and an archive-owning community. Each contributes different resources and expects rights, revenue, and decision-making authority. Before production begins, which arrangement best reduces future conflict?", o: ["Founder control over all assets because creative leadership determines legal ownership", "Informal trust-based collaboration with rights negotiated after release", "Written agreements defining contributions, ownership, licensing, governance, revenue sharing, confidentiality, exit, and dispute resolution", "Equal ownership for all parties, irrespective of their individual contributions or any existing rights they may hold."], a: 2, h: "Preventing co-founder and partner disputes requires explicit written agreements covering IP rights, revenue splits, and governance." },
-  { q: "A final-year film studio plans a multilingual streaming service for independent African filmmakers. Its feasibility depends on rights clearance, localization, bandwidth, payment systems, creator incentives, regulatory compliance, and reliable delivery. The founders want to distinguish a promising concept from an investable opportunity. Which evaluation is theoretically strongest?", o: ["Treat technical novelty as proof that customers will pay and partners will participate", "Evaluate only production quality and postpone rights, cost, and distribution analysis until after launch", "Rely solely on market size and audience enthusiasm as sufficient evidence of the venture's long-term viability and potential for investment", "Integrate desirability, technical feasibility, operational capability, legal compliance, unit economics, scalability, and stakeholder value"], a: 3, h: "Distinguishing an idea from an opportunity requires proving desirability, technical feasibility, legal compliance, and unit economics." },
-  { q: "A university film ecosystem has incubated several projects, but graduates struggle to move from prototypes to viable enterprises. A diagnostic study finds weak university–industry links, limited access to capital, fragmented mentorship, poor IP knowledge, and no shared performance indicators. Which intervention best reflects ecosystem theory?", o: ["Establish a coordinating entity that links actors, resources, knowledge exchange, financing, IP support, mentorship, and measurable progression", "Focus only on patent production because intellectual property is the primary indicator of ecosystem maturity", "Increase the frequency of pitch events and networking mixers while leaving institutional relationships and post-incubation support structures unchanged", "Centralize all decisions within the university and restrict industry participation to occasional sponsorship"], a: 0, h: "Solving systemic incubation gaps requires a central coordinating body to connect universities, capital, mentorship, and IP support." },
-  { q: "A documentary producer receives an offer from an international platform that will finance production but demand perpetual worldwide exclusivity, control over final edits, ownership of raw footage, and unrestricted use of contributors’ likenesses. The producer must assess the offer as an entrepreneurial decision rather than merely a funding opportunity. Which analysis is most appropriate?", o: ["Compare financing benefits with rights valuation, editorial control, consent, revenue potential, strategic fit, risk, and opportunity cost", "Accept because international distribution automatically compensates for permanent rights transfer", "Evaluate the production budget against immediate cash flow while disregarding editorial control, contributor consent, and long-term asset value", "Reject because external finance is incompatible with independent production"], a: 0, h: "Balancing investor money against giving up perpetual control requires weighing capital injection against IP rights, creative control, and long-term asset value." },
-  { q: "A film enterprise introduces a data-driven commissioning system that predicts audience demand. Initial results increase mainstream content but reduce representation of minority-language creators. The company wants innovation without undermining cultural inclusion or stakeholder trust. Which governance response is most defensible?", o: ["Remove human oversight because algorithmic commissioning is inherently neutral", "Audit bias, improve dataset representation, retain human oversight, disclose limitations, and measure inclusion alongside commercial performance", "Discontinue all data-driven analytics, as algorithmic decision-making is fundamentally incompatible with the preservation of cultural diversity.", "Optimize only for predicted revenue because market demand defines responsible innovation"], a: 1, h: "Responsible AI commissioning demands dataset audits, bias reduction, human oversight, and diversity tracking." },
-  { q: "A multimedia company has strong audience engagement but weak enterprise performance. Projects frequently exceed budgets, rights documentation is incomplete, invoices are delayed, and production teams duplicate work. Management wants a diagnosis that connects finance, operations, and enterprise development. Which conclusion is strongest?", o: ["Improve budgeting, cash-flow controls, rights administration, workflow standardization, role clarity, and performance monitoring", "Measure success only through audience engagement because financial and operational indicators are secondary in creative industries", "Increase promotional spending because operational inefficiency is primarily a brand-awareness problem", "Produce more projects because volume will automatically correct cost overruns and delayed collections"], a: 0, h: "Fixing internal operational decay requires budget controls, rights audits, standardized production workflows, and clear roles." },
-  { q: "A final-year multimedia studio is developing a platform that allows communities to upload oral histories, universities to verify contextual information, filmmakers to license selected materials, and schools to access curated educational packages. The platform must protect contributors, generate recurring revenue, and remain adaptable as new partners join. Which analysis best captures the platform’s business and ecosystem logic?", o: ["Single-sided subscription model with no meaningful stakeholder interdependence", "Closed innovation model because expert verification replaces community participation", "Traditional charity model, as cultural preservation efforts typically preclude commercial licensing and revenue", "Multi-sided ecosystem with co-created value, tiered access, ethical IP governance, and diversified revenue"], a: 3, h: "Connecting uploaders, academic verifiers, licensing filmmakers, and schools creates a multi-sided ecosystem with co-created value." },
-  { q: "A film enterprise has strong audience demand but cannot determine whether its growth is financially sustainable. Its projects have different production costs, licensing terms, payment schedules, and revenue shares, while overhead is allocated inconsistently. Which financial-management approach would provide the most reliable basis for strategic decisions?", o: ["Project-level contribution analysis, consistent overhead allocation, cash-flow forecasting, and portfolio profitability review", "Gross profit alone, without considering timing, rights obligations, or shared overhead", "Monitoring aggregate annual revenue and total market share as the primary indicators of the enterprise's long-term venture health", "Audience engagement as a substitute for project-level financial measurement"], a: 0, h: "Ensuring multi-project financial health requires unit-level contribution tracking, overhead allocation rules, and cash forecasting." },
-  { q: "A Nigerian film startup wants to use generative AI to recreate historical environments. The proposed system was trained on unclear datasets, may reproduce copyrighted visual styles, and could misrepresent cultural symbols. The team also wants to use community interviews to improve authenticity. Which innovation-governance approach is most appropriate?", o: ["Rely on community consultation alone, without investigating training data or copyright ownership", "Treat generated images as unrestricted because AI systems, rather than humans, produce the final outputs", "Prioritize technical image quality over cultural review, as historical accuracy is determined solely by the visual fidelity of the output.", "Verify training-data provenance, obtain permissions, involve cultural stakeholders, disclose synthetic content, and assess bias and IP risk"], a: 3, h: "Ethical AI generation requires auditing dataset sources, clearing visual copyrights, consulting cultural stakeholders, and disclosing synthetic content." },
-  { q: "A university film incubator is selecting projects for limited early-stage support. One proposal has a novel technology but unclear users, while another applies existing tools to solve a documented access problem and has a tested pilot, committed partners, and a realistic implementation budget. Which evaluation principle should guide selection?", o: ["Fund the project with the largest possible market regardless of validation", "Assess opportunity quality through validated need, feasibility, strategic fit, execution capability, and potential value creation", "Rank projects primarily by technological novelty", "Assume that a functioning prototype provides sufficient evidence of a project's long-term commercial viability and market readiness"], a: 1, h: "Incubators prioritize validated customer problems, execution feasibility, and team capability over pure tech novelty." },
-  { q: "A multimedia company is moving from founder-led production to a vision-centric organization. The founder wants employees, community partners, and investors to understand the mission, share responsibility, and contribute ideas while maintaining accountability for results. Which organizational transition best reflects the course material?", o: ["From entrepreneurial leadership to purely administrative management, eliminating experimentation and calculated risk-taking", "From person-centred control to shared vision, distributed responsibility, reciprocal value, and structured execution", "From shared vision to founder secrecy, protecting knowledge as the main source of competitive advantage", "From individual leadership to complete absence of hierarchy or performance accountability"], a: 1, h: "Transitioning away from a person-centric bottleneck requires sharing the core vision, delegating authority, and building clear accountability systems." },
-  { q: "A final-year multimedia team is designing a platform that connects independent filmmakers with schools, festivals, telecom operators, cultural institutions, and diaspora audiences. The platform will provide rights-cleared content, localized versions, educational packages, and analytics. Its viability depends on coordinating complementary actors rather than simply producing another catalogue of films. Which ecosystem and business-model interpretation is most accurate?", o: ["A franchise model in which every participating institution purchases an identical operating format", "A multi-sided innovation ecosystem with complementary partners, co-created value, differentiated channels, and multiple revenue streams", "A conventional linear value chain in which the platform creates value independently of external actors", "A product innovation model where success is driven primarily by the novelty and volume of the film catalogue rather than partner integration"], a: 1, h: "Connecting independent creators with institutions, telecoms, and schools creates a multi-sided ecosystem dependent on complementary partnerships." },
-  { q: "A documentary archive contains recordings made by several communities over many decades. Some contributors are deceased, some materials contain identifiable individuals, and some communities permit educational access but prohibit commercial use. A platform intends to license selected materials to filmmakers and universities. Which governance structure best reflects advanced entrepreneurial, legal, and ethical reasoning?", o: ["Copyright registration of the platform as a substitute for contributor permissions", "A single blanket licence obtained from the archive administrator", "Provenance tracking, layered permissions, informed consent, privacy safeguards, cultural protocols, and differentiated licensing", "Treating all historical recordings as public domain to simplify licensing and reduce administrative overhead for the platform"], a: 2, h: "Managing archival media ethically requires tracking origin, respecting community cultural protocols, obtaining informed consent, and using tiered permissions." },
-  { q: "A virtual-production company is deciding whether to purchase expensive motion-capture equipment, rent it from a specialist studio, form a university partnership, or outsource the work. Demand is uncertain, equipment depreciates rapidly, and the company’s competitive advantage may depend on proprietary workflows. Which decision framework is most appropriate?", o: ["Compare total cost of ownership, utilization, flexibility, speed, quality control, IP exposure, capability development, and strategic fit", "Purchase the equipment because ownership always provides the lowest long-term cost", "Outsource the activity because external suppliers eliminate all operational and IP risks", "Prioritize the newest technology, assuming that technical sophistication and hardware superiority are the primary drivers of competitive advantage."], a: 0, h: "Make-or-buy decisions rely on evaluating total cost of ownership, utilization rates, strategic flexibility, and IP protection." },
-  { q: "A film enterprise introduces a participatory commissioning system in which audience communities propose stories, filmmakers develop prototypes, researchers verify factual claims, and funders support projects through staged releases. The company evaluates proposals using cultural relevance, audience evidence, production feasibility, rights clarity, financial viability, and social impact. Which innovation-process interpretation is strongest?", o: ["Iterative open innovation combining idea mobilization, screening, experimentation, commercialization, and diffusion", "Closed innovation because external audiences contribute only during the idea stage", "Brainstorming alone because proposal generation is the central activity", "Disruptive innovation driven by the shift toward staged funding and decentralized production models"], a: 0, h: "Collaborative story gathering, prototyping, external fact-verification, and staged funding represent an open, iterative innovation process." },
-  { q: "A Nigerian multimedia enterprise has grown from student projects into a formal company. It now manages commissioned films, subscription content, training programmes, and archival licensing. The founders want to attract investment without losing accountability or creating conflicts over jointly developed IP. Which institutionalization strategy is most defensible?", o: ["Formal governance, accurate financial records, documented IP ownership, defined decision rights, compliance systems, and transparent investor agreements", "Founder secrecy, informal agreements, and centralized control over all creative and financial information", "Reliance on personal trust, because formal contracts can restrict creativity and weaken entrepreneurial relationships", "Rapid conversion to a public company, bypassing intermediate governance stages and ignoring current scale or capital-market requirements"], a: 0, h: "Securing investment cleanly requires formal legal governance, audited financials, clear IP documentation, and defined investor terms." },
-  { q: "A final-year multimedia enterprise is designing a rights-cleared digital archive for Nigerian oral histories. Communities retain authority over culturally restricted materials; filmmakers receive time-limited licences; schools access curated educational packages; and revenue is shared with contributors. Which business-model interpretation is most theoretically accurate?", o: ["Closed innovation model because community participation replaces external collaboration", "Multi-sided social enterprise with tiered access, co-created value, ethical IP governance, and diversified revenue", "Direct-sales model focused on one-time transactions with end users and minimal stakeholder engagement", "Traditional charity with no commercial value-capture mechanism"], a: 1, h: "Combining community governance, educational access, licensing revenue, and revenue splits represents a multi-sided social enterprise." },
-  { q: "A film startup has a technically functional AI subtitling prototype but cannot yet demonstrate accuracy in minority languages, user trust, willingness to pay, data-security compliance, or integration with existing post-production workflows. Applying the innovation process, what should occur before commercialization?", o: ["Prioritize patent registration and intellectual property filings to secure market position before conducting user or operational validation", "Large-scale advertising before testing accuracy, trust, or willingness to pay", "Immediate commercialization because a working prototype proves market readiness", "Controlled experimentation with target users, technical validation, rights and privacy review, pricing tests, and workflow pilots"], a: 3, h: "Before commercial launch, an unvalidated prototype must undergo controlled testing for technical accuracy, privacy, user trust, and pricing." },
-  { q: "A university-backed production venture is moving from founder-led projects to a portfolio of films, training services, and licensing products. The founders want to preserve creative autonomy while enabling staff to share the mission, make accountable decisions, and develop new opportunities. Which organizational transition best reflects sustainable entrepreneurship?", o: ["Person-centric enterprise with centralized knowledge and founder-only decision-making", "Bureaucratic enterprise that prioritizes rigid operational consistency and eliminates experimentation to minimize risk", "Fully unstructured enterprise without hierarchy, performance measures, or defined responsibility", "Vision-centric enterprise with delegated authority, shared risk and rewards, clear accountability, and aligned innovation"], a: 3, h: "Sustaining a multi-project enterprise requires shifting to a vision-centric structure with delegated authority and shared accountability." },
-  { q: "A documentary company evaluates a proposed international expansion using audience data, competitor analysis, PESTEL, partner mapping, production capacity, cash-flow projections, rights requirements, and pilot-market results. The evidence reveals strong demand but unreliable payment infrastructure and costly localization. Which conclusion best demonstrates entrepreneurial opportunity evaluation?", o: ["Market size outweighs infrastructure, regulatory, operational, and localization constraints", "The opportunity is attractive but requires staged entry, localization partnerships, payment adaptation, and revised financial assumptions", "A successful pilot market test eliminates the need for further country-specific research, regulatory compliance analysis, and local mapping.", "Strong demand proves immediate nationwide expansion is viable"], a: 1, h: "Navigating cross-border constraints like payment barriers and localization costs demands staged entry and adapted business assumptions." },
-  { q: "A film and multimedia ecosystem wants to measure whether its incubation programme contributes to regional development rather than merely producing pitch-deck activity. It tracks venture survival, customer validation, employment, investment attracted, IP commercialization, university–industry collaboration, inclusion, environmental outcomes, and founder independence. Which evaluation approach is being applied?", o: ["Balanced ecosystem assessment combining enterprise, innovation, economic, social, environmental, and network outcomes", "Financial-performance assessment based only on venture revenue and investor returns", "Institutional assessment based only on university research publications and patent applications", "Creative-output assessment based solely on the volume of films and prototypes produced within the ecosystem"], a: 0, h: "Measuring real regional impact requires a balanced ecosystem evaluation across venture survival, jobs, investment, IP, and social outcomes." }
-      
-  
-  // You can safely paste up to 2000+ questions right here!
+  {
+    "q": "Entrepreneurship is described in the introductory module as the process of",
+    "o": [
+      "designing, launching and running a new business, often with a creative or innovative approach",
+      "performing routine duties in an established organisation without pursuing opportunities",
+      "managing public revenue on behalf of government",
+      "buying goods for personal consumption"
+    ],
+    "a": 0,
+    "h": "Consider the process of creating and operating a venture."
+  },
+  {
+    "q": "An employee who behaves entrepreneurially within a large organisation to develop a new product or service is a(n)",
+    "o": [
+      "necessity entrepreneur",
+      "intrapreneur",
+      "lifestyle entrepreneur",
+      "independent franchisee"
+    ],
+    "a": 1,
+    "h": "The activity takes place inside an existing organisation."
+  },
+  {
+    "q": "Which statement best distinguishes opportunity-driven entrepreneurs from necessity entrepreneurs?",
+    "o": [
+      "Opportunity-driven entrepreneurs never take risks",
+      "Necessity entrepreneurs must always have access to large capital",
+      "Opportunity-driven entrepreneurs spot or create opportunities, while necessity entrepreneurs may start because they need a livelihood",
+      "There is no difference between the two categories"
+    ],
+    "a": 2,
+    "h": "Focus on the motivation for starting the venture."
+  },
+  {
+    "q": "A person who starts a small business after losing a job because they need an alternative source of income is most closely described as a",
+    "o": [
+      "social entrepreneur",
+      "technopreneur",
+      "intrapreneur",
+      "necessity entrepreneur"
+    ],
+    "a": 3,
+    "h": "The venture is primarily a response to limited employment alternatives."
+  },
+  {
+    "q": "The introductory entrepreneurship slides associate social entrepreneurs most closely with",
+    "o": [
+      "societal change and a mission guided by the triple bottom line",
+      "maximising personal income without regard to social outcomes",
+      "developing technology products exclusively",
+      "operating only within large corporations"
+    ],
+    "a": 0,
+    "h": "Their motivation extends beyond conventional commercial returns."
+  },
+  {
+    "q": "A technopreneur is best described as an entrepreneur who",
+    "o": [
+      "builds a business around a preferred personal lifestyle",
+      "leverages technology to build a business",
+      "operates only in the agricultural sector",
+      "works as an entrepreneur inside a government ministry"
+    ],
+    "a": 1,
+    "h": "The defining feature is the use of technology in venture creation."
+  },
+  {
+    "q": "A lifestyle entrepreneur primarily builds a business around",
+    "o": [
+      "the need to replace a lost job",
+      "the objective of becoming a public company",
+      "a personal passion and a desired way of life",
+      "the requirement to serve as an employee of a large firm"
+    ],
+    "a": 2,
+    "h": "The venture is shaped by the founder’s preferred lifestyle."
+  },
+  {
+    "q": "Which combination reflects traits listed in the introductory entrepreneurship slides?",
+    "o": [
+      "Avoidance of change, dependence and fear of feedback",
+      "Preference for certainty and resistance to learning",
+      "Reluctance to take responsibility and lack of curiosity",
+      "Observation, passion, positive thinking, creativity and resilience"
+    ],
+    "a": 3,
+    "h": "The module lists several behavioural traits associated with entrepreneurs."
+  },
+  {
+    "q": "The question ‘Are entrepreneurs born or made?’ raises the issue of",
+    "o": [
+      "whether entrepreneurial capabilities are inherited, developed through learning, or shaped by both",
+      "whether every entrepreneur must have a university degree",
+      "whether entrepreneurs must begin with equal financial resources",
+      "whether business ownership is restricted to people with particular family backgrounds"
+    ],
+    "a": 0,
+    "h": "The lecture presents this as a question for discussion rather than a fixed conclusion."
+  },
+  {
+    "q": "In the introductory module, a vision-centric organisation differs from a person-centric one because it",
+    "o": [
+      "keeps all ideas and knowledge with the founder",
+      "shares and embeds the vision among people prepared to share risks and rewards",
+      "prevents employees from contributing to the business",
+      "depends on one individual to make every operational decision"
+    ],
+    "a": 1,
+    "h": "Consider how the founder treats ideas, responsibility and shared ownership."
+  },
+  {
+    "q": "Which sequence most closely follows the entrepreneurial process outlined in the introductory slides?",
+    "o": [
+      "Register a company, hire staff, advertise, then search for a problem",
+      "Borrow money, purchase equipment, open a shop, then identify customers",
+      "Spot a gap, generate ideas, evaluate the opportunity, develop a plan, implement and appraise",
+      "Choose a logo, open a bank account, employ an accountant and close the venture"
+    ],
+    "a": 2,
+    "h": "The process begins with recognising a gap and continues through evaluation and review."
+  },
+  {
+    "q": "Why does the introductory module emphasise identifying a gap before developing a business concept?",
+    "o": [
+      "A gap guarantees that competitors will not enter the market",
+      "A gap removes the need for a business plan",
+      "A gap makes market research unnecessary",
+      "The product or service should respond to an existing or created need"
+    ],
+    "a": 3,
+    "h": "The slides connect entrepreneurial ideas to needs and opportunities."
+  },
+  {
+    "q": "Which factor is specifically listed for evaluating a venture opportunity?",
+    "o": [
+      "Profitability of the business venture",
+      "The founder’s preferred office decoration",
+      "The number of social media followers owned by the founder",
+      "The age of the oldest competitor"
+    ],
+    "a": 0,
+    "h": "The opportunity assessment considers whether the venture can be commercially viable."
+  },
+  {
+    "q": "The introductory slides advise that a business plan should include which set of plans?",
+    "o": [
+      "Only a promotional slogan and company logo",
+      "Vision, mission, corporate strategy, operating context, technology, marketing, functional and financial plans",
+      "Only the founder’s biography and personal goals",
+      "Only the business name and proposed opening date"
+    ],
+    "a": 1,
+    "h": "The slides identify several connected planning areas."
+  },
+  {
+    "q": "Milestones in an entrepreneurial plan should be SMART and should also",
+    "o": [
+      "remain unchanged even when circumstances change",
+      "be based entirely on the founder’s personal preferences",
+      "allow for review and flexibility",
+      "exclude customer feedback"
+    ],
+    "a": 2,
+    "h": "The slides pair SMART milestones with the need to review and adapt."
+  },
+  {
+    "q": "Creativity is defined in the idea-generation slides as",
+    "o": [
+      "the process of collecting tax from newly registered businesses",
+      "the act of selling an existing product at a lower price",
+      "the use of technology to automate every business activity",
+      "producing something new and original"
+    ],
+    "a": 3,
+    "h": "The definition focuses on originality and idea production."
+  },
+  {
+    "q": "Which of the following is identified as a creativity skill in the idea-generation material?",
+    "o": [
+      "Fluency",
+      "Tax compliance",
+      "Inventory valuation",
+      "Franchising"
+    ],
+    "a": 0,
+    "h": "The slide lists this alongside originality, flexibility and elaboration."
+  },
+  {
+    "q": "Innovation is described in the idea-generation slides as",
+    "o": [
+      "the ability to memorise existing business procedures",
+      "the process of making improvements by adding something new",
+      "the act of registering a company with a regulator",
+      "the process of replacing all employees with machines"
+    ],
+    "a": 1,
+    "h": "Distinguish the improvement or introduction of something new from idea generation."
+  },
+  {
+    "q": "Which of the following is listed as a source of entrepreneurial ideas?",
+    "o": [
+      "Avoiding customer interaction",
+      "Maintaining existing routines without observation",
+      "Market gaps",
+      "Refusing to use available information"
+    ],
+    "a": 2,
+    "h": "The module lists several sources from the business environment and personal experience."
+  },
+  {
+    "q": "The idea-generation module identifies which of the following as a reason for using idea-generation techniques?",
+    "o": [
+      "To avoid challenging established practices",
+      "To prevent continuous innovation",
+      "To eliminate the need to understand customers",
+      "To explore new opportunities and challenge conventions"
+    ],
+    "a": 3,
+    "h": "Consider the stated benefits of structured idea generation."
+  },
+  {
+    "q": "The IR3 process model consists of",
+    "o": [
+      "Inspiration, Research, Representation and Refinement",
+      "Investigation, Registration, Revenue and Reporting",
+      "Ideation, Risk, Regulation and Returns",
+      "Innovation, Resources, Relationships and Results"
+    ],
+    "a": 0,
+    "h": "Recall the four stages named in the slides."
+  },
+  {
+    "q": "Within the IR3 model, the Research stage involves",
+    "o": [
+      "selling the final product to customers",
+      "identifying the problem and collecting resources needed to solve it",
+      "registering the business name",
+      "evaluating the final financial statements"
+    ],
+    "a": 1,
+    "h": "Research follows inspiration and helps establish the problem and available resources."
+  },
+  {
+    "q": "In the IR3 model, representing an idea may involve",
+    "o": [
+      "launching a full-scale business immediately",
+      "writing a tax return",
+      "sketching ideas, creating models and actively testing them",
+      "recruiting a permanent workforce"
+    ],
+    "a": 2,
+    "h": "This stage makes an idea more concrete so it can be examined."
+  },
+  {
+    "q": "The Refinement stage of the IR3 model is concerned with",
+    "o": [
+      "identifying the founder’s preferred business name",
+      "raising funds from a bank",
+      "selecting a tax category",
+      "evaluating representations and making improvements"
+    ],
+    "a": 3,
+    "h": "The stage uses evaluation to improve what has been developed."
+  },
+  {
+    "q": "Alex Faickney Osborn’s brainstorming technique seeks to",
+    "o": [
+      "generate as many ideas as possible for a specific problem",
+      "select one idea before alternatives are considered",
+      "prevent participants from contributing unusual suggestions",
+      "replace research with immediate product launch"
+    ],
+    "a": 0,
+    "h": "The technique encourages spontaneous contributions."
+  },
+  {
+    "q": "According to the idea-generation slides, brainstorming can be conducted",
+    "o": [
+      "only by professional consultants",
+      "individually or in groups",
+      "only through artificial intelligence",
+      "only after a product has entered the market"
+    ],
+    "a": 1,
+    "h": "The module names two ways of carrying out the technique."
+  },
+  {
+    "q": "Bob Eberle’s SCAMPER model is presented as a technique for",
+    "o": [
+      "calculating business taxes",
+      "measuring employee attendance",
+      "generating, modifying or improving ideas systematically",
+      "determining the legal ownership of a company"
+    ],
+    "a": 2,
+    "h": "It uses guided questions to encourage structured creativity."
+  },
+  {
+    "q": "Edward de Bono’s Six Thinking Hats helps individuals or groups to",
+    "o": [
+      "avoid considering opposing views",
+      "make decisions using only financial information",
+      "rank employees according to productivity",
+      "examine an issue from different perspectives through parallel thinking"
+    ],
+    "a": 3,
+    "h": "The method moves participants beyond habitual ways of thinking."
+  },
+  {
+    "q": "The Jobs-to-Be-Done framework focuses primarily on",
+    "o": [
+      "the task, goal or need a customer is trying to accomplish",
+      "the product features a company wants to advertise",
+      "the demographic category to which every buyer belongs",
+      "the number of employees needed to manufacture a product"
+    ],
+    "a": 0,
+    "h": "The framework asks what progress a customer is seeking in a particular context."
+  },
+  {
+    "q": "The statement ‘People don’t buy a drill; they buy a hole’ illustrates the principle that",
+    "o": [
+      "customers always prefer the most expensive product",
+      "customers seek the outcome or job a product helps them achieve",
+      "product specifications are irrelevant in every market",
+      "customers purchase products only because of advertising"
+    ],
+    "a": 1,
+    "h": "Focus on the customer’s desired outcome rather than the tool itself."
+  },
+  {
+    "q": "Lean Startup ideation uses which cycle to test and refine ideas?",
+    "o": [
+      "Plan–organise–staff",
+      "Research–register–tax",
+      "Build–measure–learn",
+      "Advertise–sell–expand"
+    ],
+    "a": 2,
+    "h": "The process relies on iterative testing and learning."
+  },
+  {
+    "q": "A minimum viable product (MVP) is used in the Lean Startup approach mainly to",
+    "o": [
+      "replace the need for customer feedback",
+      "guarantee immediate profitability",
+      "serve as the final product with every planned feature",
+      "test an idea with a basic version before committing to full investment"
+    ],
+    "a": 3,
+    "h": "The MVP supports early validation of customer needs."
+  },
+  {
+    "q": "The idea-generation slides distinguish classic ideation from modern ideation by noting that modern ideation",
+    "o": [
+      "integrates digital collaboration and AI tools to support creativity, speed and data-driven innovation",
+      "depends exclusively on individual paper-based brainstorming",
+      "rejects research and evidence in favour of intuition",
+      "is limited to businesses operating in the technology sector"
+    ],
+    "a": 0,
+    "h": "The comparison is about the methods and tools used."
+  },
+  {
+    "q": "The use of ChatGPT for idea prompts, Midjourney for visual prototypes and Miro AI for digital mind maps illustrates",
+    "o": [
+      "the replacement of all human judgement by software",
+      "AI-powered creativity tools",
+      "the legal registration of intellectual property",
+      "the preparation of financial statements"
+    ],
+    "a": 1,
+    "h": "The slides provide these as examples of AI tools supporting creative work."
+  },
+  {
+    "q": "A business model is defined in the slides as",
+    "o": [
+      "a document containing only a company’s annual accounts",
+      "a schedule of employee shifts",
+      "how a company creates, delivers and captures value",
+      "a government licence to begin trading"
+    ],
+    "a": 2,
+    "h": "The definition connects value creation, delivery and capture."
+  },
+  {
+    "q": "Which comparison correctly distinguishes a business model, business strategy and business plan?",
+    "o": [
+      "The model is the roadmap, the strategy is the engine and the plan is the navigation",
+      "The model is the company registration, the strategy is the tax return and the plan is the logo",
+      "The model is the advertising budget, the strategy is the staff list and the plan is the product label",
+      "The model is the engine for creating value, strategy is navigation and the plan is the roadmap"
+    ],
+    "a": 3,
+    "h": "Recall the three metaphors used in the business-model slides."
+  },
+  {
+    "q": "In the direct sales model, revenue is generated mainly through",
+    "o": [
+      "salespeople or agents who sell directly to customers, often through demonstrations or presentations",
+      "customers paying a recurring fee for online access",
+      "independent franchisees paying licensing fees",
+      "customers using a basic service free of charge and paying for premium features"
+    ],
+    "a": 0,
+    "h": "The model does not depend on a fixed retail location."
+  },
+  {
+    "q": "A franchisee typically",
+    "o": [
+      "creates an entirely unrelated business with no connection to an established brand",
+      "purchases the right to operate using another organisation’s business strategy or model under agreed conditions",
+      "receives free products without any commercial obligations",
+      "acts as an employee without an ownership or operating role"
+    ],
+    "a": 1,
+    "h": "The franchise relationship involves an established model and agreed payments or terms."
+  },
+  {
+    "q": "Which statement best describes the freemium business model?",
+    "o": [
+      "Every customer pays the same fee before accessing any service",
+      "A business sells products only through independent sales agents",
+      "A basic service is offered free, while advanced features are available as paid add-ons",
+      "Customers pay once for permanent ownership of a physical outlet"
+    ],
+    "a": 2,
+    "h": "The model combines a free basic tier with premium options."
+  },
+  {
+    "q": "A business that charges customers at regular intervals for continued access to a service uses the",
+    "o": [
+      "direct sales model",
+      "franchise model",
+      "freemium model",
+      "subscription model"
+    ],
+    "a": 3,
+    "h": "The defining feature is recurring payment for access."
+  },
+  {
+    "q": "Business model innovation differs from product or process innovation because it",
+    "o": [
+      "can significantly affect multiple components of how a business creates, delivers and captures value",
+      "is limited to changing the physical appearance of a product",
+      "involves changing only the company’s registered name",
+      "does not influence competitiveness or business growth"
+    ],
+    "a": 0,
+    "h": "The slides describe changes to the business model’s underlying components."
+  },
+  {
+    "q": "The business-model slides use Amazon, Apple and Skype to illustrate that",
+    "o": [
+      "successful businesses must always own physical infrastructure",
+      "business success can result from an innovative business model, not only from an individual product",
+      "business models are relevant only to online retailers",
+      "traditional business models cannot be changed"
+    ],
+    "a": 1,
+    "h": "The examples focus on unusual ways of creating and delivering value."
+  },
+  {
+    "q": "A business model initiative should be assessed for",
+    "o": [
+      "the number of pages in its business plan",
+      "the founder’s popularity among friends",
+      "viability and sustainability over time, not merely immediate money",
+      "whether it avoids all forms of competition"
+    ],
+    "a": 2,
+    "h": "The slides caution against assessing a model only by money."
+  },
+  {
+    "q": "Marketing is described in the sales and marketing slides as the management process through which",
+    "o": [
+      "a company registers its legal ownership",
+      "a government collects revenue from consumers",
+      "employees are assigned production duties",
+      "goods and services move from an idea to the customer, with focus on customer needs and satisfaction"
+    ],
+    "a": 3,
+    "h": "The definition emphasises the movement from idea to customer."
+  },
+  {
+    "q": "A virtual market differs from a physical market because in a virtual market",
+    "o": [
+      "buyers and sellers transact without meeting physically in the same place",
+      "buyers and sellers must gather at a market square",
+      "all transactions are conducted using cash only",
+      "products cannot be advertised or compared"
+    ],
+    "a": 0,
+    "h": "The slides use online marketplaces as examples."
+  },
+  {
+    "q": "The potential market consists of",
+    "o": [
+      "people who have enough money and legal permission to buy the product",
+      "people in the total population who have an interest in acquiring the product",
+      "the segment a business has already decided to serve",
+      "only people who have previously purchased the product"
+    ],
+    "a": 1,
+    "h": "It is the first narrowing of the total population in the market definition."
+  },
+  {
+    "q": "The available market consists of people in the potential market who",
+    "o": [
+      "have already become loyal customers",
+      "are legally permitted to buy but have no purchasing resources",
+      "have enough money to buy the product",
+      "have been selected as the business’s employees"
+    ],
+    "a": 2,
+    "h": "The distinction is based on purchasing power."
+  },
+  {
+    "q": "The qualified available market is the group that",
+    "o": [
+      "has shown interest but cannot afford the product",
+      "includes every person in the country",
+      "has already purchased the product",
+      "is in the available market and is legally permitted to acquire the product"
+    ],
+    "a": 3,
+    "h": "This category adds legal eligibility to interest and purchasing power."
+  },
+  {
+    "q": "The target market is",
+    "o": [
+      "the segment of the qualified available market that the business has decided to serve",
+      "the entire population of a country",
+      "every person who has heard about the product",
+      "the group of suppliers that provides raw materials"
+    ],
+    "a": 0,
+    "h": "The business deliberately selects this segment for its marketing efforts."
+  },
+  {
+    "q": "Which of the following is one of the four market segmentation categories listed in the Concept to Market slides?",
+    "o": [
+      "Operational",
+      "Geographic",
+      "Regulatory",
+      "Accounting"
+    ],
+    "a": 1,
+    "h": "The slides list demographic, behavioural, geographic and psychographic segmentation."
+  },
+  {
+    "q": "Operations management refers to the activities, decisions and responsibilities involved in managing resources dedicated to the",
+    "o": [
+      "promotion and advertising of products only",
+      "production and delivery of goods and services",
+      "registration of businesses with government agencies",
+      "collection of personal income tax"
+    ],
+    "a": 1,
+    "h": "The definition focuses on the resources used to produce and deliver an offering."
+  },
+  {
+    "q": "In the overlap between core business functions, which role is assigned to finance?",
+    "o": [
+      "Generating demand for a product or service",
+      "Creating the product or service",
+      "Designing the layout of production facilities",
+      "Collecting money, paying bills and providing funding for sustainable operations"
+    ],
+    "a": 3,
+    "h": "The slides distinguish finance from marketing and operations."
+  },
+  {
+    "q": "Which of the following is specifically listed as an operations management function?",
+    "o": [
+      "Selecting processes and technology",
+      "Writing the company’s mission statement only",
+      "Registering trademarks",
+      "Conducting a national census"
+    ],
+    "a": 0,
+    "h": "The operations slides list decisions about facilities, processes and technology."
+  },
+  {
+    "q": "An operations manager deciding the amount of raw material required for production is addressing which key decision?",
+    "o": [
+      "Where",
+      "What",
+      "Who",
+      "When"
+    ],
+    "a": 1,
+    "h": "The slides identify five key questions for operations managers."
+  },
+  {
+    "q": "Deciding when work should be scheduled or when supplies should be ordered relates to which operations decision?",
+    "o": [
+      "How",
+      "Where",
+      "When",
+      "Who"
+    ],
+    "a": 2,
+    "h": "This decision concerns timing and scheduling."
+  },
+  {
+    "q": "Which statement about responsibility for effective operations is consistent with the lecture?",
+    "o": [
+      "Only the operations manager contributes to operational effectiveness",
+      "Only senior executives are responsible for operations",
+      "Operational effectiveness is the responsibility of suppliers alone",
+      "The operations manager oversees the function, but everyone plays a role in ensuring effective operations"
+    ],
+    "a": 3,
+    "h": "The slides distinguish formal oversight from shared responsibility."
+  },
+  {
+    "q": "The strategic role of operations management includes cost, quality, speed of delivery and",
+    "o": [
+      "flexibility",
+      "celebrity endorsement",
+      "political affiliation",
+      "personal lifestyle"
+    ],
+    "a": 0,
+    "h": "The lecture identifies four dimensions of operational competitiveness."
+  },
+  {
+    "q": "A firm redesigns its workflow so it can respond quickly when customers request different product configurations. This illustrates operational",
+    "o": [
+      "cost reduction only",
+      "flexibility",
+      "tax planning",
+      "market segmentation"
+    ],
+    "a": 1,
+    "h": "The key idea is the ability to adjust product variety and processes."
+  },
+  {
+    "q": "Which of the following belongs to the operations management functions listed in the slides?",
+    "o": [
+      "Developing a national tax policy",
+      "Setting the company’s political position",
+      "Managing inventory and supply chain activities",
+      "Determining the exchange rate"
+    ],
+    "a": 2,
+    "h": "Look for a function concerned with resources and the flow of production."
+  },
+  {
+    "q": "The transformational process in operations management is concerned with",
+    "o": [
+      "the legal registration of a company",
+      "the founder’s personal investment portfolio",
+      "the promotion of products through social media",
+      "converting inputs into outputs through operational activities"
+    ],
+    "a": 3,
+    "h": "The concept links resources entering a process with the goods or services produced."
+  },
+  {
+    "q": "Which of the following is a reason for keeping financial records according to the financial management slides?",
+    "o": [
+      "To know the current position of the business",
+      "To avoid comparing business performance over time",
+      "To remove the need for planning",
+      "To guarantee that every transaction produces a profit"
+    ],
+    "a": 0,
+    "h": "The slides identify several management uses of financial information."
+  },
+  {
+    "q": "Which item should be recorded as part of a business’s accounting records?",
+    "o": [
+      "Only the business’s advertising slogans",
+      "All capital invested in the business",
+      "Only cash received from profitable sales",
+      "Only assets that are physically visible to customers"
+    ],
+    "a": 1,
+    "h": "The accounting-records list begins with the capital invested."
+  },
+  {
+    "q": "A business wants to know what it owes suppliers and what customers owe it. Which records are relevant?",
+    "o": [
+      "Branding and promotional records",
+      "Staff attendance records",
+      "Records of debts owed by and to the business",
+      "Customer preference surveys only"
+    ],
+    "a": 2,
+    "h": "The financial management slides explicitly include these balances."
+  },
+  {
+    "q": "Which set of items is included among the accounting records listed in the financial management module?",
+    "o": [
+      "Staff birthdays, office decorations and social events",
+      "Only monthly sales targets",
+      "Only the business’s bank account password",
+      "Inventory movement and balances, cash and assets owned by the business"
+    ],
+    "a": 3,
+    "h": "The slides list records relating to stock, cash and business assets."
+  },
+  {
+    "q": "A good financial recording system should be",
+    "o": [
+      "simple to use, easy to understand, reliable, accurate, consistent and timely",
+      "complex, difficult to interpret and expensive to maintain",
+      "based on memory and updated only when a loan is required",
+      "designed to record income while excluding expenses"
+    ],
+    "a": 0,
+    "h": "The module lists several qualities of a useful recording system."
+  },
+  {
+    "q": "Which of the following is identified as a component of a financial statement?",
+    "o": [
+      "Marketing funnel",
+      "Cash flow statement",
+      "Business registration certificate",
+      "Customer complaint log"
+    ],
+    "a": 1,
+    "h": "The slides list the income statement, balance sheet, cash flow statement, notes and changes in equity."
+  },
+  {
+    "q": "For SMEs, the financial management slides identify which records as the financial statements to keep?",
+    "o": [
+      "Cash flow statement and tax clearance certificate only",
+      "Marketing plan and inventory catalogue",
+      "Income statement, balance sheet and notes of accounts",
+      "Business plan and customer database"
+    ],
+    "a": 2,
+    "h": "The slides specifically identify a shorter set for small and medium enterprises."
+  },
+  {
+    "q": "The income statement is also known as the",
+    "o": [
+      "statement of changes in ownership",
+      "cash position report",
+      "statement of financial position",
+      "profit and loss account"
+    ],
+    "a": 3,
+    "h": "The lecture gives both names for this statement."
+  },
+  {
+    "q": "An income statement reports a company’s financial performance over",
+    "o": [
+      "a specific accounting period",
+      "the entire lifetime of the founder",
+      "the period before the company was registered",
+      "only the days when the business made a profit"
+    ],
+    "a": 0,
+    "h": "The reporting period is an important part of the definition."
+  },
+  {
+    "q": "The balance of an income statement may show",
+    "o": [
+      "only the total number of customers",
+      "a profit or a loss",
+      "the number of shareholders",
+      "the company’s legal ownership category"
+    ],
+    "a": 1,
+    "h": "It results from comparing revenue and expenses."
+  },
+  {
+    "q": "Which item is identified in the financial management slides as an element of an income statement?",
+    "o": [
+      "Shareholder voting rights",
+      "Business premises permit",
+      "Operating revenue",
+      "Customer satisfaction score"
+    ],
+    "a": 2,
+    "h": "The slides begin the list of income statement elements with this item."
+  },
+  {
+    "q": "Taxation is defined in the module as a means by which governments",
+    "o": [
+      "provide private loans to every business",
+      "control the prices of all products directly",
+      "register every new company",
+      "finance expenditure by imposing charges on individuals, groups and corporate citizens"
+    ],
+    "a": 3,
+    "h": "The definition connects taxation to government expenditure and taxpayers."
+  },
+  {
+    "q": "Which of the following is identified as an objective of taxation?",
+    "o": [
+      "Redistribution of wealth",
+      "Elimination of all private businesses",
+      "Guaranteeing equal profits for all companies",
+      "Replacing every form of public infrastructure"
+    ],
+    "a": 0,
+    "h": "The module lists revenue generation, redistribution, stabilisation, regulation and infrastructure."
+  },
+  {
+    "q": "Nigeria’s tax system is described in the module as having",
+    "o": [
+      "two tiers: federal and state",
+      "three tiers: federal, state and local government",
+      "four tiers: federal, state, local and corporate",
+      "one central tier for all taxes"
+    ],
+    "a": 1,
+    "h": "Recall the structure stated in the taxation slides."
+  },
+  {
+    "q": "Which institution is identified as administering major federal taxes such as Companies Income Tax and Value Added Tax?",
+    "o": [
+      "State Internal Revenue Service",
+      "Corporate Affairs Commission",
+      "Federal Inland Revenue Service",
+      "Local Government Council"
+    ],
+    "a": 2,
+    "h": "The module names the federal revenue authority."
+  },
+  {
+    "q": "Pay-As-You-Earn (PAYE) is listed under which tier of Nigeria’s tax system in the module?",
+    "o": [
+      "Federal tier",
+      "Local government tier",
+      "Private sector tier",
+      "State tier"
+    ],
+    "a": 3,
+    "h": "The slides group PAYE with state-level taxes."
+  },
+  {
+    "q": "Which of the following is listed as a local government tax or levy in the tax module?",
+    "o": [
+      "Tenement rates",
+      "Companies Income Tax",
+      "Petroleum Profits Tax",
+      "Education Tax"
+    ],
+    "a": 0,
+    "h": "The local tier includes certain property, market and motor-park related charges."
+  },
+  {
+    "q": "A tax paid directly by an individual or organisation to the imposing government is known as",
+    "o": [
+      "an indirect tax",
+      "a direct tax",
+      "a consumption subsidy",
+      "a service charge"
+    ],
+    "a": 1,
+    "h": "The distinction depends on whether the tax is paid directly by the taxpayer."
+  },
+  {
+    "q": "An indirect tax is commonly shifted from one taxpayer to another through",
+    "o": [
+      "a reduction in the seller’s production costs",
+      "the cancellation of the tax by the customer",
+      "an increase in the price of the good",
+      "the transfer of company ownership"
+    ],
+    "a": 2,
+    "h": "The module explains how consumers may bear the cost through prices."
+  },
+  {
+    "q": "A proportional tax is one in which the average tax rate",
+    "o": [
+      "increases as income increases",
+      "decreases as income increases",
+      "applies only to imported goods",
+      "remains unchanged regardless of income level"
+    ],
+    "a": 3,
+    "h": "The slides distinguish proportional taxation from progressive and regressive forms."
+  },
+  {
+    "q": "Customer service is described in the slides as",
+    "o": [
+      "a core service that every business should offer, regardless of what it sells",
+      "a service required only by companies selling physical products",
+      "an optional activity for businesses with large profits",
+      "a responsibility that belongs exclusively to the marketing department"
+    ],
+    "a": 0,
+    "h": "The opening slide stresses that every business needs to serve its customers."
+  },
+  {
+    "q": "According to the customer service module, a customer is",
+    "o": [
+      "any person who follows a business on social media",
+      "a person who buys goods or services from a shop or business",
+      "only a person who purchases goods on credit",
+      "any employee who works directly with the public"
+    ],
+    "a": 1,
+    "h": "The slides provide a simple definition based on purchasing."
+  },
+  {
+    "q": "The customer service slides describe customers as the backbone of a business because their transactions",
+    "o": [
+      "reduce the need for revenue",
+      "replace the need for business planning",
+      "drive revenue and growth",
+      "remove the need for communication"
+    ],
+    "a": 2,
+    "h": "The slides connect customer transactions to the business’s commercial survival."
+  },
+  {
+    "q": "Why does the customer service module emphasise that feedback is important?",
+    "o": [
+      "It allows businesses to avoid speaking with dissatisfied customers",
+      "It guarantees that every customer complaint is false",
+      "It removes the need to improve products or services",
+      "Feedback can help reveal solutions to customer complaints"
+    ],
+    "a": 3,
+    "h": "The introduction links customer feedback with finding solutions."
+  },
+  {
+    "q": "Which statement about customer service responsibility is consistent with the slides?",
+    "o": [
+      "Customer service is a team effort, and an individual’s behaviour can influence the entire team",
+      "Only the customer service officer affects the customer’s experience",
+      "Customer service ends once a customer has paid",
+      "Customer service is unrelated to the behaviour of other employees"
+    ],
+    "a": 0,
+    "h": "The slides explicitly reject treating customer service as one person’s responsibility."
+  },
+  {
+    "q": "The phrase ‘the customer is always right’ is presented in the customer service module mainly as",
+    "o": [
+      "a legal rule that prevents businesses from refusing any request",
+      "a reminder to care for customers regardless of their tone or manner of approach",
+      "a reason to ignore company policies",
+      "a rule that customers should never be asked for feedback"
+    ],
+    "a": 1,
+    "h": "The slide stresses the attitude expected of service providers."
+  },
+  {
+    "q": "A customer speaks angrily after receiving an unsatisfactory service. Which response best reflects the customer service module’s emphasis?",
+    "o": [
+      "Respond with the same tone to show authority",
+      "End the conversation immediately without listening",
+      "Maintain a helpful attitude and work towards resolving the complaint",
+      "Blame another employee before understanding the issue"
+    ],
+    "a": 2,
+    "h": "The module asks service providers to care for customers regardless of their approach."
+  },
+  {
+    "q": "Social enterprise is presented as a form of entrepreneurship that combines",
+    "o": [
+      "charitable donations with the absence of any business activity",
+      "government ownership with private political control",
+      "personal wealth creation with no wider purpose",
+      "business activity with a social or environmental mission"
+    ],
+    "a": 3,
+    "h": "The social enterprise slides connect enterprise with a mission beyond private gain."
+  },
+  {
+    "q": "The triple bottom line framework evaluates an organisation through",
+    "o": [
+      "people, planet and profit",
+      "product, price and promotion",
+      "planning, process and productivity",
+      "purpose, partnership and publicity"
+    ],
+    "a": 0,
+    "h": "The framework broadens the meaning of organisational performance."
+  },
+  {
+    "q": "In the social enterprise slides, the term ‘people’ in the triple bottom line refers most directly to",
+    "o": [
+      "the number of employees who own company shares",
+      "the social impact of the enterprise on people and communities",
+      "the number of customers who visit the business daily",
+      "the personal popularity of the founder"
+    ],
+    "a": 1,
+    "h": "Consider the human and community dimension of the framework."
+  },
+  {
+    "q": "The ‘planet’ dimension of the triple bottom line concerns",
+    "o": [
+      "the company’s international expansion strategy",
+      "the geographical location of its headquarters",
+      "environmental impact and sustainability",
+      "the number of countries where its products are sold"
+    ],
+    "a": 2,
+    "h": "This dimension focuses on the natural environment."
+  },
+  {
+    "q": "A social enterprise that earns income from selling products while using its activities to address a community problem illustrates",
+    "o": [
+      "a business that has abandoned all commercial activity",
+      "a conventional business with no social objective",
+      "a government department collecting taxes",
+      "the combination of commercial activity and social purpose"
+    ],
+    "a": 3,
+    "h": "The enterprise uses trading activity to support its mission."
+  },
+  {
+    "q": "Disruptive innovation is described in the lecture as a process in which a product or service",
+    "o": [
+      "starts in simpler applications at the bottom of a market and moves up, eventually displacing established competitors",
+      "immediately replaces every product in every market",
+      "competes only by offering premium features at the highest price",
+      "prevents new consumers from entering an existing market"
+    ],
+    "a": 0,
+    "h": "The definition is associated with Clayton Christensen."
+  },
+  {
+    "q": "Which example is listed in the disruptive innovation slides as a disruptor challenging an established form of communication?",
+    "o": [
+      "Mainframe computers replacing personal computers",
+      "Cellular phones challenging fixed-line telephony",
+      "Print newspapers replacing social media",
+      "Cinema replacing mobile devices"
+    ],
+    "a": 1,
+    "h": "The slides provide a table of disruptors and the systems they challenged."
+  },
+  {
+    "q": "The lecture explains that sustaining innovation can create opportunities for disruption when established firms",
+    "o": [
+      "stop improving their products entirely",
+      "focus only on customers who cannot afford their products",
+      "produce offerings that become too sophisticated, expensive or complicated for many customers",
+      "refuse to compete with smaller firms"
+    ],
+    "a": 2,
+    "h": "The issue is a mismatch between what firms improve and what many customers need."
+  },
+  {
+    "q": "Which characteristic is associated with disruptive businesses at their initial stages?",
+    "o": [
+      "Higher gross margins than every established competitor",
+      "The largest possible target market",
+      "Products that are always more sophisticated than existing solutions",
+      "Lower gross margins and smaller target markets"
+    ],
+    "a": 3,
+    "h": "The lecture lists several characteristics of early-stage disruptive businesses."
+  },
+  {
+    "q": "Why may lower tiers of a market be attractive spaces for disruptive competitors?",
+    "o": [
+      "Established firms may find the lower margins unattractive and focus on moving upmarket",
+      "Customers in those tiers never change their preferences",
+      "Government regulations prevent established firms from serving any customers",
+      "Products in those tiers do not require innovation"
+    ],
+    "a": 0,
+    "h": "The slides explain how the economics of the lower market can leave room for entrants."
+  },
+  {
+    "q": "Which statement best distinguishes disruptive innovation from innovation in the broad sense?",
+    "o": [
+      "Every innovation is automatically disruptive",
+      "Not every innovation is disruptive; disruption involves a particular process of entering and reshaping a market",
+      "Disruptive innovation refers only to inventions involving computers",
+      "Innovation can occur only in newly established businesses"
+    ],
+    "a": 1,
+    "h": "The lecture includes a section specifically distinguishing disruption from innovation."
+  },
+  {
+    "q": "The Innovator’s DNA is included in the disruptive innovation lecture alongside",
+    "o": [
+      "the Nigerian tax structure",
+      "the components of a balance sheet",
+      "the concept of disruption, its critical elements and types of innovation",
+      "the four stages of the marketing funnel"
+    ],
+    "a": 2,
+    "h": "Recall the topics grouped together in the lecture outline."
+  },
+  {
+    "q": "Which set contains the four strategic dimensions of operations management listed in the lecture?",
+    "o": [
+      "Cost, quality, speed of delivery and flexibility",
+      "Price, promotion, place and product",
+      "People, planet, profit and publicity",
+      "Research, testing, branding and launch"
+    ],
+    "a": 0,
+    "h": "The operations slides identify four sources of competitive advantage."
+  },
+  {
+    "q": "In Schumpeter’s account of entrepreneurship, the entrepreneur’s distinctive economic role is to",
+    "o": [
+      "introduce new combinations that alter how economic activity is organised",
+      "preserve established production methods without modification",
+      "allocate public funds according to existing administrative rules",
+      "ensure that every firm produces the same range of goods"
+    ],
+    "a": 0,
+    "h": "Focus on the entrepreneur as an agent of economic change."
+  },
+  {
+    "q": "Schumpeter’s idea of creative destruction refers to the process by which",
+    "o": [
+      "businesses avoid competition by keeping products unchanged",
+      "governments prohibit the introduction of new technologies",
+      "new products, methods or business models displace older arrangements",
+      "firms destroy productive assets without creating alternatives"
+    ],
+    "a": 2,
+    "h": "Consider how innovation can transform an existing market."
+  },
+  {
+    "q": "An entrepreneur who commits resources despite uncertainty demonstrates",
+    "o": [
+      "routine supervision",
+      "risk-taking",
+      "passive consumption",
+      "administrative delegation"
+    ],
+    "a": 1,
+    "h": "The concept concerns willingness to act without guaranteed outcomes."
+  },
+  {
+    "q": "Which statement gives the most accurate account of entrepreneurial risk?",
+    "o": [
+      "It requires investing all available resources without research",
+      "It means an entrepreneur can guarantee the outcome of every decision",
+      "It is relevant only when a business borrows from a bank",
+      "It involves uncertainty that can be assessed and managed, not simply reckless behaviour"
+    ],
+    "a": 3,
+    "h": "Distinguish calculated risk from gambling."
+  },
+  {
+    "q": "A founder interviews potential users, studies competitors and tests demand before committing major funds. This behaviour illustrates",
+    "o": [
+      "unplanned expansion",
+      "opportunity evaluation",
+      "market withdrawal",
+      "administrative routine"
+    ],
+    "a": 1,
+    "h": "The founder is examining whether an apparent opportunity is viable."
+  },
+  {
+    "q": "Which situation most clearly indicates an opportunity rather than an idea alone?",
+    "o": [
+      "A proposed service addresses a real customer need and has a plausible route to value creation",
+      "A person writes down a product name without identifying a user",
+      "A founder copies a business slogan without considering demand",
+      "A student imagines a product but refuses to examine its feasibility"
+    ],
+    "a": 0,
+    "h": "An opportunity requires more than an interesting thought."
+  },
+  {
+    "q": "The commercial potential of an entrepreneurial opportunity is most directly weakened when",
+    "o": [
+      "the founder has identified a customer problem",
+      "the venture can be tested on a small scale",
+      "the business has considered its likely operating costs",
+      "the proposed solution has no identifiable group willing or able to use it"
+    ],
+    "a": 3,
+    "h": "Think about demand and the existence of a viable market."
+  },
+  {
+    "q": "Which statement best explains why opportunity recognition is an ongoing entrepreneurial activity?",
+    "o": [
+      "An entrepreneur can identify every future market need at the start",
+      "Opportunities disappear once a business has registered",
+      "Changes in technology, customer behaviour and the business environment can create new possibilities",
+      "Only new businesses are allowed to recognise opportunities"
+    ],
+    "a": 2,
+    "h": "The external environment does not remain still for anyone."
+  },
+  {
+    "q": "A micro or small enterprise contributes to wealth creation most directly by",
+    "o": [
+      "removing the need for customers to purchase goods",
+      "preventing new firms from entering the market",
+      "generating income through productive economic activity",
+      "replacing all public infrastructure"
+    ],
+    "a": 2,
+    "h": "Consider the economic value produced by small businesses."
+  },
+  {
+    "q": "One reason small businesses are important to employment is that they",
+    "o": [
+      "employ only people with advanced professional qualifications",
+      "can create work opportunities across local communities and sectors",
+      "operate without needing customers or suppliers",
+      "are legally required to employ the same number of workers as large firms"
+    ],
+    "a": 1,
+    "h": "Focus on their role in creating jobs and livelihoods."
+  },
+  {
+    "q": "A business owner who earns a living from a viable small enterprise illustrates how entrepreneurship may support",
+    "o": [
+      "financial independence",
+      "the elimination of all business risk",
+      "guaranteed public-sector employment",
+      "the absence of personal responsibility"
+    ],
+    "a": 0,
+    "h": "The venture can provide an alternative source of livelihood."
+  },
+  {
+    "q": "Which of the following is a likely wider benefit when many small enterprises operate successfully?",
+    "o": [
+      "A complete end to competition",
+      "The disappearance of consumer choice",
+      "The replacement of every large organisation",
+      "Greater economic activity and a broader base of goods and services"
+    ],
+    "a": 3,
+    "h": "Consider the cumulative effect of productive small firms."
+  },
+  {
+    "q": "A founder chooses a sole proprietorship because the venture is small and the founder wants direct control. A key implication is that",
+    "o": [
+      "the business must have an equal number of owners and directors",
+      "profits must automatically be shared with the state",
+      "the enterprise cannot employ other people",
+      "ownership and decision-making are concentrated in one individual"
+    ],
+    "a": 3,
+    "h": "Consider the relationship between ownership and control."
+  },
+  {
+    "q": "Which feature most clearly distinguishes a partnership from a sole proprietorship?",
+    "o": [
+      "The enterprise must be owned by a government ministry",
+      "Only one person contributes capital and makes every decision",
+      "Two or more persons carry on the business together under an agreed arrangement",
+      "The business cannot distribute profits"
+    ],
+    "a": 2,
+    "h": "The distinction is based on the number and relationship of owners."
+  },
+  {
+    "q": "Before entering a partnership, the prospective partners should give particular attention to",
+    "o": [
+      "the colour of the business premises alone",
+      "the contributions, responsibilities, profit-sharing arrangements and procedures for resolving disputes",
+      "the personal popularity of each partner on social media",
+      "the assumption that disagreements will never occur"
+    ],
+    "a": 1,
+    "h": "A clear agreement reduces avoidable conflict."
+  },
+  {
+    "q": "A major consideration when selecting a form of business ownership is",
+    "o": [
+      "the level of control, liability, capital needs and continuity required",
+      "the founder’s preferred font for business documents",
+      "the number of advertisements competitors publish",
+      "the distance between the founder’s home and a shopping centre"
+    ],
+    "a": 0,
+    "h": "Ownership choices have practical and legal consequences."
+  },
+  {
+    "q": "A business alliance is most useful when participating organisations",
+    "o": [
+      "agree to stop communicating with one another",
+      "combine complementary resources or capabilities to pursue a shared objective",
+      "intend to conceal all responsibilities from customers",
+      "want to eliminate the need for planning"
+    ],
+    "a": 1,
+    "h": "Think about cooperation and complementary strengths."
+  },
+  {
+    "q": "A joint venture differs from an informal referral relationship because it generally involves",
+    "o": [
+      "one business recommending another without any shared undertaking",
+      "a customer purchasing a product from a retailer",
+      "an employee completing an individual work assignment",
+      "two or more parties undertaking a defined business activity together and sharing agreed contributions or outcomes"
+    ],
+    "a": 3,
+    "h": "The parties commit to a shared venture, not merely a casual introduction."
+  },
+  {
+    "q": "A small technology company partners with a logistics firm to deliver a service neither could provide as effectively alone. The arrangement demonstrates",
+    "o": [
+      "a strategic alliance based on complementary capabilities",
+      "a hostile takeover",
+      "a sole proprietorship",
+      "a consumer boycott"
+    ],
+    "a": 0,
+    "h": "The partners bring different strengths to the same objective."
+  },
+  {
+    "q": "Why should the parties to a joint venture define decision-making authority before operations begin?",
+    "o": [
+      "To ensure that no participant can contribute ideas",
+      "To make financial reporting unnecessary",
+      "To reduce uncertainty about who may make commitments and resolve operational issues",
+      "To guarantee that the venture will never change direction"
+    ],
+    "a": 2,
+    "h": "Clear governance helps prevent disputes."
+  },
+  {
+    "q": "In enterprise formation, market research is valuable before launch because it helps the founder",
+    "o": [
+      "understand customers, competitors and the conditions affecting demand",
+      "avoid deciding what the business will sell",
+      "guarantee that competitors will leave the market",
+      "replace all financial estimates with assumptions"
+    ],
+    "a": 0,
+    "h": "Research informs the venture’s choices before resources are committed."
+  },
+  {
+    "q": "Which sequence represents a more defensible approach to establishing a new enterprise?",
+    "o": [
+      "Open for business, ignore legal requirements, then identify a product",
+      "Assess the opportunity, plan the venture, choose an ownership structure, meet applicable registration requirements and commence operations",
+      "Spend the full budget on promotion before testing demand",
+      "Recruit staff first and decide the business purpose later"
+    ],
+    "a": 1,
+    "h": "The sequence moves from evaluation and planning towards lawful operation."
+  },
+  {
+    "q": "Business registration is important because it can",
+    "o": [
+      "guarantee immediate profitability",
+      "remove the need to keep business records",
+      "prevent customers from comparing competing products",
+      "give the enterprise an appropriate recognised legal or administrative status under applicable rules"
+    ],
+    "a": 3,
+    "h": "Registration concerns formal recognition and compliance, not commercial success."
+  },
+  {
+    "q": "A founder should verify the current requirements of the relevant Nigerian authorities before registering an enterprise because",
+    "o": [
+      "every business type follows an identical process in every circumstance",
+      "registration is optional for every enterprise regardless of activity",
+      "procedures, fees and obligations may depend on the type and structure of the business",
+      "a business name automatically grants every sector-specific licence"
+    ],
+    "a": 2,
+    "h": "Requirements can vary, so current official guidance matters."
+  },
+  {
+    "q": "Which item belongs most naturally in a business plan’s market analysis?",
+    "o": [
+      "The founder’s unrelated personal shopping list",
+      "A list of staff birthdays without business relevance",
+      "The target customers, their needs, competitors and market conditions",
+      "The decorative theme selected for the office"
+    ],
+    "a": 2,
+    "h": "Market analysis explains the environment in which the venture will compete."
+  },
+  {
+    "q": "A business plan’s operational section should explain",
+    "o": [
+      "how the venture will produce or deliver its offering and organise the resources required",
+      "only the founder’s reasons for becoming an entrepreneur",
+      "the personal preferences of unrelated competitors",
+      "why the enterprise will never need suppliers"
+    ],
+    "a": 0,
+    "h": "This section addresses the practical running of the business."
+  },
+  {
+    "q": "Financial projections in a business plan are primarily used to",
+    "o": [
+      "prove that losses are impossible",
+      "estimate expected income, costs, cash needs and financial performance",
+      "replace all records after the business opens",
+      "guarantee that investors will provide funding"
+    ],
+    "a": 1,
+    "h": "Projections support planning and evaluation; they are not promises."
+  },
+  {
+    "q": "Why should a business plan identify assumptions behind its financial forecasts?",
+    "o": [
+      "It makes the figures legally guaranteed",
+      "It removes the need to monitor actual performance",
+      "It prevents the business from revising its strategy",
+      "Readers can judge how estimates were formed and how changes may affect the venture"
+    ],
+    "a": 3,
+    "h": "Transparent assumptions make forecasts easier to assess."
+  },
+  {
+    "q": "A business plan is most useful when it is treated as",
+    "o": [
+      "a document that must never be updated after registration",
+      "a working guide that can be reviewed as evidence and conditions change",
+      "a substitute for customer contact",
+      "a guarantee of success regardless of implementation"
+    ],
+    "a": 1,
+    "h": "Planning should respond to what the venture learns."
+  },
+  {
+    "q": "Which statement best distinguishes an invention from an innovation?",
+    "o": [
+      "An invention is always profitable, while innovation is always free",
+      "Innovation refers only to advertising, while invention refers only to finance",
+      "An invention introduces a new idea or device, while innovation puts a new or improved solution into use to create value",
+      "The two terms mean exactly the same thing in every context"
+    ],
+    "a": 2,
+    "h": "The distinction concerns implementation and value creation."
+  },
+  {
+    "q": "A firm introduces a new way of organising its internal workflow without changing the product it sells. This is primarily",
+    "o": [
+      "product innovation",
+      "market exit",
+      "brand imitation",
+      "process innovation"
+    ],
+    "a": 3,
+    "h": "The change concerns how work is carried out."
+  },
+  {
+    "q": "A company develops a substantially improved version of the service it already offers. The change is most directly an example of",
+    "o": [
+      "product or service innovation",
+      "a change in legal ownership",
+      "a tax classification",
+      "a distribution-only restriction"
+    ],
+    "a": 0,
+    "h": "The offering received by the customer has changed."
+  },
+  {
+    "q": "When a business changes the way it earns revenue, such as moving from one-off sales to subscriptions, it is changing its",
+    "o": [
+      "office location",
+      "corporate colour scheme",
+      "staff attendance register",
+      "business model"
+    ],
+    "a": 3,
+    "h": "The change concerns how the venture creates and captures value."
+  },
+  {
+    "q": "Which statement about innovation is most accurate?",
+    "o": [
+      "Innovation occurs only when a completely new machine is invented",
+      "Innovation may involve products, processes, marketing, organisation or business models",
+      "Innovation is limited to firms operating in the technology sector",
+      "Innovation cannot involve changes to an existing service"
+    ],
+    "a": 1,
+    "h": "Innovation has several dimensions beyond physical invention."
+  },
+  {
+    "q": "A company improves its packaging so that products use less material and generate less waste. This change combines innovation with",
+    "o": [
+      "the abandonment of customer needs",
+      "a shift to sole ownership",
+      "environmental consideration",
+      "the removal of quality control"
+    ],
+    "a": 2,
+    "h": "Consider the environmental effect of the redesigned offering."
+  },
+  {
+    "q": "A virtual office arrangement allows a business to",
+    "o": [
+      "coordinate work and communicate with customers or staff without relying on a conventional shared office space",
+      "operate without any communication tools",
+      "avoid every legal and tax obligation",
+      "guarantee that all employees work in the same physical location"
+    ],
+    "a": 0,
+    "h": "The arrangement relies on digital communication and remote coordination."
+  },
+  {
+    "q": "For a small enterprise, a potential advantage of a virtual office is",
+    "o": [
+      "lower overhead costs associated with maintaining a permanent physical workspace",
+      "automatic access to unlimited investment capital",
+      "the elimination of customer service duties",
+      "a guarantee that staff will never need supervision"
+    ],
+    "a": 0,
+    "h": "Think about costs that may be reduced by remote operations."
+  },
+  {
+    "q": "Networking supports entrepreneurial development mainly by helping founders",
+    "o": [
+      "avoid contact with customers and suppliers",
+      "replace a business model with informal conversation",
+      "ensure that competitors cannot enter the market",
+      "build relationships that can provide information, referrals, partnerships and access to resources"
+    ],
+    "a": 3,
+    "h": "Networks can open access to knowledge and opportunities."
+  },
+  {
+    "q": "A founder attends an industry event and follows up with potential suppliers and mentors. The most productive networking practice is to",
+    "o": [
+      "collect contacts without communicating again",
+      "develop genuine, mutually useful relationships over time",
+      "ask every contact for immediate funding",
+      "share confidential customer information to gain attention"
+    ],
+    "a": 1,
+    "h": "Effective networking involves maintaining useful relationships."
+  },
+  {
+    "q": "Intellectual property protection is relevant to entrepreneurs because it can",
+    "o": [
+      "automatically guarantee demand for a product",
+      "remove the need to improve a service",
+      "help protect eligible creations, distinctive signs or inventions from unauthorised use",
+      "make every business idea exclusive without any legal process"
+    ],
+    "a": 2,
+    "h": "Consider the value of protecting intangible business assets."
+  },
+  {
+    "q": "A distinctive name or symbol used to identify a business’s goods or services is most closely associated with",
+    "o": [
+      "a cash-flow statement",
+      "a production schedule",
+      "a trademark",
+      "a partnership deed"
+    ],
+    "a": 2,
+    "h": "This form of protection concerns brand identifiers."
+  },
+  {
+    "q": "An entrepreneur who creates an original written manual or software code may have an interest in",
+    "o": [
+      "a tenement rate assessment",
+      "copyright protection",
+      "a joint venture agreement only",
+      "a product warranty"
+    ],
+    "a": 1,
+    "h": "Copyright concerns original expression fixed in a recognised form."
+  },
+  {
+    "q": "Why should a founder avoid assuming that an idea alone is automatically protected by intellectual property law?",
+    "o": [
+      "Every idea is automatically protected worldwide forever",
+      "Intellectual property rules apply only to large corporations",
+      "Business ideas cannot have any commercial value",
+      "Different forms of protection cover particular subject matter and may require specific conditions or registration"
+    ],
+    "a": 3,
+    "h": "Protection depends on the kind of creation and applicable legal requirements."
+  },
+  {
+    "q": "A young entrepreneur develops a low-cost agricultural service after noticing that small farmers are underserved. The example most directly combines",
+    "o": [
+      "opportunity recognition with an attempt to create economic value",
+      "routine consumption with no market observation",
+      "intrapreneurship within a government department",
+      "a business closure strategy"
+    ],
+    "a": 0,
+    "h": "The founder has identified an unmet need among a customer group."
+  },
+  {
+    "q": "A common barrier facing young entrepreneurs in Nigeria is",
+    "o": [
+      "an absence of any potential customer needs",
+      "limited access to finance, relevant skills, infrastructure or supportive networks",
+      "a legal prohibition on all youth-owned businesses",
+      "the impossibility of using digital tools for business"
+    ],
+    "a": 1,
+    "h": "The course considers practical constraints in the entrepreneurial environment."
+  },
+  {
+    "q": "Entrepreneurship support institutions can assist new ventures through",
+    "o": [
+      "training, mentoring, finance-related support, information or business development services",
+      "a guarantee that every applicant will become profitable",
+      "the removal of all market competition",
+      "automatic exemption from every regulatory requirement"
+    ],
+    "a": 0,
+    "h": "Support may strengthen capability, but it does not remove all business risk."
+  },
+  {
+    "q": "When evaluating a support programme, an entrepreneur should pay attention to",
+    "o": [
+      "only the programme’s logo and publicity slogan",
+      "whether participation guarantees success",
+      "its eligibility rules, services offered, application process and current requirements",
+      "whether the programme discourages record keeping"
+    ],
+    "a": 2,
+    "h": "The founder should verify what support is actually available."
+  },
+  {
+    "q": "A women-led enterprise network may contribute to entrepreneurship by",
+    "o": [
+      "replacing the need for a viable product",
+      "preventing members from working with other organisations",
+      "guaranteeing that every member receives the same revenue",
+      "creating access to peer learning, mentoring, market connections and shared experience"
+    ],
+    "a": 3,
+    "h": "Networks can help reduce isolation and widen access to resources."
+  },
+  {
+    "q": "A Nigerian entrepreneur seeking to expand sales beyond a local physical shop can use e-commerce to",
+    "o": [
+      "market and transact for goods or services through electronic networks",
+      "avoid providing information about products to buyers",
+      "operate without any method of receiving orders",
+      "remove the need to fulfil customer purchases"
+    ],
+    "a": 0,
+    "h": "E-commerce uses digital networks to support commercial transactions."
+  },
+  {
+    "q": "Which activity is an essential part of an e-commerce transaction?",
+    "o": [
+      "A face-to-face conversation unrelated to a purchase",
+      "The electronic exchange of information or orders connected with buying and selling",
+      "A business changing its registered address",
+      "A staff meeting about office decoration"
+    ],
+    "a": 1,
+    "h": "Look for the activity that connects digital systems with commerce."
+  },
+  {
+    "q": "A founder chooses to register a business with a co-founder who will contribute capital and share management responsibilities. Which ownership arrangement most directly reflects this agreement?",
+    "o": [
+      "A partnership",
+      "A public corporation",
+      "A cooperative society",
+      "A sole proprietorship"
+    ],
+    "a": 0,
+    "h": "Look at an arrangement involving two or more owners sharing responsibilities."
+  },
+  {
+    "q": "Which feature most clearly distinguishes a sole proprietorship from a company with separate legal personality?",
+    "o": [
+      "It must have several shareholders",
+      "It cannot engage in commercial activity",
+      "The business and its owner are not legally separate in the same way",
+      "It is always funded by government"
+    ],
+    "a": 2,
+    "h": "Consider the legal relationship between the owner and the business."
+  },
+  {
+    "q": "Two entrepreneurs agree to combine expertise and resources for a defined commercial project while retaining their separate businesses. This arrangement is best described as a",
+    "o": [
+      "tax assessment",
+      "joint venture",
+      "franchise restriction",
+      "sole proprietorship"
+    ],
+    "a": 1,
+    "h": "The arrangement is formed for a shared undertaking."
+  },
+  {
+    "q": "A cooperative differs from a conventional investor-owned business mainly because it is organised around",
+    "o": [
+      "the elimination of all operating costs",
+      "the avoidance of customer needs",
+      "the exclusive control of an outside investor",
+      "the collective interests and participation of its members"
+    ],
+    "a": 3,
+    "h": "Think about who the organisation is designed to serve and involve."
+  },
+  {
+    "q": "A founder wants to limit personal exposure to certain business debts and establish a legal entity distinct from the owner. Which consideration is most relevant?",
+    "o": [
+      "Choosing a catchy business name",
+      "Selecting an appropriate incorporated business structure",
+      "Using social media for promotion",
+      "Registering only a personal bank account"
+    ],
+    "a": 1,
+    "h": "Focus on legal personality and liability."
+  },
+  {
+    "q": "Which statement about a business name registration and incorporation is most accurate?",
+    "o": [
+      "They can have different legal consequences and obligations",
+      "Neither has any relevance to business identity",
+      "They are always identical legal processes",
+      "They necessarily create the same legal status"
+    ],
+    "a": 0,
+    "h": "Distinguish registering a trading name from creating a separate legal entity."
+  },
+  {
+    "q": "A business owner begins operating under a name that differs from their personal name. What is an important reason to complete the relevant business-name registration?",
+    "o": [
+      "To guarantee a profit in its first year",
+      "To prevent competitors from entering the industry",
+      "To make the business automatically tax-exempt",
+      "To establish formal recognition of the business name under applicable rules"
+    ],
+    "a": 3,
+    "h": "Consider formal identity and compliance, not commercial guarantees."
+  },
+  {
+    "q": "When selecting an ownership structure, a founder should weigh liability, control, continuity and",
+    "o": [
+      "the colour of the office walls",
+      "the number of social media followers alone",
+      "the sources of finance and applicable legal obligations",
+      "the popularity of the founder's surname"
+    ],
+    "a": 2,
+    "h": "Ownership choices affect finance and compliance as well as control."
+  },
+  {
+    "q": "Which situation is most likely to create a conflict between partners?",
+    "o": [
+      "Partners have incompatible expectations about authority and financial contributions",
+      "Partners review performance together",
+      "Partners have clearly agreed on roles and decision procedures",
+      "Partners document how profits and losses will be shared"
+    ],
+    "a": 0,
+    "h": "Look for a mismatch in expectations that has not been resolved."
+  },
+  {
+    "q": "A written partnership agreement is especially useful because it can",
+    "o": [
+      "replace the need to understand applicable law",
+      "clarify contributions, responsibilities, profit sharing and dispute procedures",
+      "guarantee that partners will never disagree",
+      "remove every possibility of business failure"
+    ],
+    "a": 1,
+    "h": "A written agreement makes expectations and procedures explicit."
+  },
+  {
+    "q": "A business enters an alliance with a technology firm to gain access to specialist expertise it lacks internally. The main strategic benefit is",
+    "o": [
+      "automatic ownership of the other firm",
+      "elimination of market uncertainty",
+      "capability sharing",
+      "freedom from all contractual duties"
+    ],
+    "a": 2,
+    "h": "The alliance fills a capability gap through collaboration."
+  },
+  {
+    "q": "Which factor should be settled early when two businesses plan a joint venture?",
+    "o": [
+      "Which partner will receive all revenue regardless of contribution",
+      "The colour scheme for their future advertisements",
+      "Whether either business will stop serving its existing customers",
+      "How responsibilities, contributions and decision rights will be allocated"
+    ],
+    "a": 3,
+    "h": "A joint venture needs clear governance and resource commitments."
+  },
+  {
+    "q": "A franchise arrangement generally allows a franchisee to",
+    "o": [
+      "use an established brand and business system under agreed conditions",
+      "operate without following any agreed standards",
+      "avoid paying any fees or meeting contractual duties",
+      "take ownership of the franchisor's entire company"
+    ],
+    "a": 0,
+    "h": "Think of a business model replicated under a brand and operating agreement."
+  },
+  {
+    "q": "A key concern before buying a franchise is whether",
+    "o": [
+      "the franchisor has chosen an attractive logo",
+      "the franchisee can ignore the operating model",
+      "the franchise agreement, fees, obligations and support are commercially acceptable",
+      "the business is guaranteed to succeed in every location"
+    ],
+    "a": 2,
+    "h": "Evaluate the terms and the practical support, not the promise of certainty."
+  },
+  {
+    "q": "A business plan is most useful when it connects the proposed product or service to",
+    "o": [
+      "a guarantee that competitors will disappear",
+      "a realistic market, operating model and financial assumptions",
+      "the founder's personal biography alone",
+      "a list of unrelated business quotations"
+    ],
+    "a": 1,
+    "h": "A plan should show how the enterprise is expected to work."
+  },
+  {
+    "q": "Which section of a business plan explains the customers the enterprise intends to serve and the demand it expects to meet?",
+    "o": [
+      "Equipment maintenance log",
+      "Personal reference list",
+      "Staff attendance register",
+      "Market analysis"
+    ],
+    "a": 3,
+    "h": "This section examines customers, demand and the competitive environment."
+  },
+  {
+    "q": "A business plan's operations section should make clear",
+    "o": [
+      "only the founder's preferred working hours",
+      "how the product or service will be produced and delivered",
+      "the personal hobbies of every investor",
+      "why financial records are unnecessary"
+    ],
+    "a": 1,
+    "h": "Focus on the practical process of delivering value."
+  },
+  {
+    "q": "Why should financial projections in a business plan state their assumptions?",
+    "o": [
+      "To allow readers to judge the basis and plausibility of the estimates",
+      "To remove the need for actual financial records",
+      "To make estimates appear certain",
+      "To avoid explaining how figures were calculated"
+    ],
+    "a": 0,
+    "h": "Projections are estimates, so their underlying reasoning matters."
+  },
+  {
+    "q": "An entrepreneur estimates sales using an unrealistically large share of the entire national market without evidence. The main weakness is",
+    "o": [
+      "excessive detail about operations",
+      "a clear statement of uncertainty",
+      "an unsupported market-size assumption",
+      "too much attention to customer research"
+    ],
+    "a": 2,
+    "h": "Ask whether the projection is grounded in credible evidence."
+  },
+  {
+    "q": "Which document is designed to communicate a venture's purpose, market opportunity, strategy and resource requirements to potential funders or partners?",
+    "o": [
+      "A customer complaint form",
+      "A delivery note",
+      "A personal diary",
+      "A business plan"
+    ],
+    "a": 3,
+    "h": "It is a structured document used to explain the proposed enterprise."
+  },
+  {
+    "q": "A founder updates a business plan after customer interviews reveal that the original target segment has little interest in the offer. This demonstrates",
+    "o": [
+      "adaptation of the venture in response to market learning",
+      "proof that market research is unnecessary",
+      "refusal to respond to evidence",
+      "the use of planning as a fixed ritual"
+    ],
+    "a": 0,
+    "h": "A plan can change when evidence challenges its assumptions."
+  },
+  {
+    "q": "Which practice is most likely to strengthen a new enterprise's professional network?",
+    "o": [
+      "Keeping all business information from potential collaborators",
+      "Maintaining useful relationships with customers, suppliers, mentors and industry peers",
+      "Avoiding industry events and professional communities",
+      "Contacting people only when asking for emergency money"
+    ],
+    "a": 1,
+    "h": "Networking is about building and maintaining mutually useful relationships."
+  },
+  {
+    "q": "A mentor introduces a founder to a potential distributor. The introduction is valuable primarily because it",
+    "o": [
+      "removes the need for a viable product",
+      "guarantees that the distributor will sign a contract",
+      "transfers the mentor's business ownership to the founder",
+      "creates access to a relevant business relationship that the founder can develop"
+    ],
+    "a": 3,
+    "h": "A network can create access, but the founder must still build the relationship."
+  },
+  {
+    "q": "Which approach makes networking more sustainable than collecting contacts indiscriminately?",
+    "o": [
+      "Avoiding communication after the first meeting",
+      "Sending identical sales messages to everyone",
+      "Following up with relevant information and offering value in return",
+      "Expecting every contact to provide immediate funding"
+    ],
+    "a": 2,
+    "h": "Effective networking depends on relationship quality and reciprocity."
+  },
+  {
+    "q": "A small enterprise collaborates with a university department to test a prototype. This is an example of",
+    "o": [
+      "a tax exemption",
+      "network-based collaboration",
+      "a change in legal ownership",
+      "unrelated diversification by default"
+    ],
+    "a": 1,
+    "h": "The enterprise is using an external relationship to access knowledge and testing capacity."
+  },
+  {
+    "q": "Why might a start-up use a virtual office arrangement?",
+    "o": [
+      "To access certain business-address or communication services without maintaining a conventional office full-time",
+      "To avoid communicating with customers",
+      "To obtain a physical factory without paying for one",
+      "To become exempt from business registration"
+    ],
+    "a": 0,
+    "h": "Consider the flexibility of remote operations and shared office services."
+  },
+  {
+    "q": "A virtual office can support a small enterprise, but it does not automatically provide",
+    "o": [
+      "flexibility in where some work is performed",
+      "a professional business address service where offered",
+      "a substitute for every operational facility the business may need",
+      "communication or mail-handling support where included"
+    ],
+    "a": 2,
+    "h": "Separate administrative services from facilities needed to produce or deliver the offer."
+  },
+  {
+    "q": "A remote enterprise wants to protect confidential customer information while staff work from different locations. Which measure is most relevant?",
+    "o": [
+      "Publishing customer records for easy access",
+      "Disabling all account security",
+      "Sharing one password among all workers",
+      "Using access controls and secure information-handling procedures"
+    ],
+    "a": 3,
+    "h": "Think about controlling who can access sensitive information."
+  },
+  {
+    "q": "A business develops a distinctive logo and wants to protect the sign that identifies its goods in the marketplace. Which form of intellectual property is most directly relevant?",
+    "o": [
+      "Trademark",
+      "Patent",
+      "Industrial tax",
+      "Business loan"
+    ],
+    "a": 0,
+    "h": "This form of protection relates to brand identifiers."
+  },
+  {
+    "q": "An inventor develops a new technical device and seeks legal protection for the invention itself. Which intellectual property right may be relevant, subject to eligibility requirements?",
+    "o": [
+      "Trade discount",
+      "Patent",
+      "Copyright",
+      "Trademark"
+    ],
+    "a": 1,
+    "h": "Consider protection for qualifying inventions rather than brand names or creative expression."
+  },
+  {
+    "q": "Copyright is most directly associated with protection for",
+    "o": [
+      "every method of conducting a business",
+      "the mere fact that a product is popular",
+      "original literary, artistic and other qualifying creative expression",
+      "a general business idea with no expressed form"
+    ],
+    "a": 2,
+    "h": "Focus on the expression of creative work."
+  },
+  {
+    "q": "A company wants to keep a valuable manufacturing formula confidential instead of disclosing it publicly. Which protection strategy is most relevant?",
+    "o": [
+      "Registering the formula as a domain name",
+      "Publishing it in an advertisement",
+      "Calling it a trademark without further action",
+      "Treating it as a trade secret and controlling access"
+    ],
+    "a": 3,
+    "h": "This strategy depends on maintaining confidentiality."
+  },
+  {
+    "q": "Why should an entrepreneur check ownership and permission before using photographs, music or software created by someone else?",
+    "o": [
+      "Because registration of a business name transfers copyright",
+      "Because using another person's work may require permission or a licence",
+      "Because all online material is automatically free to reuse",
+      "Because creative works cannot be used in commercial projects"
+    ],
+    "a": 1,
+    "h": "Intellectual property rights can restrict unauthorised use."
+  },
+  {
+    "q": "A start-up commissions a designer to create a logo. What should the parties clarify in writing?",
+    "o": [
+      "Who owns or may use the finished work and on what terms",
+      "Whether the logo will guarantee increased sales",
+      "Whether the business can ignore all future design costs",
+      "Whether the designer may refuse to deliver any files"
+    ],
+    "a": 0,
+    "h": "Clarify the rights created by the commissioned work."
+  },
+  {
+    "q": "Which statement best captures the relationship between intellectual property and entrepreneurship?",
+    "o": [
+      "IP rights eliminate the need to understand customers",
+      "Every business idea automatically qualifies for a patent",
+      "IP protection guarantees that competitors cannot enter the market",
+      "IP protection can help a venture manage and commercialise intangible assets"
+    ],
+    "a": 3,
+    "h": "Think about how intangible creations and identifiers can be managed as business assets."
+  },
+  {
+    "q": "A founder shares a detailed product design with a potential partner before agreeing on confidentiality or permitted use. The main risk is",
+    "o": [
+      "the founder will no longer need market research",
+      "the design will become a physical product immediately",
+      "the founder may lose control over confidential or protectable information",
+      "the partner must automatically become a co-owner"
+    ],
+    "a": 2,
+    "h": "Consider the consequences of disclosing valuable information without safeguards."
+  },
+  {
+    "q": "Which example illustrates an entrepreneur using intellectual property as part of a business strategy?",
+    "o": [
+      "Licensing a protected design to another manufacturer for an agreed fee",
+      "Allowing staff to distribute proprietary files without controls",
+      "Assuming that a business name protects every invention",
+      "Ignoring the source of all borrowed content"
+    ],
+    "a": 0,
+    "h": "The example involves granting defined use rights in return for value."
+  },
+  {
+    "q": "An enterprise wants to expand into a new region but lacks local distribution knowledge. A strategic partnership may help it",
+    "o": [
+      "avoid learning about the new market",
+      "gain access to local knowledge and complementary resources",
+      "transfer all risks to customers",
+      "guarantee that its existing product will need no adjustment"
+    ],
+    "a": 1,
+    "h": "A partner may contribute capabilities or market access that the firm lacks."
+  },
+  {
+    "q": "Which issue should a founder investigate before entering a partnership with an established organisation?",
+    "o": [
+      "Whether the founder can conceal all relevant costs",
+      "Whether the partner can promise that no competitor will appear",
+      "Whether the partner's objectives, reputation and obligations are compatible with the venture",
+      "Whether a written agreement can be avoided in every case"
+    ],
+    "a": 2,
+    "h": "Assess strategic fit and the reliability of the prospective partner."
+  },
+  {
+    "q": "A business relies on a single supplier for a critical input. Building relationships with alternative suppliers can primarily reduce",
+    "o": [
+      "the importance of customer service",
+      "the need to manage cash flow",
+      "the need to understand product quality",
+      "exposure to disruption from dependence on one source"
+    ],
+    "a": 3,
+    "h": "Think about resilience when one supplier becomes unavailable."
+  },
+  {
+    "q": "A small enterprise joins an industry association. Beyond promotion, membership may provide",
+    "o": [
+      "automatic ownership of competing firms",
+      "access to shared information, contacts and professional development",
+      "a legal exemption from all taxes",
+      "a guarantee of public funding"
+    ],
+    "a": 1,
+    "h": "Associations can be channels for learning and industry connections."
+  },
+  {
+    "q": "An entrepreneur is considering a business opportunity in a community with limited access to essential services. A sound first step is to",
+    "o": [
+      "investigate the problem, affected users and willingness or ability to pay",
+      "invest all available funds immediately",
+      "assume demand without speaking to potential users",
+      "copy a distant business model without adaptation"
+    ],
+    "a": 0,
+    "h": "Opportunity assessment begins with evidence about the problem and users."
+  },
+  {
+    "q": "Which distinction between an idea and a viable business opportunity is most useful?",
+    "o": [
+      "Ideas are useful only when they involve advanced technology",
+      "A viable opportunity cannot involve competition",
+      "An opportunity requires a plausible customer need and a workable way to create and capture value",
+      "Every idea is automatically a profitable opportunity"
+    ],
+    "a": 2,
+    "h": "An idea needs evidence of demand and a feasible business response."
+  },
+  {
+    "q": "A founder notices that customers repeatedly complain about delays in a service. The complaints may indicate an opportunity because they",
+    "o": [
+      "prove that customers will accept any price",
+      "show that the market has no competitors",
+      "remove the need to test a proposed solution",
+      "identify an unmet need that a better offer or process could address"
+    ],
+    "a": 3,
+    "h": "Customer pain points can reveal gaps in existing offerings."
+  },
+  {
+    "q": "Which action best reflects responsible risk management by an early-stage entrepreneur?",
+    "o": [
+      "Identifying major uncertainties and using proportionate tests to reduce them",
+      "Ignoring negative feedback to protect confidence",
+      "Avoiding every decision that involves uncertainty",
+      "Committing all resources before testing assumptions"
+    ],
+    "a": 0,
+    "h": "Risk management involves understanding and responding to uncertainty."
+  },
+  {
+    "q": "An entrepreneur uses a small pilot to test whether customers will pay for a proposed service before expanding. The pilot is intended mainly to",
+    "o": [
+      "avoid measuring customer response",
+      "reduce uncertainty through evidence gathered at limited scale",
+      "prove that the business cannot fail",
+      "replace all future planning"
+    ],
+    "a": 1,
+    "h": "A pilot tests assumptions before a larger commitment."
+  },
+  {
+    "q": "Which condition most clearly signals that a micro or small enterprise is contributing to local wealth creation?",
+    "o": [
+      "It keeps all resources idle",
+      "It prevents other businesses from entering the area",
+      "It operates without serving any identifiable need",
+      "It purchases inputs, pays workers and provides goods or services that generate economic activity"
+    ],
+    "a": 3,
+    "h": "Consider how productive activity circulates income and creates value."
+  },
+  {
+    "q": "Small businesses can support employment even when they employ relatively few people individually because",
+    "o": [
+      "their workers never move between jobs",
+      "they are legally required to employ every resident",
+      "their combined activity across many enterprises can create substantial work opportunities",
+      "they eliminate the need for larger organisations"
+    ],
+    "a": 2,
+    "h": "Look at the collective contribution of many small firms."
+  },
+  {
+    "q": "A young entrepreneur receives training, mentoring and access to a start-up support programme. These forms of assistance are intended to",
+    "o": [
+      "strengthen capabilities and reduce barriers to enterprise development",
+      "replace customers as the source of business value",
+      "guarantee that every supported venture becomes profitable",
+      "remove the entrepreneur's responsibility for decisions"
+    ],
+    "a": 0,
+    "h": "Support programmes build capacity; they do not guarantee outcomes."
+  },
+  {
+    "q": "A programme focused on women entrepreneurs is most effective when it addresses practical barriers such as",
+    "o": [
+      "the belief that women should not own businesses",
+      "access to finance, relevant skills, networks and markets",
+      "the need to prevent women from using technology",
+      "the elimination of all competition"
+    ],
+    "a": 1,
+    "h": "Consider the resources and opportunities that influence participation."
+  },
+  {
+    "q": "An online store allows customers to examine products, place orders and pay without visiting a physical shop. The arrangement is an example of",
+    "o": [
+      "electronic commerce",
+      "traditional barter",
+      "internal auditing",
+      "public procurement"
+    ],
+    "a": 0,
+    "h": "The transaction is conducted through digital networks."
+  },
+  {
+    "q": "Which feature most clearly distinguishes e-commerce from simply advertising a business on social media?",
+    "o": [
+      "The business has a logo and a slogan",
+      "Customers can complete commercial transactions through the online system",
+      "The business posts photographs of its premises",
+      "The owner communicates with friends online"
+    ],
+    "a": 1,
+    "h": "Focus on whether the platform supports the transaction itself."
+  },
+  {
+    "q": "A business accepts orders through its website but asks customers to pay on delivery. Which conclusion is most accurate?",
+    "o": [
+      "It is not engaged in e-commerce because payment is not online",
+      "It is a wholesale business by definition",
+      "It is engaged in e-commerce because ordering occurs electronically",
+      "It must be operating as a franchise"
+    ],
+    "a": 2,
+    "h": "An electronic transaction can include an offline payment stage."
+  },
+  {
+    "q": "For an online retailer, a clear product description and accurate photographs mainly help to",
+    "o": [
+      "remove the need for customer service",
+      "guarantee that every visitor will buy",
+      "replace inventory management",
+      "reduce uncertainty before a customer makes a purchase"
+    ],
+    "a": 3,
+    "h": "Consider the information customers need before committing to a purchase."
+  },
+  {
+    "q": "A customer abandons an online checkout because the process requests unnecessary details and has too many stages. The most relevant improvement is to",
+    "o": [
+      "add more mandatory fields",
+      "make checkout simpler and reduce friction",
+      "hide delivery charges until after payment",
+      "remove product information"
+    ],
+    "a": 1,
+    "h": "The problem lies in the effort required to complete an order."
+  },
+  {
+    "q": "Which practice is most important when handling customers’ personal and payment information online?",
+    "o": [
+      "Using appropriate security controls and limiting access to necessary data",
+      "Sharing account details with marketing partners without consent",
+      "Keeping payment information in an openly accessible spreadsheet",
+      "Asking customers to post passwords publicly"
+    ],
+    "a": 0,
+    "h": "Think about confidentiality and protection against unauthorised access."
+  },
+  {
+    "q": "A small business uses a recognised payment gateway rather than storing customers’ card details itself. This choice can help the business",
+    "o": [
+      "avoid every possible form of online fraud",
+      "eliminate the need to keep transaction records",
+      "transfer all customer-service duties to the bank",
+      "reduce its direct handling of sensitive payment information"
+    ],
+    "a": 3,
+    "h": "Consider which party processes sensitive payment data."
+  },
+  {
+    "q": "In an online transaction, a confirmation message containing the order number and purchased items primarily serves to",
+    "o": [
+      "replace the product warranty",
+      "prove that the customer has received the goods",
+      "provide a record that the order was received",
+      "guarantee that delivery cannot be delayed"
+    ],
+    "a": 2,
+    "h": "The message documents the transaction at the ordering stage."
+  },
+  {
+    "q": "A business sells through a marketplace operated by another company. One likely advantage is",
+    "o": [
+      "access to an existing platform and potential customer traffic",
+      "complete control over the marketplace’s policies",
+      "automatic ownership of the marketplace’s customer database",
+      "freedom from platform fees and rules"
+    ],
+    "a": 0,
+    "h": "The business can benefit from infrastructure it did not build itself."
+  },
+  {
+    "q": "A major limitation of depending entirely on one online marketplace is that the seller",
+    "o": [
+      "cannot list products digitally",
+      "must own the marketplace",
+      "may be affected by changes to the platform’s fees, rules or visibility",
+      "is prohibited from communicating with buyers"
+    ],
+    "a": 2,
+    "h": "Consider the seller’s dependence on an external platform."
+  },
+  {
+    "q": "Which statement best distinguishes a digital payment method from a digital storefront?",
+    "o": [
+      "Both terms refer only to product photography",
+      "A payment method processes the transfer of funds, while a storefront presents products and accepts orders",
+      "A storefront verifies identity, while a payment method manages staff recruitment",
+      "A payment method is a physical shop, while a storefront is a bank account"
+    ],
+    "a": 1,
+    "h": "Separate the function of payment processing from the function of displaying and selling."
+  },
+  {
+    "q": "An entrepreneur compares mobile-money providers by examining transaction charges, settlement time and customer access. This is an example of",
+    "o": [
+      "product diversification",
+      "market withdrawal",
+      "business liquidation",
+      "choosing an e-commerce payment solution"
+    ],
+    "a": 3,
+    "h": "The entrepreneur is evaluating how customers will pay and how funds will be received."
+  },
+  {
+    "q": "A seller receives a screenshot showing that a customer has made an online transfer. Before releasing an expensive item, the seller should",
+    "o": [
+      "rely on the screenshot because it cannot be altered",
+      "ask another customer to confirm the transaction",
+      "verify the payment through the appropriate account or payment channel",
+      "delete the order record"
+    ],
+    "a": 2,
+    "h": "Evidence supplied by the buyer should be checked against the actual transaction record."
+  },
+  {
+    "q": "When an online business states its delivery charges and return conditions before checkout, it is primarily promoting",
+    "o": [
+      "transaction transparency",
+      "market concentration",
+      "vertical integration",
+      "product obsolescence"
+    ],
+    "a": 0,
+    "h": "Customers should understand important terms before paying."
+  },
+  {
+    "q": "A firm analyses website visits, abandoned carts and completed purchases to improve its online sales process. The data are being used for",
+    "o": [
+      "random product selection",
+      "e-commerce performance analysis",
+      "employee entertainment",
+      "the elimination of customer feedback"
+    ],
+    "a": 1,
+    "h": "These measures reveal how visitors behave during the buying process."
+  },
+  {
+    "q": "Which situation best illustrates the use of digital technology to extend market reach?",
+    "o": [
+      "A shop refuses orders from outside its immediate street",
+      "A firm removes all information about its products",
+      "A retailer limits sales to people who enter its premises",
+      "A producer uses an online catalogue and delivery partners to serve customers in other cities"
+    ],
+    "a": 3,
+    "h": "The business is reaching buyers beyond its immediate physical location."
+  },
+  {
+    "q": "A virtual office arrangement is particularly useful to some start-ups because it can",
+    "o": [
+      "remove the need to communicate with customers",
+      "reduce certain premises costs while supporting remote business activities",
+      "guarantee a permanent physical headquarters",
+      "make business planning unnecessary"
+    ],
+    "a": 1,
+    "h": "Consider the cost and flexibility of operating without a conventional office."
+  },
+  {
+    "q": "A virtual team is most likely to remain productive when members have",
+    "o": [
+      "unclear responsibilities and no deadlines",
+      "no access to project information",
+      "shared goals, defined roles and reliable communication routines",
+      "a rule against documenting decisions"
+    ],
+    "a": 2,
+    "h": "Remote work still needs coordination and accountability."
+  },
+  {
+    "q": "An entrepreneur joins an industry association and regularly exchanges referrals with other founders. The most direct entrepreneurial benefit is",
+    "o": [
+      "networking that can create access to information, contacts and opportunities",
+      "automatic exemption from business obligations",
+      "guaranteed control of competitors",
+      "the elimination of customer research"
+    ],
+    "a": 0,
+    "h": "The value comes from relationships and useful connections."
+  },
+  {
+    "q": "A business alliance differs from an ordinary one-time purchase because an alliance generally involves",
+    "o": [
+      "the permanent transfer of every asset to a customer",
+      "the absence of agreed responsibilities",
+      "a prohibition on exchanging information",
+      "a continuing cooperative relationship aimed at shared objectives"
+    ],
+    "a": 3,
+    "h": "An alliance is a form of cooperation between organisations."
+  },
+  {
+    "q": "Two firms combine complementary resources to deliver a project while remaining separate organisations. This arrangement is most accurately described as",
+    "o": [
+      "a sole proprietorship",
+      "a hostile takeover",
+      "a joint venture or collaborative arrangement",
+      "a liquidation"
+    ],
+    "a": 2,
+    "h": "The firms cooperate on a defined undertaking without necessarily merging."
+  },
+  {
+    "q": "An entrepreneur who regularly reviews assumptions, questions familiar practices and learns from failed experiments is demonstrating",
+    "o": [
+      "passive conformity",
+      "entrepreneurial thinking",
+      "routine imitation",
+      "financial speculation"
+    ],
+    "a": 1,
+    "h": "The behaviour involves reflection, learning and willingness to reconsider assumptions."
+  },
+  {
+    "q": "Which action best demonstrates critical thinking before launching a new product?",
+    "o": [
+      "Accepting the first opinion received as fact",
+      "Ignoring evidence that challenges the original idea",
+      "Choosing a price solely because a competitor uses it",
+      "Comparing evidence from customers, costs and competitors before reaching a conclusion"
+    ],
+    "a": 3,
+    "h": "Critical thinking tests claims against relevant evidence."
+  },
+  {
+    "q": "Reflective thinking is especially useful after a pilot launch because it encourages the entrepreneur to",
+    "o": [
+      "examine what happened and identify lessons for the next iteration",
+      "repeat every decision without review",
+      "discard all customer comments",
+      "avoid measuring results"
+    ],
+    "a": 0,
+    "h": "Reflection turns experience into learning."
+  },
+  {
+    "q": "A founder asks, 'What if customers could receive the service without travelling to our office?' This question is an example of",
+    "o": [
+      "creative reframing of a problem",
+      "financial statement preparation",
+      "tax assessment",
+      "routine stocktaking"
+    ],
+    "a": 0,
+    "h": "The founder is looking at the problem from a different perspective."
+  },
+  {
+    "q": "In the context of innovation, a product innovation is most directly concerned with",
+    "o": [
+      "changing only the company’s annual leave schedule",
+      "introducing or significantly improving a good or service",
+      "rearranging the office seating plan without affecting work",
+      "altering the colour of an internal filing cabinet"
+    ],
+    "a": 1,
+    "h": "Focus on a change to what the organisation offers to users."
+  },
+  {
+    "q": "A company redesigns the way it produces and delivers a service, reducing delays and waste. This is primarily an example of",
+    "o": [
+      "brand imitation",
+      "market withdrawal",
+      "process innovation",
+      "business dissolution"
+    ],
+    "a": 2,
+    "h": "The innovation changes how the offering is created or delivered."
+  },
+  {
+    "q": "A business changes the way it earns revenue by moving from one-time sales to a subscription arrangement. This is best classified as",
+    "o": [
+      "a change in product packaging only",
+      "a tax deduction",
+      "a reduction in customer value by definition",
+      "business model innovation"
+    ],
+    "a": 3,
+    "h": "The change concerns how the business creates and captures value."
+  },
+  {
+    "q": "Which statement about innovation is most defensible?",
+    "o": [
+      "Innovation must always involve inventing a completely new technology",
+      "Innovation can involve applying an existing idea in a new or improved way",
+      "Only large corporations can innovate",
+      "An idea becomes an innovation even if it is never implemented"
+    ],
+    "a": 1,
+    "h": "Innovation is broader than invention and includes implementation."
+  },
+  {
+    "q": "A new idea is introduced but users find it confusing and the organisation makes no effort to adapt it. The main lesson is that",
+    "o": [
+      "customer experience is irrelevant to innovation",
+      "implementation is unnecessary",
+      "novelty alone does not ensure successful innovation",
+      "all innovations should be abandoned after launch"
+    ],
+    "a": 2,
+    "h": "An idea needs practical application and value to become useful innovation."
+  },
+  {
+    "q": "Knowledge contributes to innovation most directly when an enterprise",
+    "o": [
+      "uses information and experience to identify problems and develop better solutions",
+      "keeps useful learning isolated from decision-makers",
+      "avoids training and experimentation",
+      "treats all customer needs as identical"
+    ],
+    "a": 0,
+    "h": "Knowledge becomes valuable when applied to improve decisions and solutions."
+  },
+  {
+    "q": "A firm encourages employees from different departments to share ideas and test improvements. This practice can support innovation by",
+    "o": [
+      "restricting information flow",
+      "reducing the number of perspectives considered",
+      "ensuring that only senior managers can identify problems",
+      "combining diverse knowledge and experience"
+    ],
+    "a": 3,
+    "h": "Different viewpoints can reveal opportunities that one department may miss."
+  },
+  {
+    "q": "Corporate entrepreneurship refers most closely to",
+    "o": [
+      "the registration of every employee as a separate company",
+      "the purchase of shares by customers",
+      "entrepreneurial activity and innovation taking place within an established organisation",
+      "the elimination of all internal experimentation"
+    ],
+    "a": 2,
+    "h": "The entrepreneurial activity occurs inside an existing firm."
+  },
+  {
+    "q": "An employee proposes a new service, builds support for it and tests it within the organisation. The employee is acting as",
+    "o": [
+      "an external regulator",
+      "an intrapreneur",
+      "a passive investor",
+      "a final consumer"
+    ],
+    "a": 1,
+    "h": "The person pursues an entrepreneurial initiative within an existing organisation."
+  },
+  {
+    "q": "A common organisational barrier to intrapreneurship is",
+    "o": [
+      "punishing every failed experiment regardless of what was learned",
+      "allowing teams to test well-considered ideas",
+      "providing access to relevant information",
+      "recognising employees who identify opportunities"
+    ],
+    "a": 0,
+    "h": "Excessive fear of failure discourages initiative and experimentation."
+  },
+  {
+    "q": "For corporate entrepreneurship to be sustained, senior management should",
+    "o": [
+      "discourage employees from questioning existing products",
+      "require every idea to succeed immediately",
+      "prevent departments from sharing resources",
+      "provide room for initiative and align experimentation with organisational goals"
+    ],
+    "a": 3,
+    "h": "Support and strategic direction help internal ventures develop."
+  },
+  {
+    "q": "An entrepreneur notices that customers repeatedly struggle with an existing service and investigates the cause before proposing a solution. This reflects",
+    "o": [
+      "automatic product success",
+      "problem identification as a starting point for opportunity development",
+      "the avoidance of market research",
+      "a decision to imitate without analysis"
+    ],
+    "a": 1,
+    "h": "The entrepreneur begins by understanding an unmet need."
+  },
+  {
+    "q": "A founder tests a new service with a small group, gathers feedback and revises the offer before expanding. This approach is consistent with",
+    "o": [
+      "iterative experimentation",
+      "launching at maximum scale immediately",
+      "avoiding customer contact",
+      "committing all resources before testing"
+    ],
+    "a": 0,
+    "h": "Small tests help the founder learn and improve before wider rollout."
+  },
+  {
+    "q": "Which measure would provide the strongest early evidence that a new service solves a customer problem?",
+    "o": [
+      "The founder’s personal excitement about the idea",
+      "The number of colours in the logo",
+      "Repeated use or willingness to pay among the intended customers",
+      "The number of pages in the business plan"
+    ],
+    "a": 2,
+    "h": "Look for behaviour that signals genuine customer value."
+  },
+  {
+    "q": "A business grows its sales but repeatedly fails to deliver orders on time. Which entrepreneurial concern should receive immediate attention?",
+    "o": [
+      "Changing the company name",
+      "Increasing the number of slogans",
+      "Reducing communication with customers",
+      "Operational capacity and service reliability"
+    ],
+    "a": 3,
+    "h": "Growth must be supported by the ability to fulfil demand."
+  },
+  {
+    "q": "When a small enterprise expands into a new region, which assessment is most useful before committing major resources?",
+    "o": [
+      "Examining local demand, competition, costs and distribution requirements",
+      "Assuming customers will behave exactly like existing customers",
+      "Ignoring differences in customer preferences",
+      "Copying a competitor’s price without analysis"
+    ],
+    "a": 0,
+    "h": "Expansion decisions require an assessment of the new market and operating conditions."
+  },
+  {
+    "q": "A business wants to grow without losing the quality that attracted its first customers. It should pay particular attention to",
+    "o": [
+      "removing all operating procedures",
+      "scaling capacity, processes and quality controls together",
+      "stopping employee training",
+      "accepting every order regardless of available resources"
+    ],
+    "a": 1,
+    "h": "Growth should be matched by the systems needed to maintain standards."
+  },
+  {
+    "q": "An entrepreneur keeps separate records of personal and business transactions. This practice improves",
+    "o": [
+      "confusion between private and business spending",
+      "the likelihood of undocumented expenses",
+      "dependence on memory alone",
+      "financial visibility and accountability"
+    ],
+    "a": 3,
+    "h": "Separate records make the enterprise’s financial position easier to assess."
+  },
+  {
+    "q": "A start-up regularly compares actual spending with its budget. The main purpose is to",
+    "o": [
+      "guarantee that revenue will increase",
+      "avoid preparing financial records",
+      "identify variances and respond before costs become difficult to control",
+      "replace all business objectives with cost reduction"
+    ],
+    "a": 2,
+    "h": "Budget monitoring highlights differences between plans and actual performance."
+  },
+  {
+    "q": "An entrepreneur considers whether a new idea could harm a community or the environment, even if it may be profitable. This reflects",
+    "o": [
+      "the assumption that profit is the only business outcome",
+      "socially responsible entrepreneurial judgement",
+      "a refusal to consider stakeholders",
+      "the abandonment of innovation"
+    ],
+    "a": 1,
+    "h": "The decision takes wider social and environmental effects into account."
+  },
+  {
+    "q": "A social enterprise measures its success using financial sustainability alongside social outcomes. This approach recognises that",
+    "o": [
+      "social impact and financial viability can both matter",
+      "revenue is never relevant to enterprise survival",
+      "social goals remove the need for management",
+      "profit automatically proves positive social impact"
+    ],
+    "a": 0,
+    "h": "A social enterprise must consider both its mission and its ability to continue operating."
+  },
+  {
+    "q": "Which situation most clearly illustrates a barrier to youth entrepreneurship?",
+    "o": [
+      "A young founder receives relevant mentoring",
+      "A start-up has access to a supportive network",
+      "A potential entrepreneur cannot access suitable finance or practical business guidance",
+      "A business tests its idea with customers"
+    ],
+    "a": 2,
+    "h": "The barrier concerns access to resources and capability-building."
+  },
+  {
+    "q": "A programme offers aspiring women entrepreneurs business training, mentoring and links to markets. Its strongest rationale is to",
+    "o": [
+      "replace the need for viable products",
+      "guarantee identical outcomes for every participant",
+      "restrict enterprise ownership to established firms",
+      "address capability and access barriers that can limit participation"
+    ],
+    "a": 3,
+    "h": "Support can improve access to knowledge, networks and commercial opportunities."
+  },
+  {
+    "q": "An entrepreneurship support institution is most useful when it",
+    "o": [
+      "takes over every decision from the entrepreneur",
+      "provides relevant services such as training, advice, finance access or business development support",
+      "guarantees that supported businesses cannot fail",
+      "prevents entrepreneurs from forming networks"
+    ],
+    "a": 1,
+    "h": "Support institutions help address practical gaps in enterprise development."
+  },
+  {
+    "q": "An entrepreneur evaluates a proposed innovation by considering its usefulness, feasibility and likely acceptance by users. This assessment helps determine",
+    "o": [
+      "whether the idea has potential to create practical value",
+      "whether the idea sounds fashionable",
+      "whether competitors can be ignored",
+      "whether implementation can be avoided"
+    ],
+    "a": 0,
+    "h": "An innovation must work in practice and matter to its intended users."
+  },
+  {
+    "q": "A manufacturer introduces a redesigned production sequence that reduces idle time between tasks. The principal operational objective is to improve",
+    "o": [
+      "brand awareness",
+      "process efficiency",
+      "market segmentation",
+      "customer loyalty"
+    ],
+    "a": 1,
+    "h": "Consider how the change affects the use of time and resources."
+  },
+  {
+    "q": "A business receives more orders than it can fulfil with its present staff and equipment. The most immediate operations concern is",
+    "o": [
+      "product positioning",
+      "tax classification",
+      "capacity planning",
+      "brand identity"
+    ],
+    "a": 2,
+    "h": "Capacity concerns the volume an operation can handle."
+  },
+  {
+    "q": "A restaurant records frequent shortages of a popular ingredient because it orders only after stocks run out. Which practice would address the problem most directly?",
+    "o": [
+      "inventory planning",
+      "market repositioning",
+      "price skimming",
+      "public relations"
+    ],
+    "a": 0,
+    "h": "The issue concerns the availability of inputs when needed."
+  },
+  {
+    "q": "A small enterprise maps each stage from receiving an order to delivering it. The exercise is mainly intended to",
+    "o": [
+      "calculate tax liability",
+      "identify process delays and inefficiencies",
+      "choose a business ownership structure",
+      "measure brand recognition"
+    ],
+    "a": 1,
+    "h": "Follow the flow of work to locate bottlenecks."
+  },
+  {
+    "q": "A business repeatedly produces more units than customers purchase, leaving unsold stock. Which operational adjustment is most sensible?",
+    "o": [
+      "increase production further",
+      "ignore demand fluctuations",
+      "align production more closely with demand",
+      "remove quality checks"
+    ],
+    "a": 2,
+    "h": "Production decisions should respond to evidence about demand."
+  },
+  {
+    "q": "Which situation most clearly illustrates quality control in an enterprise?",
+    "o": [
+      "checking finished products against specified standards",
+      "choosing a new company name",
+      "opening an additional social media account",
+      "changing the business ownership structure"
+    ],
+    "a": 0,
+    "h": "Quality control involves checking output against requirements."
+  },
+  {
+    "q": "A production team discovers that defects are occurring at the same stage of a process. The most useful first response is to",
+    "o": [
+      "blame the final customer",
+      "increase advertising expenditure",
+      "hide the defective units",
+      "investigate the process stage causing the defects"
+    ],
+    "a": 3,
+    "h": "Corrective action should address the source of the problem."
+  },
+  {
+    "q": "A firm introduces routine equipment maintenance to reduce unexpected breakdowns. This is an example of",
+    "o": [
+      "market research",
+      "preventive maintenance",
+      "product differentiation",
+      "cash-flow forecasting"
+    ],
+    "a": 1,
+    "h": "The action is taken before failure occurs."
+  },
+  {
+    "q": "A business has enough accounting profit on paper but cannot pay suppliers when invoices fall due. Which concept best explains the difficulty?",
+    "o": [
+      "market share",
+      "brand equity",
+      "cash flow",
+      "product life cycle"
+    ],
+    "a": 2,
+    "h": "The issue is the timing of money entering and leaving the business."
+  },
+  {
+    "q": "Which record is most useful for showing the amounts customers still owe a business?",
+    "o": [
+      "accounts receivable record",
+      "staff attendance register",
+      "production schedule",
+      "marketing calendar"
+    ],
+    "a": 0,
+    "h": "Look for the record of unpaid customer balances."
+  },
+  {
+    "q": "A business owner records a personal household purchase as an enterprise expense. What is the main problem this creates?",
+    "o": [
+      "it increases customer retention",
+      "it improves stock control",
+      "it guarantees a tax refund",
+      "it distorts the business's financial records"
+    ],
+    "a": 3,
+    "h": "The record no longer represents business activity accurately."
+  },
+  {
+    "q": "A profit and loss statement is primarily prepared to show",
+    "o": [
+      "the physical location of assets",
+      "income, expenses and resulting profit or loss over a period",
+      "the names of all business customers",
+      "the daily movement of inventory only"
+    ],
+    "a": 1,
+    "h": "It reports financial performance over a stated period."
+  },
+  {
+    "q": "A statement of financial position provides information about an enterprise's",
+    "o": [
+      "advertising reach",
+      "weekly customer complaints",
+      "assets, liabilities and owner's equity at a point in time",
+      "future product ideas"
+    ],
+    "a": 2,
+    "h": "It presents the financial position on a particular date."
+  },
+  {
+    "q": "A business records a sale today but will receive payment next month. Under accrual accounting, the sale is generally recognised when",
+    "o": [
+      "the sale is earned, not merely when cash arrives",
+      "the customer eventually pays",
+      "the owner withdraws the profit",
+      "the tax authority requests a return"
+    ],
+    "a": 0,
+    "h": "Accrual accounting focuses on when income is earned."
+  },
+  {
+    "q": "A cash budget forecasts expected cash receipts and payments. Its main purpose is to help the owner",
+    "o": [
+      "select a logo",
+      "identify likely cash shortages in advance",
+      "measure employee satisfaction",
+      "register a trademark"
+    ],
+    "a": 1,
+    "h": "It helps anticipate liquidity needs."
+  },
+  {
+    "q": "A business's sales revenue rises, but its expenses rise even faster. What is the likely effect on profit, assuming other items remain unchanged?",
+    "o": [
+      "profit must double",
+      "profit is unaffected by expenses",
+      "profit will increase automatically",
+      "profit may decline"
+    ],
+    "a": 3,
+    "h": "Profit depends on the relationship between revenue and expenses."
+  },
+  {
+    "q": "A firm wants to know how much it must sell to cover its fixed and variable costs. Which analysis is most relevant?",
+    "o": [
+      "break-even analysis",
+      "brand audit",
+      "customer journey mapping",
+      "competitor positioning"
+    ],
+    "a": 0,
+    "h": "This analysis identifies the sales level at which total revenue equals total cost."
+  },
+  {
+    "q": "Why should a new enterprise keep receipts and supporting documents for business transactions?",
+    "o": [
+      "to replace the need for a budget",
+      "to make all expenses tax-deductible automatically",
+      "to support accurate records and substantiate transactions",
+      "to guarantee access to a business loan"
+    ],
+    "a": 2,
+    "h": "Supporting documents provide evidence for recorded transactions."
+  },
+  {
+    "q": "A business sets aside money for an expected tax obligation rather than treating all cash received as available profit. This demonstrates",
+    "o": [
+      "customer segmentation",
+      "financial planning",
+      "product innovation",
+      "informal networking"
+    ],
+    "a": 1,
+    "h": "The business is anticipating a future financial obligation."
+  },
+  {
+    "q": "Which approach is most appropriate when an entrepreneur is unsure how a tax rule applies to the enterprise?",
+    "o": [
+      "rely on an old social media post",
+      "ignore the issue until a penalty arrives",
+      "assume every business has identical obligations",
+      "check current official guidance or obtain qualified tax advice"
+    ],
+    "a": 3,
+    "h": "Tax requirements can depend on current rules and the enterprise's circumstances."
+  },
+  {
+    "q": "A company groups customers according to age, location, income or lifestyle before designing promotions. This activity is",
+    "o": [
+      "market segmentation",
+      "quality assurance",
+      "process scheduling",
+      "cash reconciliation"
+    ],
+    "a": 0,
+    "h": "The market is being divided into meaningful customer groups."
+  },
+  {
+    "q": "A business lowers its price but keeps the product, distribution and promotion unchanged. Which element of the marketing mix has it directly altered?",
+    "o": [
+      "place",
+      "promotion",
+      "price",
+      "product"
+    ],
+    "a": 2,
+    "h": "Identify the marketing-mix element concerned with what customers pay."
+  },
+  {
+    "q": "A firm chooses to sell through selected specialist retailers rather than every available outlet. This is primarily a decision about",
+    "o": [
+      "product design",
+      "distribution or place",
+      "staff appraisal",
+      "tax accounting"
+    ],
+    "a": 1,
+    "h": "The decision concerns how the offer reaches customers."
+  },
+  {
+    "q": "A business advertises a discount but fails to state that it applies only to selected items. Customers complain when they arrive. The main marketing problem is",
+    "o": [
+      "insufficient production capacity",
+      "poor cash-flow forecasting",
+      "excessive market segmentation",
+      "unclear promotional communication"
+    ],
+    "a": 3,
+    "h": "Promotional claims should communicate the actual terms clearly."
+  },
+  {
+    "q": "A service company trains front-line employees to respond consistently to customer enquiries. In the extended marketing mix, this most directly concerns",
+    "o": [
+      "people",
+      "price",
+      "place",
+      "physical evidence"
+    ],
+    "a": 0,
+    "h": "The relevant element concerns the people delivering the service."
+  },
+  {
+    "q": "A customer complains that a purchased item arrived damaged. Which response is most likely to preserve trust?",
+    "o": [
+      "deny responsibility without investigation",
+      "delay replying until the customer gives up",
+      "acknowledge the complaint, investigate and explain the remedy",
+      "delete the customer's message"
+    ],
+    "a": 2,
+    "h": "A constructive response combines acknowledgement with action."
+  },
+  {
+    "q": "A company analyses repeated complaints and discovers that unclear instructions cause many returns. The best use of this information is to",
+    "o": [
+      "increase the price immediately",
+      "improve the instructions and monitor whether complaints fall",
+      "stop collecting customer feedback",
+      "assume customers are careless"
+    ],
+    "a": 1,
+    "h": "Feedback becomes valuable when it informs a practical improvement."
+  },
+  {
+    "q": "A business promises a delivery date it cannot reliably meet. Even if the product is good, the promise can damage",
+    "o": [
+      "inventory valuation",
+      "tax registration",
+      "production capacity",
+      "customer trust"
+    ],
+    "a": 3,
+    "h": "Reliability includes meeting commitments made to customers."
+  },
+  {
+    "q": "Which practice best distinguishes effective customer service from merely being polite?",
+    "o": [
+      "resolving the customer's actual issue within reasonable limits",
+      "using friendly greetings while ignoring the complaint",
+      "transferring every enquiry without explanation",
+      "avoiding follow-up after a sale"
+    ],
+    "a": 0,
+    "h": "Service quality is judged by whether the need is addressed."
+  },
+  {
+    "q": "A firm introduces a customer-service script but allows staff to adapt it to unusual cases. The approach seeks to balance",
+    "o": [
+      "tax compliance and advertising",
+      "standardisation and responsiveness",
+      "production and incorporation",
+      "profit and depreciation"
+    ],
+    "a": 1,
+    "h": "A consistent baseline should still allow attention to individual needs."
+  },
+  {
+    "q": "A new digital platform makes an existing service accessible at a much lower cost and changes customer expectations across an industry. This may be described as",
+    "o": [
+      "routine bookkeeping",
+      "market segmentation",
+      "disruptive innovation",
+      "preventive maintenance"
+    ],
+    "a": 2,
+    "h": "Disruption can reshape markets by changing access, cost or expectations."
+  },
+  {
+    "q": "An established company improves the performance of its existing product for its current customers. This is more characteristic of",
+    "o": [
+      "disruptive innovation in every case",
+      "a change in legal ownership",
+      "a tax adjustment",
+      "sustaining innovation"
+    ],
+    "a": 3,
+    "h": "The improvement strengthens an existing offer for its established market."
+  },
+  {
+    "q": "A disruptive innovation may initially appeal to customers who are",
+    "o": [
+      "overlooked or poorly served by established offerings",
+      "already receiving every feature they demand",
+      "unaffected by price or convenience",
+      "interested only in the firm's internal accounts"
+    ],
+    "a": 0,
+    "h": "Some disruptive offers begin with users incumbents underserve."
+  },
+  {
+    "q": "Why might an established firm overlook an emerging disruptive offer?",
+    "o": [
+      "it has no existing customers",
+      "the new offer initially appears less attractive to its most profitable customers",
+      "all disruptive offers require no investment",
+      "its employees cannot learn new skills"
+    ],
+    "a": 1,
+    "h": "Established firms may focus on the needs and margins of their current best customers."
+  },
+  {
+    "q": "A social enterprise sells affordable clean-water services while reinvesting part of its surplus to expand community access. Its model combines",
+    "o": [
+      "unrestricted charity with no revenue activity",
+      "profit maximisation as its only objective",
+      "commercial activity with a defined social mission",
+      "government ownership in every case"
+    ],
+    "a": 2,
+    "h": "The enterprise uses trading activity to advance a social purpose."
+  },
+  {
+    "q": "The triple bottom line asks an enterprise to consider",
+    "o": [
+      "sales, tax and advertising",
+      "ownership, registration and incorporation",
+      "price, place and promotion",
+      "people, planet and profit"
+    ],
+    "a": 3,
+    "h": "The framework considers social, environmental and economic performance."
+  },
+  {
+    "q": "A social enterprise reports the number of households gaining access to a service, alongside its revenue. The household figure is an example of",
+    "o": [
+      "social impact measurement",
+      "market share",
+      "cash-flow management",
+      "brand positioning"
+    ],
+    "a": 0,
+    "h": "It measures an outcome connected to the enterprise's mission."
+  },
+  {
+    "q": "A company donates to a community project once a year but its core business has no social objective. Why is the donation alone insufficient to classify it as a social enterprise?",
+    "o": [
+      "donations are always prohibited",
+      "a social enterprise must never earn revenue",
+      "charitable giving by itself does not establish a mission-led enterprise model",
+      "social enterprises cannot work with communities"
+    ],
+    "a": 2,
+    "h": "Classification depends on the venture's purpose and operating model, not one isolated donation."
+  },
+  {
+    "q": "A social enterprise depends on grants for most of its activities and wants to become more financially resilient. A sensible strategy is to",
+    "o": [
+      "abandon its mission immediately",
+      "develop appropriate earned-income streams while protecting its social purpose",
+      "stop measuring outcomes",
+      "avoid understanding its costs"
+    ],
+    "a": 1,
+    "h": "Financial resilience can support continuity of the mission."
+  },
+  {
+    "q": "An entrepreneur evaluates a proposed product by considering its effect on waste, workers and long-term financial viability. This reflects",
+    "o": [
+      "a narrow sales-only approach",
+      "a preference for rapid expansion at any cost",
+      "a decision based only on competitor prices",
+      "a broader sustainability perspective"
+    ],
+    "a": 3,
+    "h": "The assessment includes environmental, social and economic consequences."
+  },
+  {
+    "q": "A business introduces an innovation but employees resist using it because they were not involved or trained. The most relevant lesson is that innovation also requires",
+    "o": [
+      "change management and adoption",
+      "a new company logo",
+      "higher advertising frequency",
+      "a different tax category"
+    ],
+    "a": 0,
+    "h": "A new idea creates value only when people can implement and adopt it."
+  },
+  {
+    "q": "A company invites suppliers and customers to contribute ideas for improving its service. This is an example of",
+    "o": [
+      "closed bookkeeping",
+      "external stakeholder involvement in innovation",
+      "sole proprietorship",
+      "tax avoidance"
+    ],
+    "a": 1,
+    "h": "Innovation can draw on knowledge beyond the organisation's employees."
+  },
+  {
+    "q": "An enterprise copies a competitor's product feature without checking whether it fits its own customers. The central weakness is that it has neglected",
+    "o": [
+      "cash receipts",
+      "legal form",
+      "customer needs and context",
+      "office location"
+    ],
+    "a": 2,
+    "h": "A borrowed idea still needs to solve a relevant problem for the firm's users."
+  },
+  {
+    "q": "A founder wants to test a new delivery service with limited funds. Which sequence is most prudent?",
+    "o": [
+      "lease a large fleet before testing demand",
+      "hire a national sales team immediately",
+      "expand to several cities at once",
+      "run a small pilot, measure results and revise the model"
+    ],
+    "a": 3,
+    "h": "A limited test reduces the cost of learning before expansion."
+  },
+  {
+    "q": "A small business uses a simple dashboard to monitor orders, late deliveries and customer complaints. The main benefit is",
+    "o": [
+      "making operational performance more visible for decisions",
+      "removing the need for customer service",
+      "guaranteeing that demand will rise",
+      "replacing every financial record"
+    ],
+    "a": 0,
+    "h": "Useful measures help owners detect problems and act on evidence."
+  },
+  {
+    "q": "A business owner discovers that the enterprise is profitable but frequently lacks money to restock. Which response is most appropriate?",
+    "o": [
+      "stop recording sales",
+      "review cash timing, receivables and inventory commitments",
+      "increase personal withdrawals",
+      "ignore supplier payment terms"
+    ],
+    "a": 1,
+    "h": "The owner should investigate how cash is tied up and when it becomes available."
+  },
+  {
+    "q": "An enterprise introduces a new process that reduces packaging waste and lowers material costs. The innovation may create value because it",
+    "o": [
+      "benefits the environment but cannot affect costs",
+      "is automatically disruptive",
+      "can improve resource efficiency while reducing environmental impact",
+      "removes the need to understand customers"
+    ],
+    "a": 2,
+    "h": "One improvement can create both economic and environmental benefits."
+  },
+  {
+    "q": "A founder receives customer feedback that contradicts a long-held assumption about the product. Entrepreneurial thinking requires the founder to",
+    "o": [
+      "dismiss the feedback to protect the original idea",
+      "change the evidence to fit the assumption",
+      "stop gathering information",
+      "reconsider the assumption and test an alternative"
+    ],
+    "a": 3,
+    "h": "Entrepreneurial learning requires openness to evidence and revision."
+  },
+  {
+    "q": "A business wants to assess whether its customer-service improvement has worked. Which comparison is most useful?",
+    "o": [
+      "compare complaint frequency and resolution time before and after the change",
+      "count how many posters were printed",
+      "compare the owner's personal spending",
+      "measure only the number of staff meetings"
+    ],
+    "a": 0,
+    "h": "Use indicators directly connected to the intended service improvement."
+  },
+  {
+    "q": "A business tracks how many prospective customers move from initial enquiry to purchase. This measure helps the owner understand",
+    "o": [
+      "equipment depreciation",
+      "employee turnover",
+      "tax exposure",
+      "conversion through the sales process"
+    ],
+    "a": 3,
+    "h": "It concerns the proportion of prospects who become paying customers."
+  }
 ];

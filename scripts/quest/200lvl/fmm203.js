@@ -1,306 +1,3304 @@
 // Initialize the global container if it doesn't exist yet
 window.CourseQuestions = window.CourseQuestions || {};
-
-// Assign this course's questions array directly
 window.CourseQuestions["fmm203"] = [
-  { q: "A Nigerian independent filmmaker plans to produce a culturally specific feature film with limited capital, uncertain audience demand, and possible theatrical, television, and streaming releases. Which strategy best reflects the economics of film as both an artistic product and a business enterprise?", o: ["Preserve the core artistic vision while using audience research, staged financing, rights management, and sequential distribution windows", "Depend exclusively on cinema revenue because theatrical exhibition is the only legitimate measure of film value", "Standardize the story for mass appeal and surrender all creative and ancillary rights to the first financier to ensure immediate stability.", "Prioritise artistic freedom by avoiding market research, contracts, and commercial distribution decisions"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "Using the Structure–Conduct–Performance framework and the Resource-Based View, how should a Nigerian production company analyse competition from major streaming platforms?", o: ["Assess only the company’s internal equipment because industry structure has no effect on performance", "Measure success solely by the number of films produced, regardless of resources, audience response, or distribution access", "Assume that the largest platform will always outperform because massive scale and global reach automatically eliminate all local competitive disadvantages.", "Examine market concentration and platform conduct while assessing distinctive local stories, talent, relationships, and production capabilities"], a: 3, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A producer wants to adapt a Nigerian novel, employ actors, film in a privately owned location, and license the finished film to an international platform. Which legal approach most effectively protects the project?", o: ["Obtain verbal permission from the author and rely on customary industry practice for all other participants", "Register the company alone, since corporate registration automatically transfers all creative rights to the producer", "Obtain only a cast release, because adaptation, property, and distribution rights are not separate legal interests", "Secure adaptation and distribution rights, execute cast and property releases, and define obligations through written contracts"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A co-production proposal between a Nigerian company and a foreign partner promises finance, technical expertise, and international distribution. Which contractual provision is most important for preventing later disputes?", o: ["Focus on publicity commitments because financial and intellectual-property terms can be negotiated after release", "Clearly specify contributions, ownership, creative control, recoupment, revenue sharing, territories, and dispute resolution", "Divide profits equally while leaving contributions, rights, delivery obligations, and accounting procedures undefined", "Allow the better-funded partner to control all creative and distribution decisions without further specification"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "Why did the rebirth of cinema culture in Nigeria represent more than a technological improvement in exhibition?", o: ["The transition occurred mainly because digital cameras eliminated the need for financing, marketing, and audience development", "Modern cinemas combined digital production and projection, premium audience experiences, stronger revenue prospects, and greater resistance to piracy", "Cinema culture returned primarily because home-video audiences abandoned culturally relevant stories for foreign films", "Theaters gained dominance because streaming platforms lack the capacity to distribute Nigerian films to global audiences effectively."], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian multimedia enterprise is experiencing declining audience loyalty despite increasing its volume of content. Using media product-management theory, which diagnosis and response are most defensible?", o: ["Treat quality as professional, audience, and social value; improve standards while using audience evidence to refine formats and brand consistency", "Define quality exclusively through awards and critics’ reviews, regardless of audience satisfaction or social relevance", "Assume that higher output necessarily creates network effects and continue reducing production time", "Implement permanent price reductions to offset declining engagement, assuming that high production costs are the primary driver of audience attrition"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian streaming platform is deciding whether to produce an expensive original series or license existing content. Which analysis best applies real-options reasoning?", o: ["Select the original series whenever its projected gross revenue exceeds production cost, ignoring the impact of timing, uncertainty, or future flexibility", "Reject staged financing because postponing investment destroys the option value of early market entry", "Compare immediate expected returns while valuing flexibility to stage investment, delay commitment, expand after evidence, or abandon the project", "Use only historical box-office data because real-options analysis applies to physical assets, not creative projects"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A media company’s board approves a costly cross-border acquisition after receiving optimistic projections from the chief executive, despite unresolved debt and integration risks. Which governance analysis is most appropriate?", o: ["Measure governance success only by the size of the combined company after the transaction", "Treat the acquisition as sound because the chief executive has operational authority over corporate strategy", "Examine board independence, information asymmetry, fiduciary oversight, conflicts of interest, and accountability for the acquisition strategy", "Assume that shareholder approval of the deal effectively absolves the board of its duty to evaluate long-term financial and strategic risks"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian production company wants to adopt an AI-based post-production system. Applying media-technology adoption theory, which decision process is most rigorous?", o: ["Base the decision only on consumer enthusiasm, excluding organizational resources, workflow integration, and policy constraints", "Adopt immediately because technological newness is itself evidence of competitive advantage", "Assess compatibility, complementarities, observability, cost, strategic value, managerial capability, competition, and regulatory conditions", "Reject adoption on the grounds that automation inherently eliminates creativity and reduces all media products to standardized, low-quality outputs."], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A government proposes a new streaming regulation intended to protect local culture but imposing costly obligations on platforms. Which policy analysis best reflects the relationship between economic viability and political feasibility?", o: ["Prioritize cultural objectives exclusively because economic consequences are separate from regulatory legitimacy", "Assume that policies popular with the public will remain viable over time, regardless of their impact on firm profitability or the costs of implementation.", "Design the regulation around immediate industry compliance, without considering transition effects or future technological change", "Evaluate investment incentives, compliance costs, industry sustainability, legitimacy, coalition support, adoption opportunities, and long-term policy durability"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian production company is deciding whether to remain an independent project-based enterprise or build a permanent studio structure. Which analysis most accurately applies transaction-cost economics and media-industry characteristics to this decision?", o: ["Compare internal coordination costs with market contracting costs, considering uncertainty, asset specificity, opportunism, creative talent, and the need for flexible project-based organisations", "Outsource every production function because market exchange is always cheaper and more adaptable than organisational coordination", "Prioritize the structure with the lowest visible payroll, under the assumption that transaction costs refer exclusively to direct wages and equipment expenses rather than intangible coordination costs.", "Choose permanent integration whenever creative workers are highly skilled, because outsourcing necessarily prevents quality control and destroys competitive advantage"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film receives critical acclaim but performs poorly in cinemas, while a less prestigious film attracts substantial audiences through social media and streaming. Which conclusion best reflects the multidimensional nature of media-product quality and value?", o: ["The critically acclaimed film has greater economic value because professional judgement always predicts long-term profitability", "Critical recognition, audience satisfaction, social significance, brand strength, distribution access, and revenue are related but distinct dimensions of value", "The commercially successful film is objectively superior because audience size is the only reliable measure of quality", "Both films possess equal value because cultural impact and commercial success represent distinct metrics that cannot be directly compared within media economics."], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian broadcaster introduces a free, ad-supported video service, a premium subscription tier, and pay-per-view access to selected films. Which economic explanation best accounts for this strategy?", o: ["It eliminates price discrimination because advertising-supported users do not make direct payments", "It combines two-sided-market logic, audience segmentation, price discrimination, and multiple revenue streams", "It is a monopoly-pricing strategy only if every competing broadcaster exits the market", "It represents bundling alone because all viewers receive identical content under one uniform price"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film producer intends to release a film in cinemas, then on television, then through streaming and educational licensing. Which strategic concept best explains the economic rationale?", o: ["Unbundling requires releasing every version simultaneously so consumers can freely select the cheapest channel", "Windowing and content leverage extend a film’s revenue life across markets while differentiating timing, access, and audience segments", "Cross-promotion replaces distribution because marketing exposure itself constitutes the film’s principal revenue stream", "Versioning means changing the film’s central narrative for every territory, regardless of audience needs or contractual restrictions"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian media enterprise’s creative department resists a manager’s cost-cutting plan, arguing that it threatens artistic quality, while the finance department demands predictable delivery and return on investment. Which management approach best addresses this conflict?", o: ["Combine clear objectives, participatory negotiation, professional autonomy, quality standards, resource controls, and communication across occupational subcultures", "Implement a rigid bureaucratic structure, assuming that strict formal hierarchies and standardized protocols will eliminate uncertainty in the creative production process.", "Apply Theory X uniformly, using strict surveillance and penalties because creative workers are presumed unwilling to pursue organisational goals", "Give the director unlimited authority because artistic judgement should override scheduling, budgeting, and stakeholder obligations"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film enterprise is profitable on individual projects but repeatedly suffers cash shortages between productions. Which diagnosis and remedy best apply?", o: ["Assume profitability automatically guarantees sufficient cash at every production stage", "Distinguish project profitability from liquidity; use cash-flow forecasting, staged financing, reserves, and carefully timed expenditure", "Treat cash shortages as evidence that the enterprise should abandon project-based production entirely", "Increase ticket prices to boost revenue, regardless of audience demand or the specific timing of incoming cash flows"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer evaluates whether to develop a politically sensitive documentary for Nigerian and international audiences. Which approach best integrates political economy, public interest, and enterprise management?", o: ["Treat public-interest value as sufficient justification for ignoring budgets, rights, distribution, and organisational survival", "Assess ownership, funding, regulation, editorial independence, audience value, social consequences, and financial sustainability together", "Treat commercial performance as the only legitimate criterion because political and cultural effects cannot be managed", "Assume that foreign distribution automatically guarantees editorial independence and protects the project from local political pressures"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film company owns valuable stories and production technology but lacks experienced managers, reliable distribution relationships, and coordinated creative teams. Under the Resource-Based View, what is the strongest conclusion?", o: ["Ownership of technology alone guarantees sustained advantage because physical resources are more important than organisational capabilities", "Resources create sustained advantage only when valuable assets are combined with rare capabilities and effective organisational coordination", "Creative talent cannot be a strategic resource because individual workers may leave the organisation", "Distribution relationships are irrelevant if the company possesses original intellectual property"], a: 1, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A Nigerian streaming platform uses viewer data to commission genres that perform well, but its catalogue becomes increasingly homogeneous. Which analysis best captures the strategic risk?", o: ["Viewer data should be abandoned entirely because creative decisions cannot be informed by market evidence", "Data-driven commissioning necessarily increases cultural diversity because algorithms are independent of commercial incentives", "Analytics can improve demand prediction and reduce uncertainty, but excessive reliance may narrow diversity, weaken differentiation, and reproduce existing preferences", "Homogeneous content is strategically benign because high audience engagement and cultural representation are inherently linked and always move in tandem."], a: 2, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A Nigerian producer negotiates with a foreign distributor that offers substantial financing but demands worldwide exclusivity, broad sequel rights, and final approval over edits. Which negotiation strategy is most appropriate?", o: ["Clarify interests, compare the offer with the producer’s BATNA, use objective valuation criteria, and negotiate rights, control, territories, and remedies separately", "Accept the distributor’s terms because the largest financial contribution automatically justifies complete control", "Reject all foreign financing on the basis that co-production and distribution agreements inherently undermine local creative ownership and long-term intellectual property value.", "Negotiate only the headline fee, leaving exclusivity, sequel rights, approval powers, and termination provisions for later discussion"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing a documentary with strong public-interest value, but a sponsor wants editorial control and prominent product placement. What should you do?", o: ["Reject all sponsorship because public-interest films cannot use private finance", "Hide the sponsor’s influence to preserve the appearance of independence", "Separate sponsorship benefits from editorial control through a written agreement", "Accept editorial control because funding determines content ownership"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are planning a film whose audience demand is uncertain, but the story could support sequels, adaptations, and educational licensing. How should you manage the project?", o: ["Transfer sequel and adaptation rights to the first investor without valuation", "Fund every possible extension immediately to maximise potential revenue", "Stage investment and preserve clearly defined future rights and expansion options", "Avoid planning ancillary rights until the initial release proves successful"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are managing a production team in which the director values experimentation, while the distributor requires strict delivery dates and technical specifications. What is the strongest management response?", o: ["Enforce every production decision through rigid procedures and eliminate experimentation", "Give the director complete freedom and renegotiate delivery requirements later", "Let the distributor control creative decisions because it controls audience access", "Set non-negotiable delivery standards while allowing creative flexibility within agreed limits"], a: 3, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "You are launching a Nigerian film on a global platform. Early analytics show high viewing numbers but unusually low completion rates. What should you investigate first?", o: ["Conclude that the film is successful because total views matter more than completion", "Examine audience segments, narrative engagement, access conditions, and platform promotion before revising the film", "Remove culturally specific elements immediately because global audiences reject local narratives", "Allocate more budget to visual effects and marketing without analyzing the underlying audience behavior data"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are negotiating a co-production in which your partner offers equipment and international contacts instead of cash. How should you evaluate the proposal?", o: ["Divide profits equally while postponing valuation and accounting arrangements until release", "Accept the offer immediately since non-cash contributions do not carry the same level of financial risk as cash", "Treat equipment and contacts as automatically equal to the partner’s claimed financial contribution", "Value all contributions transparently and link them to ownership, control, recoupment, and profit shares"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are offered a distribution deal that guarantees a large upfront payment but gives the platform perpetual worldwide rights, including adaptations and remakes. How should you evaluate it?", o: ["Focus only on the payment and leave adaptation rights to customary industry practice", "Accept the deal because immediate financial certainty is more valuable than unpredictable future ancillary income", "Reject because perpetual rights are invalid in every film-distribution agreement", "Compare the immediate payment with the long-term value of each right, territory, and future exploitation"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are developing a socially important film for a grant whose funder requires measurable community impact. What should your proposal do?", o: ["Promise the widest possible impact without identifying audiences or evidence-gathering methods", "Present a detailed budget but leave the project’s social purpose implicit", "Focus on artistic quality and avoid measurable targets that might restrict the creative process", "Link the creative concept to defined beneficiaries, activities, outcomes, indicators, budget, and evaluation"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You inherit a production company where talented freelancers are frequently unavailable, budgets overrun, and departments blame one another. What intervention is most likely to improve performance?", o: ["Allow each department to operate independently to preserve professional autonomy", "Tighten deadlines without changing coordination systems or resource assumptions", "Replace all creative freelancers with permanent staff members to ensure consistent availability and control", "Clarify roles, contracts, schedules, communication procedures, accountability, and contingency planning"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are deciding whether to release a film theatrically before streaming. The film has modest mass appeal but strong local identity and a limited marketing budget. What analysis is most defensible?", o: ["Implement a day-and-date release strategy across all platforms to maximize immediate reach and eliminate distribution uncertainty", "Choose streaming automatically because niche films cannot generate meaningful theatrical value", "Compare exhibition costs, audience willingness to pay, piracy risk, publicity value, platform terms, and sequential-window benefits", "Choose cinemas automatically because theatrical release is the only route to prestige and international recognition"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are asked to recommend whether a media company should adopt a new virtual-production system after a short demonstration. Which report would be most professionally responsible?", o: ["Recommend immediate adoption because the demonstration proves long-term productivity gains", "Present projected benefits as established facts and omit any evidence that might complicate the final recommendation", "Reject the system because a short test cannot establish certainty about every possible outcome", "Separate observed findings from conclusions, state limitations, and recommend a measured pilot with defined evaluation criteria"], a: 3, h: "Evaluate compatibility, cost, skills, workflow integration, strategic value, and evidence from a measured pilot." },
-  { q: "You are producing a historical drama when a major sponsor offers essential funding but asks you to remove politically sensitive scenes. How do you protect both the project and its public-interest value?", o: ["Refuse all private funding to ensure the project remains entirely state-funded and free from commercial influence", "Conceal the sponsor’s influence so the film appears independent", "Define sponsorship benefits without surrendering editorial control, and document the boundary contractually", "Accept the edits because financial survival overrides editorial independence"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are deciding whether to form a long-term partnership with a foreign production company that offers market access but has a reputation for opportunistic contract changes. What should guide your decision?", o: ["Proceed with the partnership immediately, as the benefits of international market access will always outweigh any contractual risks", "Avoid partnerships entirely because independent production is always more efficient", "Rely on trust and informal promises to preserve creative flexibility", "Compare expected benefits with transaction risks, verify the partner, and build enforceable safeguards into the agreement"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are managing a film whose test audience praises its cultural authenticity but finds the narrative difficult to follow. Investors demand a simpler story, while the director refuses major changes. What is the most defensible response?", o: ["Preserve every creative choice because audience confusion proves artistic sophistication", "Simplify all cultural elements because commercial success requires universal narratives", "Identify which changes improve clarity without weakening the film’s distinctive cultural meaning", "Allow the investors to rewrite the script since they are the ones bearing the primary financial risk"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are reviewing a platform’s proposal to acquire exclusive rights to your film. Its payment is attractive, but the agreement prevents theatrical exhibition and limits your ability to use clips for future promotion. What should you do?", o: ["Value each restriction separately and negotiate territory, duration, windows, promotional use, and compensation", "Focus only on the upfront fee because promotional and exhibition rights have no independent value", "Reject the proposal immediately, as streaming platforms are legally prohibited from holding exclusive distribution rights.", "Accept the offer because exclusivity always maximises a film’s total value"], a: 0, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are evaluating why a well-funded multimedia campaign failed despite strong production quality. Audience data show low awareness, weak platform reach, and unclear positioning. What is the strongest diagnosis?", o: ["The budget was necessarily excessive because every unsuccessful campaign is primarily a cost-control problem", "Market data should be disregarded because creative intuition is often more reliable than quantitative evidence", "The campaign failed because high production quality is economically irrelevant to audiences", "Value was weakened by failures in branding, audience targeting, distribution, and engagement—not production quality alone"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are offered a low-budget film project whose producer has secured a famous actor but no chain of title for the screenplay. Before accepting the role, what should you prioritise?", o: ["Rely on the actor’s reputation to resolve legal uncertainty", "Treat screenplay registration as proof that all adaptation rights are cleared", "Begin production and regularise the screenplay rights afterward", "Verify ownership, permissions, and transferability of all underlying rights"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are managing a film that has exceeded its shooting schedule because the director repeatedly adds scenes. The remaining budget cannot cover the delay. What is the most responsible intervention?", o: ["Reconcile the creative request with the locked script, contingency, schedule, and approval authority", "Permit further additions because artistic quality cannot be measured against production limits", "Cut post-production expenditure because principal photography determines the film’s entire value", "Borrow immediately without revising the production plan or identifying who authorised the changes"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are preparing a grant proposal for a documentary serving rural communities. The funder requests evidence of impact, but the project has not yet begun. How should you present the proposal?", o: ["Promise national transformation to make the proposal appear more ambitious", "Report projected audience figures as confirmed impact", "Define realistic intended outcomes, indicators, methods, assumptions, and limitations", "Avoid measurable outcomes because cultural impact cannot be evaluated"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are choosing between two distribution partners. One offers a larger fee but weak marketing and narrow territorial reach; the other offers less money but strong local promotion and flexible rights. What should guide your decision?", o: ["Divide rights equally between both partners without assessing conflicts or audience overlap", "Select the highest fee because distribution performance cannot be predicted", "Prioritize the flexible partner to ensure lower fees preserve more creative independence and control", "Compare total expected value, reach, marketing capacity, rights restrictions, risk, and strategic fit"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are leading a multinational co-production where silence during negotiations is interpreted by one partner as agreement and by another as disagreement. How should you proceed?", o: ["Clarify understanding explicitly, invite responses respectfully, and separate interests from assumptions", "Apply more pressure to ensure that cultural differences do not delay the finalization of the agreement", "Allow each side to interpret the silence according to its own communication norms", "Treat silence as acceptance unless the silent party later objects"], a: 0, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A film company wants to maximise profit while preserving cultural diversity. Which strategy best addresses the tension?", o: ["Use differentiated content, targeted markets, cross-subsidisation, and diverse distribution windows", "Treat cultural value as unrelated to commercial strategy", "Rely solely on public funding to bypass the need for market analysis and commercial viability", "Standardise content for the largest possible audience"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer claims that a film’s high production budget guarantees high value. Which analysis most effectively challenges this claim?", o: ["Value also depends on rights, audience engagement, distribution, brand positioning, and social or artistic significance", "Distribution determines value entirely, regardless of content or production quality", "Budget is the best available proxy for objective film quality", "High production standards ensure that audience response becomes irrelevant to the ultimate value of the final film product"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A streaming platform uses an algorithm that favours previously successful genres and gradually reduces investment in unfamiliar stories. What is the deepest strategic concern?", o: ["Content diversity increases automatically when platforms use more audience data", "Relying on familiar genres ensures short-term stability by minimizing the financial risks of creative experimentation", "Efficiency in reducing demand uncertainty may produce cultural homogenisation and weaken long-term differentiation", "Algorithms eliminate market power because recommendations reflect consumer preferences"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer must choose between retaining an experienced but difficult director and replacing the director with a less experienced, cooperative one. Which approach is most defensible?", o: ["Decide solely by comparing the two directors’ fees", "Replace the director because fostering a cooperative environment is always more valuable than maintaining creative expertise", "Compare creative distinctiveness, coordination costs, contractual risks, schedule effects, and the project’s strategic needs", "Retain the experienced director because talent always outweighs organisational conflict"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A government wants to support local film production through regulation, but the proposed obligations may discourage private investment. Which principle should guide policy design?", o: ["Adopt the policy if it is politically popular, regardless of its effects on industry investment", "Eliminate all regulatory oversight to allow market competition to naturally protect and sustain local cultural production", "Balance cultural objectives with financial viability, regulatory credibility, political legitimacy, and long-term sustainability", "Prioritise cultural protection because private investors can be compelled to absorb higher costs"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer must choose between a cinema-first release and an immediate streaming deal for a culturally specific film. Which principle should guide the decision?", o: ["Release simultaneously because multiple platforms always maximise total value", "Match the release path to audience access, revenue timing, piracy risk, strategic positioning, and rights flexibility", "Prioritize a cinema-first release strategy whenever the preservation of cultural value is the primary objective", "Choose streaming-first whenever the film lacks mass-market appeal"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film project has strong artistic potential but unclear ownership of its script, music, and archival footage. What is the most fundamental management problem?", o: ["The primary issue is a lack of sufficient marketing and promotion before the production phase begins", "Uncertainty over the chain of title threatens financing, distribution, and future exploitation", "Artistic quality compensates for incomplete rights clearance", "Copyright concerns arise only after a film earns commercial revenue"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A production company seeks to measure the “quality” of a socially significant film. Which framework is most intellectually defensible?", o: ["Combine professional standards, audience experience, and cultural or social consequences", "Utilize total production expenditure as the primary objective indicator of film quality", "Use audience size as the sole measure of quality", "Use awards and reviews as the complete measure of quality"], a: 0, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A platform offers a producer generous financing but requires exclusive control over data generated by the film’s audience. Why might this term matter strategically?", o: ["Audience data can become a valuable knowledge-based resource affecting future commissioning, marketing, and bargaining power", "Audience data has value only for advertisers, not for producers or distributors", "Exclusive data control improves artistic quality regardless of how the data is collected or used", "Data ownership becomes a negligible factor once the producer has secured the necessary production financing for the project"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film enterprise repeatedly succeeds creatively but fails financially because each project is treated as an isolated artistic undertaking. What deeper lesson follows?", o: ["Financial failure proves that artistic projects should avoid commercial objectives", "Creative value must be connected to planning, rights strategy, cash-flow management, distribution, and organisational learning", "The solution is to maximize production budgets and pursue prestigious talent to ensure that every project achieves market dominance", "Project autonomy requires separating creative decisions entirely from enterprise-level management"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film company discovers that its highest-earning title also reinforces stereotypes about a minority community. How should management evaluate the project’s success?", o: ["Balance financial returns with representational, cultural, and long-term reputational consequences", "Treat revenue as the complete measure of success", "Assume that prioritizing diverse representation will inevitably lead to a decline in commercial performance", "Treat social criticism as irrelevant once audiences have paid"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A platform commissions content using viewer data but refuses to disclose how its recommendation system ranks films. What is the central economic and managerial problem?", o: ["Greater transparency would necessarily remove the platform’s competitive advantage", "Data secrecy affects only viewers, not producers or cultural outcomes", "Information asymmetry may weaken producers’ bargaining power and distort content decisions", "Confidential algorithms eliminate all uncertainty for platform partners"], a: 2, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A producer must choose between a guaranteed modest grant and uncertain private investment that could support wider distribution. Which decision best reflects opportunity-cost reasoning?", o: ["Choose private investment because wider distribution guarantees higher social value", "Choose the grant because non-repayable funds are always economically superior", "Compare expected value, risk, control, timing, mission fit, and the forgone benefits of each funding path", "Combine both funding sources while ignoring conflicting obligations and reporting requirements"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film succeeds locally but fails abroad after its distributor uses a campaign built around unfamiliar cultural references. What should the producer infer?", o: ["Subtitling alone resolves all cultural, marketing, and positioning barriers", "Global value requires cultural translation without necessarily abandoning the film’s distinctive identity", "Distribution failure proves that the film lacks artistic quality", "International audiences demand the complete removal of all local cultural elements to ensure universal appeal"], a: 1, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A production company’s founder makes every major decision, creating speed but preventing organisational learning and succession. Which diagnosis is strongest?", o: ["Delegation necessarily weakens artistic coherence and competitive advantage", "Centralised authority is always the most effective model for maintaining creative control in new enterprises", "Succession planning is unnecessary when the founder owns the intellectual property", "Founder dependence creates agency, knowledge-transfer, and continuity risks despite short-term decisiveness"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A film company must choose between preserving a politically challenging scene and removing it to secure a major distributor. Which analysis best reflects the enterprise’s dual artistic and commercial responsibilities?", o: ["Assess financial survival, audience value, ethical purpose, bargaining alternatives, and long-term creative autonomy together", "Remove the scene automatically because distribution access determines the film’s only meaningful value", "Let the distributor decide because commercial partners bear the greater financial risk", "Prioritize artistic integrity by preserving the scene, as creative vision should always override immediate commercial constraints"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A platform’s recommendation system repeatedly promotes established stars, increasing short-term engagement but limiting opportunities for unknown filmmakers. What is the deepest strategic issue?", o: ["Star promotion increases diversity by providing every producer with a clearer, more direct route to achieving mass visibility", "Efficient attention allocation may reproduce concentration, reduce creative diversity, and strengthen incumbent market power", "Popularity-based recommendations are neutral because audience choices cannot influence industry structure", "Algorithmic concentration is harmless if total viewing hours continue to rise"], a: 1, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A co-production partner contributes most of the money, while the local producer contributes cultural knowledge, talent networks, and regulatory expertise. How should value and control be negotiated?", o: ["Give control entirely to the local producer because cultural knowledge automatically outweighs financial risk", "Give control entirely to the financial contributor because cash is the only measurable contribution", "Recognise financial and knowledge-based resources, then link them transparently to rights, risks, decisions, and returns", "Divide control equally without valuing contributions or specifying decision-making procedures"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film receives public funding to promote national culture but attracts little audience engagement. How should its public value be evaluated?", o: ["Increase publicity spending automatically, without investigating whether the content, access, or target audience was appropriate", "Declare it unsuccessful because low revenue invalidates all cultural or social benefits", "Declare it successful because public funding itself proves that the cultural objective was achieved", "Examine cultural purpose, accessibility, audience reach, quality, inclusion, and responsible use of public resources"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A production company repeatedly copies the strategy of successful competitors, yet its performance declines as audience preferences and technology change. Which interpretation is strongest?", o: ["Imitation may reduce uncertainty, but adaptive capability and distinctive resources are necessary in an evolving market", "Competitive imitation guarantees efficiency because proven strategies are safer than experimentation", "The company should copy competitors even more closely because insufficient imitation caused the original decline", "Declining performance proves that market research is less useful than relying on established creative instincts"], a: 0, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A Nigerian film enterprise is assessing whether to vertically integrate distribution rather than rely on cinemas, aggregators, and streaming platforms. Using transaction-cost economics, media value-chain analysis, and resource-based reasoning, which conclusion is most defensible?", o: ["Choose integration primarily according to artistic preference, since distribution structure has little influence on financial or strategic performance", "Integrate when recurring coordination, rights-protection, data, and platform-dependence costs exceed the costs of building and operating internal distribution capabilities", "Outsource distribution permanently because specialist intermediaries will always possess superior market knowledge, greater bargaining power, and more efficient logistical networks.", "Integrate whenever distribution generates revenue, because internal ownership automatically maximises the producer’s share of value"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian production company is evaluating a proposed merger with a digital advertising agency. The board argues that the merger will create “synergy,” but provides no integration plan. Which analysis best applies strategic management and media-finance principles?", o: ["Assume synergy exists whenever two firms operate in related creative industries", "Dismiss integration costs as minor administrative details that do not fundamentally alter the long-term strategic value or the projected financial success of the merger", "Test whether complementary resources produce measurable revenue or cost benefits after accounting for integration costs, cultural conflict, debt, and governance risk", "Measure success only by post-merger size, market share, and number of employees"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian broadcaster receives government support to produce local-language programming but also depends heavily on advertising revenue. Applying the dual-product and public-interest perspectives, how should management evaluate programming decisions?", o: ["Balance audience attention, advertiser value, cultural representation, access, editorial responsibility, and financial sustainability", "Prioritise advertisers exclusively because audience attention has no independent economic or social value", "Prioritise cultural representation exclusively because public funding removes the need for audience and revenue analysis", "Focus solely on maximizing ratings, as high audience numbers are the only metric required to satisfy both advertisers and the public interest."], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film producer discovers that a platform’s contract grants it broad rights to edit, subtitle, localise, and repackage the film in multiple territories. Which rights-management issue requires the most careful analysis?", o: ["Treat all platform exploitation as distribution rights because editing and localisation do not create separate contractual concerns", "Assume that the initial payment for the film automatically transfers all future rights for adaptations, repackaging, and derivative works in all territories", "Distinguish ownership, licence scope, moral and adaptation interests, territorial limits, duration, approval rights, and permitted modifications", "Focus only on territorial coverage because duration, edits, and derivative uses are secondary commercial details"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian multimedia start-up has limited funds and must choose between developing an original interactive project and licensing an established international format. Which framework best supports a rigorous decision?", o: ["Prioritize the lower-cost option, as minimizing initial production expenditure is the most critical factor for ensuring the project's long-term viability.", "Compare brand and rights value, adaptation costs, audience fit, strategic capabilities, uncertainty, flexibility, and long-term differentiation", "Select the established format because familiarity guarantees local audience acceptance", "Select the original project because ownership always creates greater value than licensing"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film enterprise wants to evaluate whether its investment in a new virtual-production workflow has created sustainable competitive advantage rather than temporary efficiency. Which analysis is theoretically strongest?", o: ["Test whether the capability is valuable, rare, difficult to imitate, difficult to substitute, and organisationally embedded", "Measure advantage only through the number of employees trained", "Assume that initial productivity gains and early cost reductions serve as definitive proof of long-term market superiority", "Infer advantage from the technology’s purchase price and technical sophistication"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian streaming platform operates in a two-sided market linking viewers and advertisers. It subsidises viewer access while charging advertisers for targeted attention. Which explanation best captures the platform’s pricing logic?", o: ["Advertiser demand depends only on production cost, not audience size or composition", "Prices may be asymmetric because indirect network effects connect audience scale with advertiser demand", "Viewers and advertisers must face identical prices for the market to be economically efficient", "Free viewer access eliminates the platform’s need to manage audience quality and engagement"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian producer is considering whether to finance an expensive historical film in one commitment or through staged investment tied to development milestones. Which framework best explains the advantage of staging?", o: ["Real options apply only to traded financial securities, not uncertain creative projects", "Staging is economically irrational because committing all funds early always maximises expected returns", "Real-options analysis values the ability to delay, expand, modify, or abandon investment as information improves", "Static discounted cash flow models fail to account for the value of managerial flexibility in uncertain environments"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film company’s creative, marketing, and distribution departments interpret the same project goals differently because each has distinct professional norms. Which organisational-culture analysis is most appropriate?", o: ["Eliminate professional subcultures by implementing uniform procedures and establishing centralized creative authority", "Identify subcultural conflict and build shared meanings through communication, negotiated objectives, and integrative leadership", "Resolve the conflict by allowing the department with the largest budget to define all project priorities", "Treat disagreement as evidence that the company lacks any organisational culture"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A proposed Nigerian media regulation requires platforms to fund local content, but the obligation may reduce investment and raise consumer prices. Applying political-economy analysis, what should policymakers examine?", o: ["Local-content output alone, because economic effects are external to cultural policy", "Cultural objectives, firm viability, consumer effects, investor incentives, regulatory legitimacy, and implementation sustainability", "Platform compliance alone, because consumer prices and investment responses are market outcomes beyond policy responsibility", "Immediate political popularity, because successful adoption guarantees long-term policy sustainability"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film company wants to finance a culturally significant feature through a mix of grant funding, private equity, and pre-sale distribution agreements. Which financial structure best reflects the project’s uncertainty and stakeholder obligations?", o: ["Give the largest financier automatic ownership of every present and future exploitation right", "Treat grants as unrestricted equity and pre-sales as guaranteed profit", "Pool all funds without distinguishing ownership, repayment, or reporting obligations", "Match each funding source to defined risks, rights, recoupment priorities, reporting duties, and control provisions"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian producer argues that a film’s copyright is economically secure once the screenplay has been registered. Which analysis most accurately corrects this claim?", o: ["Registration automatically transfers all underlying adaptation, music, performance, and distribution rights to the producer or the production company", "Copyright protection eliminates the need for written agreements with collaborators and financiers", "A completed film has one unified copyright that overrides separate rights in its component works", "Registration may support proof, but commercial security also requires chain-of-title clearance, contracts, assignments, licences, and releases"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian streaming service commissions original content but retains exclusive access to audience analytics, while producers receive only aggregate viewing figures. From an information-economics perspective, what is the principal concern?", o: ["Producers gain greater bargaining power when platforms restrict information about audience behaviour", "Data secrecy eliminates moral hazard because platforms bear all risks associated with content performance and market volatility", "Information asymmetry may weaken producers’ valuation, bargaining position, learning, and ability to plan future projects", "Aggregate figures provide perfect information because detailed data have no strategic value"], a: 2, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A Nigerian production enterprise has strong local talent and intellectual property but faces powerful distributors, uncertain demand, and rapidly changing technology. Which strategic response best integrates industrial-organisation and resource-based analysis?", o: ["Pursue mass-market scale immediately because niche strategies are incompatible with international competition", "Prioritize internal creative resources and intellectual property while ignoring external market structures and distributor power dynamics.", "Combine market-structure assessment with distinctive capabilities, strategic alliances, niche positioning, and adaptive distribution", "Copy dominant distributors’ business models because imitation is safer than developing unique capabilities"], a: 2, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A Nigerian film receives public funding to promote cultural representation, but its producers use misleading impact claims to secure additional support. Which evaluation best reflects responsible media management?", o: ["Treat projected reach as achieved impact because cultural projects cannot be measured through conventional evidence", "Measure success only through revenue because social and cultural outcomes cannot be incorporated into enterprise evaluation", "Prioritise persuasive advocacy over methodological caution because public-interest benefits justify broad claims", "Separate verified outputs, intended outcomes, and broader impacts while disclosing evidence limits and attribution problems"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian production company is considering a multi-year strategy in which it develops original intellectual property, licenses selected formats, forms temporary project teams, and distributes content through cinemas, television, and digital platforms. Which theoretical interpretation best explains why this portfolio may be more resilient than dependence on a single business model?", o: ["It follows a pure cost-leadership strategy because ownership of intellectual property automatically reduces all production costs", "It combines resource diversification, real-options flexibility, content leverage, and adaptive organisational design", "It represents vertical integration only, since multiple distribution channels necessarily imply ownership of every stage of the value chain", "It eliminates uncertainty by ensuring that every project uses identical production and distribution procedures"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film enterprise has access to skilled filmmakers but repeatedly loses projects because of weak budgeting, poor rights documentation, and unreliable delivery. From a systems-theory perspective, what is the most accurate diagnosis?", o: ["External distributors are solely responsible for the failures because internal production quality determines value independently of contracts and delivery systems", "The enterprise should increase production volume because output growth will automatically correct coordination and compliance weaknesses", "Creative capability is being undermined by interdependent failures in inputs, coordination processes, controls, and external exchange relationships", "The firm’s principal problem is insufficient artistic talent, since management systems have limited influence on film outcomes"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian producer wants to use a successful film brand for a television series, merchandise, a mobile game, and an educational edition. Which rights and brand-management analysis is most rigorous?", o: ["Evaluate extension fit, audience expectations, licensing scope, quality control, territorial rights, and the risk of diluting the core brand", "Isolate extensions from the original brand to ensure that cross-media consistency does not restrict creative innovation or product development.", "Treat all extensions as automatically authorised because ownership of the original film includes every future format", "Maximise the number of extensions because brand value increases mechanically with each additional product"], a: 0, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A Nigerian cinema chain and a streaming platform compete for exclusive first-release rights to a film. The producer’s decision will affect ticket revenue, platform bargaining power, piracy exposure, publicity, and later licensing windows. Which analytical method is most appropriate?", o: ["Select the offer with the highest nominal fee because strategic interaction cannot be evaluated in creative industries", "Choose theatrical exclusivity because cinemas and streaming platforms serve independent markets with no substitution effects", "Model the strategic interaction, including rival responses, network effects, bargaining power, timing, and the opportunity cost of exclusivity", "Release the film everywhere simultaneously because eliminating windows removes all strategic uncertainty and maximises total revenue"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian media manager must assess whether a proposed local-content quota is likely to improve cultural diversity without producing unsustainable costs or symbolic compliance. Which research design best reflects the course’s theoretical and policy concerns?", o: ["Compare one pre-policy and one post-policy revenue figure because a short-term financial change identifies the regulation’s full social effect", "Combine industry-structure analysis, firm-level capabilities, stakeholder interviews, audience evidence, cost data, and longitudinal outcome measures", "Measure the number of local titles commissioned and treat that single figure as sufficient evidence of both cultural diversity and overall policy success", "Survey only executives because regulatory outcomes are determined exclusively by top-management preferences"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are preparing a grant proposal for a documentary about informal film workers. The funder asks how you will prove the project created social value after release. What should you do?", o: ["Define measurable outcomes, evidence sources, evaluation methods, assumptions, and limits", "Report projected audience reach as a confirmed measure of long-term social impact", "Use production quality as the main evidence of community benefit", "Promise broad transformation without specifying beneficiaries or indicators"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are offered an international co-production deal in which your partner supplies most of the cash, while you provide local access, cultural expertise, and regulatory knowledge. The partner proposes equal profit sharing but majority creative control. How should you respond?", o: ["Demand full local control because cultural knowledge automatically outweighs investment", "Value both financial and knowledge resources, then negotiate control, rights, risk, and returns together", "Accept majority control since the partner's financial contribution is the only objective value in the deal", "Accept equal profits without valuing contributions or defining decision procedures"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are managing a film whose cinema release generates modest revenue but significant publicity, leading to strong later streaming and licensing offers. How should you evaluate the theatrical window?", o: ["Assume the later offers prove that cinema exhibition always maximises total returns", "Include direct revenue, promotional value, bargaining effects, piracy exposure, and later-window performance", "Disregard publicity and focus solely on immediate cash flow, as only direct revenue constitutes true economic value", "Judge it unsuccessful because its ticket revenue did not recover the entire budget"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are reviewing a platform contract that gives the distributor broad editing, localisation, and repackaging powers across territories. The fee is attractive, but the producer cannot approve changes or use clips for promotion. What should you examine first?", o: ["Licence scope, duration, territories, modification powers, approvals, promotional use, and compensation", "The number of territories only, because editing and promotional restrictions are operational details", "The headline fee only, since downstream rights have no separate economic value", "The producer’s creative reputation, since reputation replaces contractual approval rights"], a: 0, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are leading a production company whose founder’s personal relationships secure most projects, but the business has weak systems and no succession plan. What is the most serious strategic risk?", o: ["Succession planning is unnecessary while the founder retains ownership of the company’s intellectual property", "Personal networks guarantee sustainable advantage because relationships cannot be replicated by competitors", "Formal systems should be avoided because they would reduce entrepreneurial speed and creative flexibility", "Founder dependence may conceal fragile capabilities, continuity problems, and limited organisational learning"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are offered a distribution contract for your film that promises a large minimum guarantee, but the distributor can recoup unlimited “marketing expenses” before you receive further revenue. What should you do before signing?", o: ["Define allowable costs, approval procedures, audit rights, recoupment caps, reporting duties, and revenue splits", "Reject all minimum guarantees to ensure you maintain full control over all future ancillary revenue streams", "Allow the distributor to define expenses after release because marketing costs cannot be predicted", "Accept the guarantee because it removes the need to scrutinise later accounting"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing an interactive documentary and discover that your audience data reveal strong interest in one community but weak access to the technology required to view the project. How should you respond?", o: ["Assess access barriers alongside demand, then adapt format, distribution, partnerships, and evaluation", "Treat interest as sufficient evidence of success regardless of whether intended audiences can participate", "Abandon the project because unequal access proves that interactive media cannot serve public-interest goals", "Target only users with reliable technology because engagement data are more valuable than access equity"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are asked to approve a film budget based on optimistic revenue projections supplied by a financier who will benefit if production begins immediately. What is the strongest managerial response?", o: ["Begin production quickly because delay destroys the project’s first-mover advantage", "Test assumptions independently, model downside scenarios, identify conflicts of interest, and stage commitment", "Reject all external forecasts because creative projects cannot be evaluated financially", "Accept the projections because the financier has greater market information than the production team"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are managing a cross-border production when a local partner argues that foreign contractual standards ignore customary relationships and community obligations. How would you protect the project without weakening legal clarity?", o: ["Translate interests into written obligations while accommodating legitimate local practices through defined procedures", "Replace the contract with oral commitments to preserve trust and cultural authenticity", "Let community expectations override written rights whenever the two arrangements conflict", "Apply the foreign partner’s template without modification because standardisation prevents all disputes"], a: 0, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are deciding whether to remake a successful foreign film for Nigerian audiences. The rights are affordable, but the original’s humour depends on cultural assumptions that may not transfer. What should guide your decision?", o: ["Reject the remake on the basis that adapting foreign content inherently undermines the potential for authentic local storytelling.", "Proceed because a proven foreign title eliminates uncertainty about Nigerian audience demand", "Preserve the original dialogue and structure because fidelity is more valuable than cultural accessibility", "Evaluate adaptation rights, cultural translation, audience fit, local creative capability, brand risk, and alternative original concepts"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are producing a historical documentary when an archive grants access to rare footage but imposes restrictions on reproduction, online distribution, and derivative use. How should you structure the project?", o: ["Treat physical access to the archive as permission to exploit the footage commercially", "Secure only theatrical rights and assume that digital distribution rights can be negotiated separately after the film's release", "Rely on fair-use assumptions without assessing jurisdiction, scope, or contractual restrictions", "Clear permitted uses, territories, duration, formats, attribution, and derivative rights before financing and distribution"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are managing a production whose lead actor becomes unavailable halfway through filming, while the contract contains no clear completion, replacement, or termination provisions. What should you do first?", o: ["Review contractual remedies, continuity costs, insurance, rescheduling effects, and negotiated alternatives", "Continue filming around the absence and resolve continuity problems during editing", "Replace the actor immediately, as production contracts typically imply automatic substitution rights for the project", "Terminate the entire project because an unavailable lead makes completion legally impossible"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are evaluating a free streaming service that has rapidly attracted users but earns little advertising revenue because engagement is shallow and audience data are unreliable. What should your analysis focus on?", o: ["Treat registration numbers as proof that the platform has already achieved sustainable network effects", "Distinguish user scale from valuable attention, retention, data quality, advertiser demand, and monetisation capacity", "Implement immediate subscription fees to replace the free access model and ensure a viable path to revenue generation", "Increase content volume immediately because weak advertising revenue always reflects catalogue size"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are asked to approve a film’s marketing campaign after the agency proposes sensational claims that the film does not support. How would you protect both commercial performance and enterprise reputation?", o: ["Use vague promises to preserve promotional flexibility and avoid verifiable commitments", "Align claims with the actual film, target audience, evidence, ethical standards, and long-term brand effects", "Remove all marketing claims because responsible promotion cannot involve emotional or persuasive language", "Approve the claims because attention is the campaign’s primary objective"], a: 1, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "You are reviewing a distressed film enterprise whose projects earn revenue but lack reliable records of rights ownership, investor commitments, and profit distributions. What should be your first strategic priority?", o: ["Commission another project quickly to generate enough revenue to correct the existing disorder", "Establish governance, financial controls, rights documentation, reporting systems, and stakeholder accountability", "Prioritize rebranding efforts to improve the public image and resolve internal disputes through market perception", "Sell the most successful film immediately because asset disposal is safer than organisational reform"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing a documentary with several interviewees who later disagree about how their statements are used. The production has releases, but they are vague about editing, promotional clips, and digital distribution. What should you do before final delivery?", o: ["Clarify consent scope, permitted uses, editing rights, territories, duration, and promotional exploitation", "Treat the signed releases as unlimited permission for every present and future use", "Remove all disputed interviews, regardless of their importance to the documentary’s argument", "Let the distributor decide the permissible uses because distribution creates the commercial value"], a: 0, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are managing a film whose investors demand a famous star, while audience research indicates that the story’s strongest appeal lies in its local setting and unknown performers. How should you make the casting decision?", o: ["Follow the survey alone because quantitative audience evidence should determine all creative decisions", "Compare star value with audience fit, financing effects, budget impact, creative authenticity, and distribution leverage", "Prioritize the famous star immediately, as celebrity presence is the only reliable way to guarantee global audience demand", "Reject the star automatically because commercial talent compromises cultural authenticity"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are offered a government grant that requires free public access to your educational multimedia project, while a private platform offers greater reach but demands a paywall and exclusive rights. What should guide your decision?", o: ["Choose the platform because larger reach always creates greater public benefit", "Combine both offers without disclosing conflicting access and exclusivity obligations", "Select the grant because providing free public access is the only way to ensure meaningful and long-term audience engagement", "Compare mission, accessibility, audience reach, sustainability, rights restrictions, funder obligations, and long-term value"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are investigating why a film enterprise’s revenue has grown while its creative staff report burnout, turnover, and declining quality. Which management response is most appropriate?", o: ["Examine workload, incentives, leadership, psychological safety, quality controls, and the sustainability of current growth", "Replace dissatisfied workers because labour turnover is primarily an individual commitment problem", "Increase targets and bonuses because revenue growth proves that existing management practices are effective", "Temporarily lower quality standards, as burnout is an unavoidable cost of maintaining high-speed, successful production cycles"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are deciding whether to publish a film’s audience-performance data to attract future investors. The data show strong niche engagement but weak overall reach, and the sample is incomplete. How should you present the evidence?", o: ["Withhold all data because incomplete evidence has no legitimate strategic use", "Present niche engagement as proof of mass-market demand", "Report the relevant measures, limitations, context, and cautious conclusions without overstating generalisability", "Highlight total engagement and omit the incomplete sample to build a more compelling narrative for potential investors"], a: 2, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A Nigerian independent producer wants to release a culturally specific film while preserving artistic control and improving its chances of recovering production costs. Which strategy best reflects the economic and managerial principles of the course?", o: ["Release the film simultaneously on every platform without negotiating rights, revenue shares, or territorial restrictions", "Develop a clearly defined audience, secure rights and financing, use phased distribution windows, and combine theatrical, streaming, television, and ancillary revenues", "Reduce production planning because digital cameras eliminate the need for budgeting, scheduling, and legal preparation", "Prioritise artistic experimentation and creative freedom by postponing audience research and relying exclusively on cinema ticket sales to recover the initial production costs."], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "Using the Structure–Conduct–Performance framework and the Resource-Based View together, how should a Nigerian film company analyse competition from major streaming platforms?", o: ["Focus exclusively on shifting consumer preferences and local trends, under the assumption that broader industry structure and market concentration have no effect on performance.", "Assume that owning expensive equipment automatically creates a sustainable competitive advantage", "Analyse only production costs because distribution platforms do not influence the value chain", "Examine market concentration, platform conduct, and regulation while assessing the firm’s distinctive rights, talent, brand, technology, and distribution capabilities"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer is negotiating a co-production agreement with a foreign partner for a Nigerian feature film. Which contractual arrangement most effectively reduces disputes and protects the project’s commercial and creative interests?", o: ["Specify contributions, ownership and exploitation rights, creative authority, territories, delivery obligations, revenue sharing, dispute resolution, and exit provisions", "Delay all agreements until post-production so that the partners can negotiate after the film’s commercial value is known", "Divide future profits equally without documenting investments, rights ownership, or recoupment priorities", "Grant the foreign partner full creative control and decision-making authority in exchange for informal, non-binding promises regarding international distribution rights."], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "Which explanation best accounts for the transformation from Nigeria’s home-video era to the contemporary emphasis on theatrical releases?", o: ["The home-video era ended mainly because Nigerian audiences permanently rejected indigenous-language storytelling", "The expansion of cinemas eliminated piracy because theatrical exhibition provides complete legal protection against unauthorised copying", "The transition was primarily driven by the rise of global streaming platforms, which shifted consumer habits and made traditional cinema exhibition appear economically irrelevant to many Nigerian filmmakers.", "Economic constraints encouraged affordable video production, while later technological improvement, cinema investment, rising disposable income, and quality aspirations supported theatrical exhibition"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film company adopts an AI editing system after observing that it can reduce turnaround time, but management is uncertain about long-term integration and employee acceptance. Which decision best reflects contemporary media-management and innovation theories?", o: ["Conduct a staged pilot, evaluate compatibility, costs, workflow effects, employee responses, and strategic value before full adoption", "Delegate the decision entirely to editors because technology adoption is unrelated to regulation, strategy, or organisational resources", "Adopt immediately because all technologically advanced tools inevitably create competitive advantage", "Reject the system because creative organisations should not use technologies associated with automation"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian production company is deciding whether to outsource post-production or build an internal editing unit. Which analysis best applies transaction-cost economics?", o: ["Build internally whenever the activity is creatively important, regardless of cost or contractual risk", "Choose outsourcing whenever external specialists have superior technical skills", "Select the most cost-effective option by comparing only the initial equipment purchase price and immediate labor expenses", "Compare market contracting costs, coordination risks, opportunism, asset specificity, and the cost of internal control"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A streaming platform commissions Nigerian content but requires exclusive regional rights, while the producer wants theatrical release, television licensing, and later international exploitation. Which concept best guides the negotiation?", o: ["Reject exclusivity because distribution rights cannot legally be limited by territory", "Treat rights as divisible assets and negotiate territories, windows, duration, exclusivity, and revenue shares separately", "Transfer all copyright because platform financing automatically creates complete ownership", "Accept the platform’s payment while retaining all rights without documenting specific exploitation conditions"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film receives strong critical reviews but weak audience attendance and limited revenue. Which interpretation best reflects the three dimensions of media-product quality?", o: ["Critical acclaim proves that the film has high subjective quality for its entire potential audience", "Audience popularity and commercial success serve as the only valid measures of a media product's overall quality", "Professional or objective quality may be high while subjective audience value and commercial performance remain weak", "Low revenue demonstrates that the film lacks artistic and social quality"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian cinema chain faces competition from streaming platforms, rising operating costs, and fragmented audiences. Which strategic response most effectively combines industrial-organisation and resource-based analysis?", o: ["Lower ticket prices permanently because price is the only determinant of cinema demand", "Assess rivalry, substitutes, regulation, and entry barriers while leveraging location, brand, customer data, partnerships, and exhibition experience", "Ignore streaming substitutes because cinemas and digital platforms operate in unrelated markets", "Prioritize rapid expansion into all major Nigerian cities to capture market share before evaluating local demand, capital needs, or organizational capability."], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A grant proposal for a documentary claims that social-media engagement increased because of the film, although the proposal presents only a correlation between posting activity and audience growth. Which revision demonstrates responsible professional reporting?", o: ["Distinguish correlation from causation, state the evidence’s limitation, and propose measurable methods for testing the film’s contribution", "Attribute the growth to the film’s quality without identifying alternative explanations or additional evidence", "Present the correlation as definitive proof of causation since the audience growth occurred immediately following the social media campaign", "Remove the engagement data because quantitative evidence is unsuitable for creative projects"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "Using political economy of communication, explain why the growth of OTT platforms may expand audience access while also intensifying concentration and inequality in Nigeria’s film marketplace.", o: ["OTT lowers distribution barriers but concentrates visibility, data, bargaining power, and monetisation in dominant platforms", "OTT affects only exhibition technology and therefore has no implications for ownership, labour, regulation, or value distribution", "OTT increases diversity automatically because platform expansion removes all commercial incentives to prioritise popular content", "OTT eliminates gatekeeping because every producer receives equal algorithmic visibility and identical licensing terms"], a: 0, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A Nigerian production company has valuable indigenous storytelling knowledge but limited capital, infrastructure, and international distribution. How should the Resource-Based View guide its competitive strategy?", o: ["Treat cultural knowledge as a public resource that cannot generate sustained advantage or require organisational protection", "Pursue the largest possible audience regardless of whether the company’s resources can support the required scale", "Replace local creative capabilities with expensive equipment because physical assets are always more valuable than knowledge-based resources", "Protect and develop rare, difficult-to-imitate cultural and creative capabilities while obtaining complementary resources through alliances"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "Why can a film’s windowing strategy increase total value more effectively than an undifferentiated simultaneous release across all platforms?", o: ["Sequential release windows segment willingness to pay, preserve exclusivity, support price discrimination, and extend the content’s revenue life", "Simultaneous release always maximises revenue because audiences have identical preferences and do not respond to timing", "Windowing is limited to cinema scheduling and lacks any meaningful connection to rights management, pricing models, or broader platform distribution strategies.", "Windowing prevents a film from reaching international audiences because each market must receive the film only once"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer discovers that a lead actor’s contract grants performance rights but says nothing about promotional appearances, sequel participation, or digital exploitation. What is the most appropriate legal and managerial conclusion?", o: ["Performance rights automatically encompass all future promotional, sequel, merchandising, and digital-use obligations by legal implication.", "The producer may impose additional obligations because creative contracts are presumed to favour production companies", "The actor owns the completed film because any omitted contractual term transfers copyright to the performer", "The agreement contains a rights and obligations gap that should be clarified through negotiated provisions or an amendment before exploitation"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film enterprise wants to balance commercial objectives with public-interest responsibilities when developing a socially sensitive documentary. Which management approach is most defensible?", o: ["Treat public interest as irrelevant once a project receives private financing and satisfies the commissioning platform", "Integrate financial feasibility, ethical standards, audience needs, accuracy, stakeholder consultation, and potential social consequences", "Allow government regulation to determine all editorial decisions because public-interest obligations cannot be managed internally", "Prioritise audience engagement metrics because popularity is sufficient evidence of ethical and social value"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian multimedia enterprise is experiencing declining revenue despite producing technically sophisticated content. Applying media-product management, strategic management, and media economics, which diagnosis is most analytically complete?", o: ["It may have failed to align format, audience value, pricing, distribution access, brand positioning, and complementary revenue streams", "Revenue decline necessarily proves that audience demand has disappeared, regardless of pricing, positioning, rights exploitation, or distribution strategy", "Technical quality is the sole determinant of media-product value, so declining revenue indicates only inadequate production equipment", "The enterprise should maximise content volume because bundling and repeated production automatically create consumer value and sustainable advantage"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film company is considering a strategic alliance with a telecommunications operator to distribute short-form films through a mobile platform. Which analysis best integrates network economics, transaction-cost economics, and strategic management?", o: ["Transfer all content rights to the operator to reduce transaction costs, since ownership concentration eliminates coordination and opportunism", "Avoid the alliance because media firms and telecommunications companies cannot create value through complementary distribution capabilities", "Assess network effects, user acquisition, data and revenue-sharing terms, bargaining power, asset specificity, governance, and the partners’ complementary resources", "Accept the alliance whenever the telecommunications operator has more subscribers, since network size guarantees profitability for every distributed film"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A government introduces a film-funding scheme requiring local employment, cultural representation, and measurable economic returns. Which evaluation most accurately applies the concepts of economic viability and political feasibility?", o: ["The scheme must be financially sustainable for producers and politically legitimate, while its eligibility rules, funding base, monitoring, and benefits remain credible", "Cultural objectives should override financial viability, as public funding removes the necessity for producers to maintain sustainable and profitable production enterprises.", "Economic viability alone determines policy success because political legitimacy has no effect on adoption or programme continuity", "Once a policy is enacted, its sustainability is assured because political feasibility matters only during initial legislative approval"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer argues that a film’s large production budget will guarantee international success. Using information economics and the experience-good characteristics of media, which response is most appropriate?", o: ["International demand is determined mainly by production cost, while cultural proximity and distribution access have negligible effects", "Because films are experience goods, advertising and reputation have little relevance to audience choice", "High production costs may signal quality, but they do not guarantee utility, as consumers cannot fully assess a film's value until after the experience.", "High expenditure may signal quality but cannot eliminate uncertainty; reputation, marketing, reviews, stars, branding, and audience experience also shape demand"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A media conglomerate acquires a Nigerian production company and promises economies of scale, global distribution, and technological integration. Which post-acquisition governance and strategy analysis is most rigorous?", o: ["Examine whether the merger creates complementary capabilities while monitoring cultural integration, managerial incentives, debt exposure, board independence, and measurable performance", "Evaluate success only through immediate post-merger revenue, since cultural integration and long-term capability development are secondary", "Treat board oversight as unnecessary because acquisition benefits are determined exclusively by the acquiring chief executive’s strategic vision", "Assume the acquisition will succeed because larger firms inherently possess superior creative capabilities and lower coordination costs, rendering detailed post-merger oversight unnecessary."], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing a documentary with limited funds. A broadcaster offers financing but demands editorial approval, while a grant fund offers less money but preserves independence. How should you decide?", o: ["Combine both offers informally without clarifying control, credits, rights, or reporting duties", "Accept the broadcaster because the largest budget always produces the strongest documentary", "Choose the grant automatically because artistic independence eliminates all commercial constraints", "Compare funding value, editorial control, rights, obligations, audience reach, and long-term strategic effects"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are managing a film whose director, lead actor, and financier disagree about the ending. The release date is approaching. What is the most responsible managerial response?", o: ["Let the most famous participant decide because celebrity authority resolves creative disputes", "Preserve every proposed ending by extending production indefinitely until all stakeholders are satisfied", "Return to the approved creative brief, identify decision rights, assess audience and budget consequences, and document the resolution", "Conduct an online audience vote to resolve the conflict before reviewing any contractual or production implications"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are pitching a historical film to a sponsor whose brand values conflict with part of the film’s subject matter. How would you protect both the project and the relationship?", o: ["Refuse all brand associations immediately, as sponsorship and artistic integrity are fundamentally incompatible and cannot coexist.", "Hide the controversial elements until financing is secured, then present the completed film as a fait accompli", "Identify shared objectives, disclose non-negotiables, offer appropriate brand integration, and preserve editorial boundaries in writing", "Give the sponsor unrestricted editorial control because financial contribution creates ownership of the story"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are deciding whether to release your film first in cinemas or directly on a streaming service. Early audience data is encouraging, but your marketing budget is small. What analysis is most defensible?", o: ["Choose cinemas automatically because theatrical release is always the most prestigious and profitable option", "Compare audience segments, exhibition costs, piracy risk, platform terms, publicity effects, revenue windows, and strategic objectives", "Opt for streaming immediately, as digital distribution eliminates marketing costs and removes the commercial uncertainty of a theatrical run.", "Release everywhere at once because multiple outlets always increase total value without cannibalisation"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are reviewing a distressed film project whose budget has doubled, its rights documentation is incomplete, and its target audience is unclear. What should you do first?", o: ["Prioritize completing the production immediately, as legal and market issues can be addressed once the film is released.", "Audit the rights, commitments, budget assumptions, market evidence, and recovery plan before authorising further expenditure", "Continue spending because abandoning a project after major investment guarantees a larger loss", "Increase the film’s star salaries and visual effects to compensate for weak audience positioning"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are developing a series for a streaming platform when executives demand that every episode imitate a successful foreign format. How would you protect commercial prospects without reducing the project to cultural imitation?", o: ["Copy the successful format closely because market-tested similarity guarantees audience acceptance", "Use audience research and familiar genre conventions while preserving locally grounded characters, themes, language, and creative identity", "Reject all commercial research because artistic authenticity requires complete separation from audience expectations", "Replace local stories with internationally familiar settings to ensure the series is universally marketable and easily understood by global audiences"], a: 1, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "You are managing a production team whose talented cinematographer repeatedly ignores safety procedures to achieve difficult shots. What should you do?", o: ["Delegate all safety oversight to the cinematographer, as department heads should maintain full control over their own creative methods and technical execution.", "Remove the cinematographer immediately without investigating whether planning, resources, or communication caused the problem", "Stop unsafe work, establish enforceable protocols, and redesign the shot or schedule without treating creativity as an exemption from duty of care", "Permit the practice because exceptional artistic talent justifies greater personal risk"], a: 2, h: "Compare the timing and total value of each release window, including direct revenue, promotion, piracy exposure, and later exploitation." },
-  { q: "You are negotiating with an international distributor that offers attractive revenue projections but refuses to disclose its audience data or accounting procedures. How would you evaluate the proposal?", o: ["Accept the projections because established distributors are presumed to report honestly", "Request a higher marketing budget and increased revenue shares while leaving the accounting and data access requirements unspecified", "Treat information asymmetry as a risk and require reporting, audit, payment, and performance provisions before granting rights", "Reject all international distribution because audience data can never be verified across territories"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are launching a multimedia campaign for a film, but early analytics show high online engagement and very low ticket purchases. What is the most useful interpretation?", o: ["Conclude that the campaign is successful because engagement is the primary measure of film revenue", "Increase posting frequency without examining the relationship between engagement, audience intent, and purchasing barriers", "Distinguish attention from conversion and test whether targeting, value proposition, timing, pricing, or access is preventing purchase", "Abandon digital promotion because online audiences do not represent potential cinema customers"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You inherit a production company where departments protect information, blame one another for delays, and avoid reporting problems. How would you begin changing the organisation?", o: ["Establish transparent communication, shared goals, clear accountability, psychological safety, and feedback mechanisms", "Replace creative staff with administrative personnel because conflict in media organisations results mainly from excessive creativity", "Restructure departments immediately while preserving the secrecy and blame practices that caused the dysfunction", "Increase surveillance and punish every delay to force compliance without changing existing communication patterns"], a: 0, h: "Balance creative autonomy with clear roles, communication, accountability, quality standards, and realistic production constraints." },
-  { q: "You are producing a low-budget Nigerian film when a platform offers immediate payment for worldwide exclusivity. Your cinema partner argues that a short theatrical window would strengthen the film’s prestige and later bargaining power. What should guide your decision?", o: ["Accept exclusivity immediately to eliminate distribution risk and secure guaranteed upfront capital for the production", "Compare immediate cash with windowing value, rights duration, territorial scope, audience reach, and future revenue", "Reject the platform because theatrical release is always commercially superior", "Demand simultaneous release everywhere to maximise exposure without considering cannibalisation"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are reviewing a grant proposal that promises employment, cultural preservation, and financial returns but provides no indicators or verification methods. What revision would make the proposal more credible?", o: ["Remove financial targets because cultural projects should not be assessed economically", "Convert each objective into measurable outcomes, methods, timelines, responsibilities, and evidence sources", "State that success will be determined by the producer’s professional judgement after completion", "Add more inspirational language to demonstrate the project’s social importance"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are negotiating with a famous actor whose participation could attract investors, but the actor demands approval over the final edit and a large share of merchandising revenue. How would you assess the proposal?", o: ["Reject the actor because creative projects should never depend on individual talent", "Offer merchandising rights informally while reserving final-edit authority without documenting either arrangement", "Value the actor’s signalling power against the costs of diluted control, rights transfer, precedent, and potential revenue", "Grant all demands because star power guarantees audience demand and investor confidence"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are managing a co-production in which both partners contribute equal cash, but one supplies the script, local access, and cultural expertise while the other supplies international distribution. What is the fairest basis for structuring the deal?", o: ["Grant control to the partner with international distribution, as global market access carries more weight than local or creative contributions.", "Evaluate cash and non-cash contributions, assign rights and responsibilities transparently, and link control and returns to agreed value", "Give control to the script owner because cultural knowledge automatically establishes superior ownership", "Divide all ownership equally because financial contributions are the only objective measure"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are deciding whether to preserve a controversial scene that critics consider artistically essential but test audiences find alienating. The financier threatens to withdraw support. What is the strongest managerial response?", o: ["Examine the scene’s artistic, ethical, audience, contractual, and financial functions before considering targeted revisions", "Preserve it unchanged because artistic integrity must always override commercial and stakeholder concerns", "Remove the scene immediately because test-audience preference determines artistic quality", "Defer to the financier’s decision, as the risk of losing financial support grants them ultimate editorial authority over the project."], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are preparing a film for a grant committee that values both cultural impact and financial accountability. Your audience research is based on ten friends, while your budget excludes insurance, contingencies, and rights-clearance costs. What should you do before submitting?", o: ["Submit unchanged because a compelling story compensates for weak evidence and incomplete costing", "Broaden the evidence and revise the budget to include realistic risks, rights, and measurable outcomes", "Remove the cultural-impact claims because grants should be judged only by projected revenue", "Increase the projected audience and contingency-free budget to make the proposal appear more competitive"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are offered archival footage for a documentary by a person who says it is “publicly available online.” The footage includes identifiable people and music. How would you proceed?", o: ["Use it freely because online availability places the footage in the public domain", "Blur the identifiable faces and use the music as is, assuming that attribution is sufficient for online content", "Credit the uploader and assume attribution replaces permission", "Verify copyright ownership, permissions, privacy concerns, music rights, and permitted uses before incorporation"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are managing a production whose principal investor wants daily creative decisions, while the director claims that any financial oversight threatens artistic freedom. What is the most constructive solution?", o: ["Exclude the investor from production information because creative autonomy requires complete financial separation", "Let the director and investor share every decision equally, regardless of expertise or contractual authority", "Define governance boundaries, approval thresholds, reporting duties, and the director’s protected creative authority", "Give the investor final authority over all creative choices because the investor bears the financial risk"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are deciding whether to spend scarce funds on a famous actor or on sound recording, post-production, and distribution. The actor improves publicity prospects, but the script is strong and the project’s technical plan is weak. How would you decide?", o: ["Fund technical work exclusively because talent has no measurable economic value", "Compare the actor’s expected signalling and audience value with the marginal quality, completion, and distribution benefits of the alternatives", "Hire the actor because celebrity guarantees recovery of production costs", "Allocate funds equally between the actor and technical needs, as balanced spending is often more rational than performing a detailed comparative analysis."], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are evaluating a film enterprise whose cinema revenues are modest, but it has a loyal audience, valuable sequel rights, strong social-media data, and an experienced creative team. How should you assess its prospects?", o: ["Declare the enterprise unsuccessful because present cinema revenue is the only reliable performance indicator", "Consider current performance alongside intangible resources, option value, audience relationships, and future exploitation opportunities", "Value it mainly by equipment ownership because intangible assets are too uncertain to matter", "Assume future sequel rights will generate profit automatically without testing market demand, production costs, or legal rights ownership"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer must choose between a cheaper local distributor with strong community access and a global platform with greater reach but restrictive terms. Which principle should guide the decision?", o: ["Choose global reach because audience size determines value regardless of contractual conditions", "Compare net value: reach, rights surrendered, revenue share, data access, risk, and long-term bargaining power", "Select the distributor offering the highest gross revenue projection without examining deductions or rights", "Prioritize local distribution based on the assumption that cultural proximity always yields higher financial returns"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film company receives funding from several sources, each requiring different reporting formats and delivery deadlines. What is the deepest management risk?", o: ["Fragmented obligations may create coordination costs, conflicting priorities, and accountability gaps across the project", "Reporting requirements are administrative details with no effect on creative or operational decisions", "The funder contributing the largest amount should automatically control every project decision", "Having multiple funders improves governance because each source provides independent supervision of the producer"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A platform’s algorithm recommends films primarily according to prior viewing behaviour. What economic and cultural problem may result?", o: ["Network and data advantages can reinforce popularity, narrow discovery, and disadvantage less visible or unconventional content", "Algorithmic popularity is an objective measure of artistic and social quality", "Niche films benefit automatically because algorithms distribute attention equally across all content categories and genres", "Personalised recommendations eliminate market power because every viewer receives a completely independent market"], a: 0, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A producer wants to adapt a popular novel but discovers that the author’s estate has granted an option to another company that has not yet produced a film. What should the producer investigate first?", o: ["Rely on fair dealing principles, as adaptation rights are no longer exclusive once a literary work achieves commercial popularity", "Purchase copyright from the author’s estate without examining prior contractual grants", "The option’s scope, duration, exercise conditions, chain of title, and whether rights have reverted or remain encumbered", "Begin production because an unused option does not restrict another producer’s adaptation"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film project generates strong cultural impact but loses money, while another earns substantial profit but reinforces harmful stereotypes. How should performance be evaluated?", o: ["Average the two projects’ revenues because cultural and ethical effects cannot be assessed systematically", "Use a multidimensional framework combining financial, artistic, cultural, social, and ethical outcomes", "Rank the culturally impactful project as superior because social value makes financial sustainability irrelevant", "Rank the profitable project as superior because financial return is the only objective performance measure"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer wants to use audience analytics to select only stories with the highest predicted engagement. What is the strongest critical objection?", o: ["Data-driven selection removes managerial responsibility for editorial and ethical decisions", "Analytics are useless because audience preferences cannot be measured", "Prediction can improve allocation while narrowing experimentation, cultural diversity, and the possibility of creating unforeseen value", "Relying on high predicted engagement metrics ensures that every selected story will achieve both superior artistic quality and long-term profit."], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film company owns valuable intellectual property but lacks the cash to produce a sequel. Which strategy best reflects real-options reasoning?", o: ["Sell all sequel rights because unused intellectual property has no current economic value", "Stage investment through development, testing, and conditional financing while preserving the option to expand or abandon", "Produce the sequel at minimum quality because exercising an option requires no reassessment", "Commit the entire sequel budget immediately to avoid the risk of losing market momentum and destroying potential option value"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A streaming platform offers a producer a large licence fee but requires exclusive access to audience data. Why might data control matter beyond immediate revenue?", o: ["Data has little strategic value once the licence fee has recovered production costs", "Data affects future pricing, targeting, bargaining power, product development, and the ability to learn from audiences", "Audience data belongs automatically to the producer because the producer created the content", "Data access is only a significant strategic concern for advertising-supported platforms, rather than subscription services."], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A media enterprise expands into film, music, advertising, and telecommunications, claiming that diversification will reduce risk. What question should management ask first?", o: ["Whether the activities share capabilities, markets, or assets that create genuine synergies rather than merely increasing complexity", "Whether unrelated businesses are preferable because they prevent knowledge-sharing and strategic dependence", "Whether diversification effectively eliminates risk by ensuring that at least one business unit will always remain profitable and successful", "Whether expansion is desirable whenever the new sectors are individually profitable"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A filmmaker argues that a socially important film should receive public funding regardless of its production plan. What principle offers the most defensible response?", o: ["Public value may justify support, but feasibility, accountability, rights, costs, and credible delivery remain necessary", "Artistic intention substitutes for budgeting, project management, and evidence of public benefit", "Social importance automatically proves that the project will create sufficient audience and economic value", "Public funding should be reserved exclusively for projects that can demonstrate a guaranteed commercial profit and market viability"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film enterprise must choose between a culturally specific project with uncertain mass appeal and a formulaic project with predictable demand. Which decision best reflects responsible strategic management?", o: ["Produce both immediately, as portfolio diversification eliminates the need for strategic prioritization or risk assessment", "Choose the formulaic project because predictable demand eliminates strategic uncertainty", "Choose the culturally specific project because artistic value makes commercial analysis unnecessary", "Compare commercial risk with cultural value, capability fit, portfolio effects, and options for staged investment"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer discovers that a distributor’s contract grants broad “all media” rights, although the parties discussed only theatrical and television exploitation. What is the most important analytical issue?", o: ["Whether distributors may exploit any rights without regard to copyright ownership or contractual limits", "Whether verbal discussions always override clear written contractual language", "Whether the wording transfers unintended rights beyond the parties’ shared commercial understanding", "Whether broad rights automatically expire once the first release window ends"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film receives government funding requiring local employment and cultural representation, but these conditions increase costs and restrict casting choices. How should the producer evaluate the policy?", o: ["Reject the funding entirely, as any public-interest requirement inherently compromises the production's artistic freedom and creative vision", "Accept all conditions because cultural objectives always outweigh financial and operational constraints", "Assess the trade-off among public objectives, production feasibility, artistic consequences, and the policy’s legitimacy and sustainability", "Treat the conditions as invalid because public funding should never influence creative decisions"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A streaming platform uses a subscription model, while a competing service uses advertising and free access. Which comparison is most analytically sound?", o: ["Examine pricing, audience segmentation, attention value, data, content costs, network effects, and advertiser demand", "Conclude that advertising models are superior because removing price always maximises audience reach", "Compare only subscriber numbers because revenue models do not materially alter competitive strategy", "Conclude that subscription models are superior because paying audiences are more valuable than free users"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A production company repeatedly hires celebrated directors but delivers late and over budget. Which diagnosis best applies media-management theory?", o: ["Creative talent is valuable but insufficient without coordination, accountability, organisational routines, and effective leadership", "Replacing all creative personnel with administrators will automatically solve the enterprise’s performance problems", "The directors’ reputations prove that delays are caused entirely by external market conditions", "Increasing creative freedom would resolve inefficiencies, as managerial controls are the primary cause of production delays and budget overruns."], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film’s audience data predicts low demand for a politically challenging story, yet the producer believes the story could reshape public debate. What is the most defensible decision framework?", o: ["Reject the project because measurable demand is the only legitimate basis for investment", "Prioritize algorithmic data, as historical patterns and predictive modeling should supersede subjective creative judgment", "Approve it automatically because social importance guarantees audience and funding", "Weigh predictive evidence against cultural externalities, mission, uncertainty, and the option value of experimentation"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A broadcaster funds a documentary but later requests edits that remove evidence embarrassing to an advertiser. Which issue is most central?", o: ["The conflict among editorial independence, contractual authority, commercial pressure, and public-interest obligations", "The broadcaster’s financial contribution automatically gives it unlimited editorial control", "Prioritizing advertising revenue over controversial evidence is a standard and acceptable business practice", "Public-interest duties apply only to government-funded documentaries"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A co-production agreement gives both partners equal ownership but leaves no procedure for resolving creative deadlock. What is the deepest contractual weakness?", o: ["Creative disputes are irrelevant if financial contributions are equal", "Equal ownership without decision rules can convert shared control into operational paralysis", "The partner with the larger international network automatically receives casting authority", "Equal ownership guarantees agreement because both partners have identical incentives"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film succeeds commercially in Nigeria but receives criticism abroad for cultural stereotypes. How should its performance be assessed?", o: ["Treat international criticism as irrelevant because domestic revenue proves social legitimacy", "Measure success only by awards because awards objectively combine commercial and cultural performance", "Dismiss international criticism as invalid since domestic revenue serves as the primary indicator of social legitimacy", "Separate financial success from cultural and ethical consequences, then examine how each affects long-term value"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A production enterprise has talented staff, strong equipment, and a respected brand, but its projects repeatedly fail because departments pursue conflicting goals. What is the most likely strategic diagnosis?", o: ["Departmental independence maximises creativity, so project failure must result from weak audience demand", "The firm lacks resources because equipment and reputation cannot create value without larger financial investment", "Hiring more celebrated talent will resolve the coordination problem without changing organisational systems", "Valuable resources are not yet integrated through shared routines, coordination, incentives, and organisational culture"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian producer is evaluating whether to establish a permanent production company or assemble a project-based team for each film. Which analysis most appropriately applies media-management theory to this decision?", o: ["Compare transaction costs, creative capabilities, continuity benefits, overheads, resource flexibility, and the enterprise’s expected project pipeline", "Use project-based teams because creative enterprises cannot benefit from routines, institutional memory, or long-term organisational capabilities", "Choose the structure that requires the least equipment ownership, since organisational form is determined primarily by physical assets", "Establish a permanent company because stable organisations are always more efficient than temporary production networks"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film company seeks international co-production funding while retaining meaningful cultural authorship. Which proposal would best address the structural inequalities often embedded in transnational media production?", o: ["Present a reciprocal rights, financing, governance, cultural-consultation, capacity-building, and distribution framework", "Present cultural authenticity alone, without specifying budgets, rights, governance, deliverables, or market strategy", "Offer equal profit sharing while leaving the foreign partner’s territorial, adaptation, and sequel rights undefined", "Emphasise the foreign partner’s capital and grant it unilateral control over narrative and final editorial decisions"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A streaming platform claims that its Nigerian commissioning decisions are neutral because they are based on audience data. From a political-economy perspective, what should a researcher investigate?", o: ["Whether audience data eliminates gatekeeping by allowing consumer preferences to determine content without institutional mediation", "Whether algorithmic recommendations are politically neutral whenever they improve the probability of individual viewing", "How ownership, algorithmic design, data access, financing, regulation, labour, and platform incentives shape what becomes visible and valuable", "Whether platform success can be measured solely through subscriber growth, independent of cultural representation or value distribution"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film enterprise wants to use a popular character across a sequel, a mobile game, merchandise, and a television adaptation. Which rights-management approach is most rigorous?", o: ["Map copyright, adaptation, character, merchandising, performance, territory, term, exclusivity, and approval rights across each exploitation", "Obtain only cast releases because character-based exploitation is covered by performance permissions", "Assume that ownership of the original film automatically grants rights to all future adaptations and commercial uses of the character.", "License the sequel rights first and assume that all ancillary exploitation follows from the sequel agreement"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian media enterprise is deciding whether to adopt virtual production technology. The equipment is expensive, skilled personnel are scarce, and its benefits depend on frequent use across several projects. Which analysis is most appropriate?", o: ["Adopt immediately because disruptive technology creates competitive advantage regardless of organisational readiness", "Reject adoption because high initial cost proves that the technology cannot be economically viable", "Outsource all virtual-production work permanently because internal adoption is unsuitable for creative organisations with uncertain demand", "Evaluate complementarities, utilisation, learning effects, switching costs, network partnerships, financing, and the firm’s innovation strategy"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian producer is offered a co-production arrangement in which a foreign partner supplies most of the finance and controls international distribution, while the Nigerian partner supplies the story, local access, crew, and cultural expertise. Which analytical framework best determines whether the agreement is equitable and strategically sustainable?", o: ["Judge fairness primarily by whether the finished film receives international festival recognition", "Assess the arrangement solely by whether the profit-sharing ratios are mathematically identical, regardless of the disparity in control rights, intellectual property ownership, or resource input.", "Allocate all decisive rights to the financing partner because capital is the only measurable contribution", "Evaluate financial and non-financial contributions, control rights, chain of title, territorial exploitation, recoupment priorities, cultural governance, and long-term capability transfer"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian streaming platform has substantial subscriber data but continues commissioning content based on executives’ personal preferences. Using information economics and strategic management, what is the strongest diagnosis?", o: ["Subscriber data guarantees accurate predictions, so commissioning decisions require no further qualitative judgement", "Executive intuition is superior because audience data cannot measure artistic and cultural value", "The platform's subscriber data becomes strategically irrelevant once a sufficiently large market share is established, rendering predictive analytics unnecessary.", "The firm is failing to convert an information resource into evidence-based product development while managing data limitations and creative uncertainty"], a: 3, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A cinema chain argues that Nigerian theatrical exhibition should be protected through regulation because streaming platforms possess greater financial and technological power. Using political economy and policy analysis, what should policymakers principally examine?", o: ["Whether intervention improves cultural access and competition without undermining investment incentives, consumer welfare, innovation, or regulatory legitimacy", "Whether domestic cinemas should be granted permanent protection from all digital substitutes to ensure long-term market stability and cultural preservation", "Whether box-office revenue alone proves that cinema regulation serves the public interest", "Whether streaming platforms should be prohibited because technological competition is inherently unfair"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film enterprise owns a valuable catalogue but has weak internal marketing, limited international contacts, and insufficient data about audience segments. From a Resource-Based View perspective, which strategy is most defensible?", o: ["Retain all activities in-house because outsourcing or alliances necessarily destroy resource-based advantage", "Invest heavily in new physical equipment, as hardware is the most reliable source of long-term competitive advantage for a film firm.", "Combine the catalogue’s inimitable intellectual assets with strategic networks and complementary capabilities that the firm lacks", "Sell the catalogue immediately because valuable content has little worth without complete internal capabilities"], a: 2, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A publicly funded Nigerian documentary meets its delivery deadline and attracts a large audience but is later found to contain avoidable factual errors and unauthorised archival material. Which evaluation best reflects the course’s integrated approach?", o: ["Commercial reach and operational delivery do not excuse failures in accuracy, copyright compliance, ethical responsibility, and public accountability", "Public funding transfers copyright and editorial liability to the funding agency", "Factual errors are acceptable in documentaries when the producer’s social objectives are considered important", "Large audience size and successful delivery validate the documentary’s quality, effectively curing any defects in research and rights clearance processes"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian production company is deciding whether to retain a project’s copyright while granting a platform an exclusive licence. Which analysis best reflects copyright economics, transaction-cost theory, and strategic management?", o: ["Transfer copyright automatically because exclusive licensing and assignment have identical legal and strategic consequences", "Reject all exclusive licenses to ensure the company can exploit every distribution channel and maximize market reach simultaneously.", "Grant perpetual worldwide rights because a large upfront payment eliminates future uncertainty and opportunity cost", "Retain ownership where possible, license defined uses, and price exclusivity against lost windows, control, data, and future option value"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film enterprise has strong creative talent but repeatedly experiences budget overruns because its production culture rewards improvisation and resists formal planning. Which management interpretation is most appropriate?", o: ["Budget overruns prove that the enterprise lacks talented personnel rather than organisational systems", "Formal planning is incompatible with creative production and should be replaced by director intuition", "Creative capability requires complementary routines, budgeting, accountability, and a culture that treats planning as an enabling—not purely restrictive—process", "Increasing capital injections will resolve the issue, as production inefficiencies are primarily a direct consequence of insufficient liquidity and limited financial resources."], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian producer is assessing whether a film qualifies for a cultural grant whose stated objectives include national identity, employment, audience access, and industry development. Which evaluation method best avoids reducing public value to a single financial metric?", o: ["Use a theory of change linking activities to measurable cultural, employment, access, capability, and financial outcomes", "Measure success only through box-office revenue because cultural projects must ultimately behave like commercial commodities", "Count production expenditure as proof of employment and industry development regardless of who benefits or what capabilities remain", "Treat the producer’s intention as sufficient evidence that the grant’s cultural objectives have been achieved"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian platform is considering vertical integration into production, distribution, and exhibition. Under industrial-organisation and transaction-cost analysis, what should be examined most carefully?", o: ["The decision should be based solely on whether the platform can finance production without external investors", "Efficiency gains, bargaining power, foreclosure risks, coordination costs, regulatory effects, and consequences for independent producers", "Integration is automatically harmful because firms should never control more than one value-chain stage", "Integration is always beneficial because owning every stage of the value chain eliminates all market uncertainty and reduces transaction costs."], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film company’s board approves an expensive foreign expansion based almost entirely on the chief executive’s optimistic projections, while directors receive limited independent information. Which governance failure is most evident?", o: ["Weak board independence, inadequate challenge, information asymmetry, and failure of fiduciary oversight", "A financial failure caused exclusively by market uncertainty, with no connection to organisational governance or board conduct", "A normal consequence of strategic management because boards should avoid questioning a chief executive’s expertise", "Effective entrepreneurial governance because rapid approval demonstrates confidence in executive leadership"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film enterprise is evaluating whether to remain an independent producer or become part of a transnational media corporation. Which analysis best captures the strategic trade-off in a converging media environment?", o: ["Compare access to capital, technology, distribution, and scale with risks of cultural homogenisation, reduced autonomy, governance failure, and organisational inertia", "Remain independent automatically because transnational ownership necessarily eliminates local market knowledge and cultural authenticity", "Decide solely by comparing current annual revenue, without assessing capabilities, control, regulation, or long-term strategic fit", "Prioritize joining the corporation immediately, as larger ownership structures and increased scale always guarantee greater creative diversity and superior financial performance."], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian broadcaster is considering whether to adopt a new digital production workflow. The technology is compatible with existing equipment but requires extensive staff training and changes to established routines. Which framework offers the most rigorous assessment?", o: ["Reject the technology because training costs indicate that innovation is economically irrational", "Adopt immediately because technical compatibility guarantees successful organisational integration", "Measure the success of the adoption process solely by comparing the initial purchase price of the equipment against the projected long-term savings", "Evaluate compatibility, relative advantage, implementation intensity, learning costs, organisational readiness, and expected strategic value"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film company’s board is reviewing a proposed acquisition of a post-production studio. The acquisition would provide technical capacity, but the target has a different organisational culture and heavily depends on a few key artists. Which analysis is most appropriate?", o: ["Conduct a valuation based primarily on the target's physical assets, technical equipment, and current market value of its existing hardware and facilities.", "Reject it because dependence on creative talent makes post-production firms unsuitable acquisition targets", "Assess capability complementarity, integration costs, cultural compatibility, talent retention, dependency risks, and post-acquisition governance", "Approve the acquisition because vertical integration automatically creates economies of scale"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film producer wants to use a popular online series as the basis for a feature film but has obtained permission only from the series’ lead actor. Which legal reasoning is most accurate?", o: ["Adaptation rights are unnecessary when the proposed feature changes the original characters and storyline", "Online publication automatically places the series in the public domain, thereby permitting any producer to create unrestricted adaptations without further consent.", "Actor consent alone may be insufficient; the producer must verify underlying copyright, adaptation rights, authorship, producer rights, and chain of title", "The lead actor owns the series because the actor’s performance is its most commercially valuable element"], a: 2, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A Nigerian media regulator is designing rules for streaming platforms that promote local content without making the market financially unattractive to investors. Which policy approach best reflects the course’s treatment of economic viability and political feasibility?", o: ["Require maximal local-content quotas immediately, even if compliance costs threaten platform entry, investment, and service sustainability", "Use proportionate, predictable obligations with consultation, credible enforcement, investment incentives, and periodic review", "Impose identical obligations on every platform regardless of size, business model, investment level, or market function", "Avoid regulation entirely because market competition will automatically produce sufficient local content and cultural diversity"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are developing an interactive documentary with a museum, a streaming platform, and a technology firm. Each partner wants different success measures: educational impact, subscriber growth, and prototype visibility. How would you design the project’s governance?", o: ["Define shared objectives, partner-specific deliverables, decision rights, data access, review points, and conflict procedures", "Let the highest financial contributor define all objectives and approve every creative and operational decision", "Keep the partnership informal to preserve flexibility and avoid slowing innovation with written governance terms", "Rely solely on audience metrics as the primary success measure to avoid the complexity of tracking subjective qualitative outcomes"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are offered access to a famous athlete’s life story for a biographical film, but the athlete’s manager cannot prove that the family, archive owners, and original publisher have cleared related materials. What should you do before financing?", o: ["Build and verify a chain of title covering life-rights claims, archives, publications, likenesses, music, and adaptations", "Secure only the athlete’s personal consent, as their permission overrides all other third-party rights and archival claims", "Replace the athlete’s name while retaining the same identifiable events and materials", "Proceed because public figures cannot restrict stories about their lives"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are managing a film whose audience research shows strong interest among young viewers, but the proposed release platform has age restrictions that exclude much of that audience. How would you respond?", o: ["Remove all challenging content and edit the film's narrative solely to obtain the broadest possible classification and ensure maximum platform access", "Change the target audience in the proposal without altering the film or distribution plan", "Ignore the restriction because audience interest automatically overrides platform policy", "Reconcile the target audience with classification, platform access, marketing rules, alternative windows, and the project’s intended social value"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are reviewing a production company’s impressive revenue growth, but most of its income comes from one platform, one star, and one short-term licensing deal. What should your strategic assessment focus on?", o: ["Reduce production quality to preserve cash, assuming dependence makes creative investment unnecessary", "Accept the growth as sustainable, given that current revenue streams serve as the most objective indicators of a company's performance.", "Test revenue durability through concentration risk, dependency, renewal terms, capability depth, and alternative exploitation routes", "Diversify immediately into unrelated sectors without assessing existing capabilities or financing capacity"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are commissioning a historical drama and discover that a proposed sponsor wants its products placed in scenes involving political violence. The placement is legal but could distort the film’s historical meaning. What is the most responsible response?", o: ["Reject all sponsorship on the grounds that commercial funding and historical storytelling are inherently incompatible", "Assess audience trust, historical integrity, ethical risk, brand fit, disclosure, and contractual editorial safeguards", "Accept because legal product placement cannot undermine cultural or artistic value", "Hide the sponsorship to protect the sponsor and avoid distracting audiences"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing an interactive film with several possible endings. Early user tests show that viewers enjoy the novelty, but the branching structure is expensive to revise and difficult to distribute across platforms. What should you do before expanding the project?", o: ["Test whether the creative benefit justifies the added production, interface, rights, analytics, and distribution costs", "Eliminate all interactive elements since linear films consistently generate higher economic value and lower production costs", "Choose the platform with the most users without examining technical compatibility or revenue terms", "Add more endings because novelty automatically increases audience value"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are negotiating with a festival that offers prestige and publicity but demands a premiere restriction that could prevent a lucrative regional release. How would you evaluate the offer?", o: ["Compare reputational value with restricted windows, lost revenue, audience reach, and future bargaining power", "Agree immediately and negotiate territorial and premiere conditions after the festival screening", "Accept because festival prestige always produces greater returns than commercial distribution", "Reject the offer because festival exposure lacks measurable economic value or long-term strategic benefits"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing a documentary using interviews with vulnerable participants. A distributor requests sensational excerpts for promotional trailers, although the excerpts could expose participants to stigma. What should guide your decision?", o: ["Use the excerpts because promotional material is separate from the documentary’s ethical responsibilities", "Balance informed consent, participant welfare, editorial accuracy, promotional value, and contractual obligations", "Let the distributor decide because promotional control belongs to the party financing distribution", "Remove all sensitive material because protecting participants requires abandoning difficult subjects"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are considering a sequel after the original film’s unexpected success. The first film’s audience was large, but its appeal depended heavily on an actor who is unavailable and a director who has moved on. What is the most rigorous decision?", o: ["Replace the unavailable talent with cheaper personnel without testing audience expectations or creative consequences", "Abandon the sequel because losing key talent makes the original brand worthless", "Proceed immediately because the original audience guarantees sequel demand", "Reassess audience demand, transferable brand value, rights, talent substitution, creative fit, and production risk"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are managing a multimedia company whose employees work across film, advertising, and interactive projects. Staff report that performance targets reward speed but discourage experimentation and collaboration. How would you respond?", o: ["Reconcile incentives with quality, learning, collaboration, innovation, and sustainable workload", "Reward only successful experiments, regardless of learning, process quality, or reasonable risk-taking", "Remove performance targets because creative work cannot be evaluated responsibly", "Increase speed targets because measurable output is the fairest performance standard"], a: 0, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "You are producing a film based on a disputed historical event. A financier wants a simplified narrative, while researchers insist that the evidence is incomplete and contested. How should you protect both credibility and production viability?", o: ["Distinguish verified facts, interpretation, uncertainty, and dramatic invention, then reflect these boundaries in the script and disclosures", "Prioritize the financier’s preferred narrative to ensure commercial clarity, treating historical uncertainty as secondary to production viability", "Include every conflicting account without editorial structure to avoid taking any interpretive position", "Treat dramatic reconstruction as factual whenever it improves audience engagement"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are offered a distribution deal with a guaranteed minimum payment, but accepting it would prevent you from testing the film in cinemas and collecting audience data before a wider release. What should shape your decision?", o: ["Accept the deal immediately because guaranteed revenue always outweighs the potential value of uncertain future opportunities", "Reject automatically because any minimum guarantee undermines independent production", "Compare certainty of payment with forgone learning, window value, rights restrictions, and future bargaining power", "Release theatrically first because audience data is valuable regardless of cost or contractual terms"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are running a production in which a senior crew member informally assigns work, approves expenses, and disciplines junior staff without formal authority. Confusion and resentment are increasing. What should you do?", o: ["Clarify reporting lines, delegated authority, approval limits, and accountability while preserving useful expertise", "Remove the crew member immediately because informal leadership cannot benefit production", "Allow the arrangement to continue, as practical experience is more valuable than formal organizational structures", "Give the crew member permanent authority without consulting affected departments"], a: 0, h: "Balance creative autonomy with clear roles, communication, accountability, quality standards, and realistic production constraints." },
-  { q: "You are adapting a successful film into a mobile game. The game attracts downloads, but most users stop playing after one session. What should your analysis focus on?", o: ["Remove the film connection because adaptation value disappears when game engagement is weak", "Treat downloads as proof of product success because continued use is unrelated to brand performance", "Launch an immediate advertising campaign to boost awareness, assuming that low retention is a result of insufficient market visibility", "Distinguish initial brand attraction from sustained user value, examining design, retention, monetisation, and audience expectations"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are asked to cut a documentary’s production schedule by one-third without reducing its scope, crew, or safety provisions. What is the most responsible management response?", o: ["Compress post-production only, since editing can compensate for inadequate planning and limited shooting time", "Identify critical-path constraints, quantify trade-offs, and renegotiate scope, resources, or delivery rather than normalising unsafe compression", "Require unpaid overtime because schedule pressure is a normal feature of creative production", "Commit to the original deadline and attempt to resolve the resulting resource shortages through improvisation and increased pressure during production."], a: 1, h: "Assess artistic and cultural purpose alongside access, evidence of impact, audience needs, and financial sustainability." },
-  { q: "You are producing a Nigerian film whose strongest asset is an original cultural world, but an international platform wants to standardise its language, humour, and characters for global audiences. What should you negotiate before accepting?", o: ["Platform control, because international reach automatically justifies narrative alteration", "Global standardisation, because cultural specificity is mainly a barrier to export", "Equal revenue sharing models that fail to address editorial control or the protection of underlying rights", "Local creative authority, adaptation limits, territories, data access, and fair value for cultural assets"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are reviewing a film budget that appears balanced, but its revenue forecast assumes every viewer pays the full listed price and ignores platform deductions, taxes, piracy, and marketing costs. What should you do?", o: ["Rebuild the model using scenarios, net revenues, deductions, uncertainty, and sensitivity analysis", "Use the most optimistic scenario because investors respond best to confident projections", "Keep the forecast because gross audience estimates are sufficient for early investment decisions", "Remove marketing costs because audience interest will generate organic promotion"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are directing a film funded by a grant that requires measurable community impact. Local participants want the project to create training and employment, while the producer wants to spend the entire budget on visible production quality. How would you resolve the tension?", o: ["Define impact outcomes, allocate resources transparently, and show how production quality supports—not replaces—community value", "Promise training after release without including it in the budget or implementation plan", "Prioritise production quality because cultural impact cannot be measured reliably", "Split the budget equally between production and training, regardless of the specific needs of the project or the grant requirements."], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are negotiating with a platform that offers a large licence fee but demands a clause preventing you from discussing the deal’s performance or accessing audience information. Why is this clause strategically significant?", o: ["Audience data is largely irrelevant to producers once the initial licence fee has been successfully negotiated and received", "Confidentiality clauses eliminate all platform reporting duties once payment is made", "It may limit learning, accountability, future bargaining power, and your ability to evaluate the project’s real performance", "Performance data belongs exclusively to the platform because it controls distribution"], a: 2, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are asked to rescue a nearly completed film whose footage is inconsistent, several releases are missing, and the original producer has disappeared. What should you establish before spending more money?", o: ["Begin editing immediately, as legal defects and missing documentation can be addressed once the film achieves commercial success.", "Complete the film first because sunk costs justify further expenditure regardless of risk", "Chain of title, usable assets, contractual authority, technical feasibility, completion costs, and a realistic recovery strategy", "Replace missing releases with verbal assurances from current crew members"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian independent filmmaker is deciding whether to release a socially critical film first in cinemas or directly through an OTT platform. Which analysis best applies political economy and media economics to the decision?", o: ["Evaluate ownership, regulation, financing, distribution power, audience access, revenue windows, and the tension between cultural value and commercial return", "Select OTT release because digital distribution eliminates piracy, regulation, and revenue-sharing risks", "Prioritize the platform with the largest subscriber base, as maximizing total audience reach is the primary driver of profitability in modern media economics.", "Choose theatrical release because artistic films acquire value only through cinema exhibition"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "Which option most accurately explains how a film produces, distributes, and earns value across its project life cycle?", o: ["It creates value after release, distributes value through copyright ownership alone, and earns value mainly through government grants", "It creates value through audience engagement, but distribution and earnings are unrelated because content has a fixed price", "It creates value primarily during principal photography, distributes value through marketing and promotion, and earns value exclusively from box-office receipts and physical media sales.", "It creates value through development and production, distributes value through exhibition and platforms, and earns value through theatrical, streaming, television, merchandising, and ancillary rights"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A production company wants to use the Resource-Based View to build a sustainable competitive advantage in Nigeria’s competitive multimedia market. Which strategy best reflects the theory?", o: ["Develop valuable, rare, difficult-to-imitate creative capabilities, intellectual property, trusted relationships, and integrative production expertise", "Copy the most successful competitor’s format rapidly because imitation is the strongest source of long-term advantage", "Implement a cost-leadership strategy by reducing production quality to the lowest market standard to ensure a low-cost, inimitable advantage.", "Depend primarily on expensive equipment because physical assets are always more valuable than creative knowledge"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer is negotiating a co-production agreement with a foreign partner for a Nigerian feature film. Which contractual package most effectively protects both the project and the parties’ interests?", o: ["Specify contributions, ownership, creative control, territory, distribution rights, recoupment, profit sharing, delivery obligations, dispute resolution, and exit conditions", "Rely on informal verbal agreements to maintain maximum creative flexibility and avoid the administrative complexities of a detailed, multi-party legal framework during production.", "Transfer all copyright to the foreign partner in exchange for immediate financing and informal promises of international exposure", "Divide profits equally without defining contributions, rights, approval procedures, or distribution responsibilities"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "Which explanation best accounts for why the historical development of Nollywood demonstrates technology’s dual economic role?", o: ["Affordable video technologies lowered entry barriers and enabled production, while the same digital reproducibility intensified piracy and weakened revenue recovery", "The cinema revival occurred because technological change made home-video distribution commercially obsolete and legally unnecessary", "Technology drove growth primarily by replacing traditional cultural storytelling with imported cinematic conventions, which altered the industry's core creative identity.", "Digital technology eliminated production risks by making professional equipment, skilled labour, financing, and distribution equally accessible"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "Using the Structure–Conduct–Performance framework, how should a Nigerian streaming market with a few dominant platforms, substantial content-acquisition costs, and strong subscriber switching costs be analysed?", o: ["Market concentration shapes platform conduct, which influences prices, content investment, access, and performance", "High concentration automatically proves that platforms collude and that all content prices are socially inefficient", "Subscriber switching costs eliminate competition because users cannot consume content on more than one platform", "Platform performance is determined independently of market structure because audience preferences alone set outcomes"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A production company is deciding whether to develop a film in-house or outsource post-production to an external studio. Which transaction-cost analysis is most appropriate?", o: ["Produce all stages internally because vertical integration always removes transaction costs and improves creative quality", "Choose the arrangement that gives the director the greatest artistic autonomy, regardless of cost or contractual risk", "Outsource whenever the external studio’s quoted price is lower than the company’s internal wage bill", "Compare coordination, monitoring, contracting, opportunism, asset specificity, and information costs under each arrangement"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film has uncertain audience demand, but the producer can finance development first and postpone full production until market evidence improves. How does real-options analysis interpret this decision?", o: ["The project’s value equals its initial budget because flexibility has no measurable financial significance", "Delaying production destroys value because all film investments should be committed immediately to maximize first-mover advantage", "Staged investment has option value because waiting preserves the ability to expand, abandon, or revise the project", "Real-options analysis applies only to publicly traded securities and not to creative or media projects"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A multimedia enterprise introduces an AI editing system but adopts it gradually through pilot testing, staff training, and integration with existing workflows. Which interpretation best applies innovation-adoption theory?", o: ["Adoption intensity reflects compatibility, perceived strategic value, organizational resources, managerial knowledge, and implementation timing", "Adoption decisions are driven primarily by individual personality traits rather than firm strategy, organizational resources, or competitive conditions.", "Gradual adoption indicates technological resistance and should be replaced by immediate full-scale implementation", "Adoption is successful whenever the technology is technically new, regardless of organizational readiness or user acceptance"], a: 0, h: "Balance creative autonomy with clear roles, communication, accountability, quality standards, and realistic production constraints." },
-  { q: "A film producer seeks a grant for a documentary addressing youth unemployment. Which proposal most effectively reconciles artistic purpose, public interest, and funder accountability?", o: ["Present a clear concept, target beneficiaries, social rationale, production plan, budget, measurable outcomes, risks, and evaluation method", "Provide a detailed production budget but avoid discussing social relevance because grants are assessed only on technical execution", "Emphasize the director’s artistic reputation while omitting measurable outcomes so the project remains creatively unrestricted", "Promise maximum audience reach and profitability without explaining the documentary’s methodology, beneficiaries, or implementation plan"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian production company wants to expand from feature films into branded content, streaming series, and interactive media. Which strategic analysis best explains how it should evaluate the expansion?", o: ["Avoid diversification because related content cannot generate value outside its original format, making expansion into new media types inherently risky.", "Diversify into every available format because media convergence removes the need for strategic specialization", "Focus only on audience size because internal capabilities and regulatory conditions have little influence on diversification outcomes", "Combine industry structure, internal resources, audience segments, technological capabilities, regulatory conditions, and cross-platform synergies"], a: 3, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A film enterprise experiences repeated conflict between its director, producer, and marketing team over creative control, release timing, and audience positioning. Which management interpretation is most defensible?", o: ["The conflict proves that creative personnel cannot be managed through formal structures or collaborative decision-making", "The producer should resolve the conflict by granting permanent authority to whichever department manages the largest portion of the film's total financial budget", "The marketing team should determine the final creative product because commercial performance is the only valid measure of quality", "The conflict reflects competing professional subcultures and organizational goals requiring negotiated authority, clear roles, and shared objectives"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film is released in cinemas, followed by premium video-on-demand, television licensing, free ad-supported streaming, and merchandising. Which concept best explains this strategy?", o: ["Windowing and content leverage across sequential markets and complementary revenue streams", "Unbundling, because each release window eliminates the value of the original film product", "Vertical integration, because releasing a film through multiple channels means one company owns every channel", "Price discrimination only, because every distribution channel sells an identical product at the same time"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer discovers that a screenplay incorporates a novel, a popular song, identifiable private property, and performances by several actors. Before production and distribution, which legal approach is most complete?", o: ["Credit all contributors publicly, since attribution substitutes for permission and contractual rights", "Rely on festival screening as implied consent from authors, composers, property owners, and performers", "Register the screenplay's copyright immediately, as all incorporated elements and performances automatically transfer to the producer upon production completion.", "Secure chain-of-title documentation, adaptation and music licences, property permissions, performer releases, and clearly defined exploitation rights"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A Nigerian cinema chain argues that theatrical exhibition should remain the first release option for selected African films despite the growth of OTT platforms. Which political-economy argument most strongly supports this position?", o: ["Theatrical distribution eliminates piracy and guarantees profitability whenever a film reflects local cultural experience", "Cinema culture is independent of ownership and regulation because exhibition choices are determined solely by artistic quality", "Cinema can generate premium revenue, reduce dependence on powerful platforms, strengthen exhibition infrastructure, and confer cultural legitimacy", "Theatrical release is economically superior in all cases because streaming platforms cannot provide international access or granular audience data."], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian multimedia enterprise wants to assess whether its public-interest documentary can remain financially sustainable without abandoning its social mission. Which framework provides the most comprehensive analysis?", o: ["Focus solely on box-office revenue and profit margins, as social value is too subjective to be measured through any systematic or quantitative method.", "Depend entirely on government regulation because ethical responsibility does not apply to privately owned media firms", "Integrate political economy, stakeholder interests, audience demand, funding structure, regulatory obligations, and measurable social outcomes", "Treat public interest as an automatic substitute for audience demand and commercial planning"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A production company is comparing two financing structures for a high-risk feature film: retained earnings followed by debt, or immediate equity financing. Which interpretation correctly applies the pecking-order perspective?", o: ["Prefer internal funds, then debt, and issue equity last because information asymmetry can make equity comparatively costly", "Prioritize equity to eliminate financial risk and avoid debt obligations, even if it results in significant ownership dilution", "Prefer debt first in every circumstance because interest payments always create greater value than retained earnings", "Select financing solely by comparing nominal interest rates, without considering information asymmetry or control"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A streaming platform uses audience data to commission Nigerian series, personalise recommendations, and decide which titles receive promotional investment. Which critical limitation should managers recognise?", o: ["Analytics can improve decisions but may reproduce existing biases, privilege measurable engagement, and narrow creative experimentation", "Personalisation eliminates the need for editorial judgement because algorithms independently determine cultural and social value", "Data-driven commissioning removes uncertainty because viewing histories perfectly predict future audience behaviour", "Audience data is irrelevant to production strategy because creative products cannot be evaluated through user behaviour"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian producer is negotiating with an international distributor that offers substantial financing but demands exclusive worldwide rights, approval over casting, and a large share of future revenues. Which evaluation best reflects sound co-production and contract management?", o: ["Transfer worldwide rights permanently because immediate financing is more valuable than uncertain future exploitation", "Reject all distributor approvals because any external creative involvement is incompatible with co-production", "Compare the financing value against surrendered control, territorial rights, recoupment priority, revenue share, approval powers, and long-term opportunity costs", "Accept the offer immediately because securing substantial international financing is the most reliable way to guarantee global distribution and ensure project profitability."], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film company’s board approves an expensive acquisition of a digital platform despite weak due diligence, heavy debt, and limited integration planning. Which governance diagnosis is most appropriate?", o: ["A normal consequence of diversification, because post-acquisition integration has no significant effect on media-merger performance", "Board capture or managerial dominance, inadequate challenge, weak fiduciary oversight, and failure to evaluate integration and financial risk", "Successful strategic entrepreneurship, because bold acquisitions are justified whenever technological convergence is claimed", "Efficient corporate governance, because the board’s primary duty is to endorse the chief executive’s long-term vision"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing a short film whose lead actor withdraws after principal photography. The investor asks you to replace the actor and release the existing footage immediately. What should you do first?", o: ["Replace the actor immediately because the producer owns all recorded performances", "Release the footage immediately since filming automatically transfers all performance rights to the production company", "Review the performer’s contract, release, replacement provisions, insurance, and usable footage before deciding", "Abandon the project because a lead actor cannot legally be replaced"], a: 2, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are managing a production company whose crew repeatedly misses deadlines despite having skilled personnel and adequate equipment. Which intervention best addresses the management problem?", o: ["Implement rigid bureaucratic procedures and replace creative staff with administrative oversight", "Purchase newer equipment because delays are primarily technological", "Clarify responsibilities, establish measurable milestones, improve communication, and monitor performance", "Increase supervision and penalties without consulting the crew or examining workflow"], a: 2, h: "Balance creative autonomy with clear roles, communication, accountability, quality standards, and realistic production constraints." },
-  { q: "You are choosing between two Nigerian film projects. One has a famous cast but weak audience research; the other has lesser-known talent, a clearly defined niche, and strong distribution partners. How should you evaluate the decision?", o: ["Choose the cheaper project because production cost alone determines competitive advantage", "Compare talent value with audience fit, distinctive resources, distribution access, risk, and revenue potential", "Select the famous cast because star power guarantees audience demand and profitability", "Prioritize the niche project, as clearly defined target audiences consistently outperform broad mass-market productions"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are pitching a sponsorship proposal to a telecommunications company for a youth-focused film. The sponsor requests brand visibility without compromising the film’s credibility. What is the strongest response?", o: ["Insert the sponsor into every major scene because maximum visibility creates maximum value", "Offer clearly defined, audience-appropriate integration while protecting editorial independence and specifying deliverables", "Promise exclusive ownership of the film’s message because sponsors should control funded productions", "Refuse all branding opportunities because sponsorship and artistic integrity are fundamentally incompatible with the film's vision."], a: 1, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are reviewing a film’s disappointing box-office performance. Social-media engagement was high, but ticket sales were low and the release campaign reached the wrong audience segment. What is the most defensible conclusion?", o: ["Engagement did not translate into conversion; investigate audience fit, positioning, timing, access, and campaign effectiveness", "The film was likely of poor artistic quality, as commercial performance serves as a direct and accurate measure of creative merit.", "Social media is ineffective for film marketing because online engagement cannot influence revenue", "The cinema chain is solely responsible because marketing cannot affect theatrical attendance"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing a documentary funded by a public-interest grant. Midway through production, the funder asks you to remove interviews that criticize a government policy. What should you do?", o: ["Retain the interviews in secret and withhold the final cut from the funder to avoid any direct confrontation", "Review the grant agreement, protect editorial independence, document the request, and negotiate a lawful solution", "Reject all funder communication because public-interest projects cannot have contractual obligations", "Remove the interviews immediately because grant funding transfers editorial control"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are offered a lucrative distribution deal that covers only West Africa, while another distributor offers less money but retains your rights for global negotiations. How should you evaluate the offers?", o: ["Reject both offers because territorial distribution prevents any later exploitation", "Choose the smaller offer because retaining every right is always better than licensing rights", "Compare immediate financing with territorial control, future licensing value, obligations, and opportunity cost", "Accept the larger offer immediately, as securing the highest possible advance is the primary way to maximize value"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are managing a film whose cinematographer and director disagree about whether a technically imperfect shot should remain for emotional reasons. What is the best managerial response?", o: ["Accept the cinematographer’s view because technical quality determines professional value", "Defer to the director’s vision, as artistic intention should always take precedence over technical production standards", "Let the dispute continue until one party withdraws, preserving complete creative freedom", "Clarify the film’s objectives, test the alternatives, and make a decision using agreed creative and production criteria"], a: 3, h: "Compare the timing and total value of each release window, including direct revenue, promotion, piracy exposure, and later exploitation." },
-  { q: "You are launching an interactive film experience, but early users abandon it because the interface is confusing even though the story receives positive reviews. What should you conclude?", o: ["Increase advertising expenditure before investigating the design problem", "User abandonment indicates that interactive storytelling lacks a viable market and should be discontinued", "Artistic approval does not establish product usability; revise the user experience and test audience behaviour", "Positive reviews prove that the interface should remain unchanged"], a: 2, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "You are considering a partnership with a local cinema chain that promises exclusive screening access but requires a fixed rental fee regardless of attendance. Demand for your film is uncertain. Which approach is most rational?", o: ["Accept the exclusivity deal immediately, prioritizing guaranteed screening access over potential financial risks", "Set the ticket price solely from production cost, regardless of audience willingness to pay", "Assess expected demand, downside exposure, bargaining power, and alternative revenue arrangements before committing", "Reject the partnership because fixed fees are always inferior to revenue sharing"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are developing a film based on a bestselling Nigerian novel. The author grants you a twelve-month option, but financing is delayed and the option expires before production begins. What should you have secured to protect the project?", o: ["A cast list, as attaching prominent actors automatically preserves the adaptation rights for the producer", "A verbal promise from the author that no competing producer will approach the novel", "A copyright registration for the film, which automatically extends the author’s option", "A clearly negotiated option period, renewal terms, purchase price, and rights-transfer conditions"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are preparing a grant proposal for a documentary. Your team has strong interviews and an attractive trailer, but no realistic budget, schedule, risk plan, or method for measuring impact. What is the proposal’s central weakness?", o: ["It lacks operational credibility and evidence that the project can achieve its stated objectives", "It needs only a larger projected audience, since reach compensates for weak planning", "It fails because documentary proposals should promise commercial profitability rather than social outcomes", "It contains too much creative material, which should be removed from all grant applications"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are negotiating a distribution agreement with a platform that offers a large advance but demands perpetual worldwide exclusivity. Your film may later attract international television and remake opportunities. What is the most important concern?", o: ["The number of platform subscribers, which makes perpetual exclusivity economically risk-free", "The opportunity cost of surrendering future rights, territories, windows, and derivative exploitation", "The platform’s advance, which automatically determines the film’s total market value", "The film’s production budget, which is the only relevant basis for evaluating distribution terms"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are supervising a production in which the director repeatedly changes scenes during shooting, causing overtime, budget overruns, and crew exhaustion. The changes improve some creative moments but threaten completion. What is the best management response?", o: ["Prohibit all changes after pre-production because a locked script eliminates production uncertainty", "Transfer all creative decisions to the producer because budget responsibility removes the director’s authority", "Establish a controlled change process that weighs creative benefit against schedule, cost, safety, and delivery consequences", "Approve every change to prioritize artistic spontaneity, even if it overrides managerial and financial constraints"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are evaluating a film whose critics praise its cultural significance, audiences report strong emotional engagement, and investors record a financial loss. How should you assess its value?", o: ["Measure its value only through awards because professional recognition is more reliable than audience or investor evidence", "Classify it as successful because cultural importance guarantees long-term commercial recovery", "Recognise that artistic, cultural, social, audience, and economic value may diverge and require separate evaluation", "Classify it as unsuccessful because financial loss cancels all other forms of value"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing a multimedia project with a small budget, a strong local audience, and limited access to professional equipment. How would you create value without treating low cost as an excuse for weak quality?", o: ["Prioritize high-end equipment purchases over script development, meticulous planning, and deep audience research to compensate for low budgets", "Reduce every production department equally, regardless of which elements affect audience experience", "Copy a successful foreign format because local resource constraints make original development impractical", "Match the project’s scope to available resources, protect essential quality standards, and use audience insight to guide creative choices"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are offered a partnership with a popular influencer to promote your film. The influencer has a large following, but the audience’s interests do not match the film’s target market. What should you do?", o: ["Assess audience relevance, credibility, engagement quality, and conversion potential before agreeing", "Proceed only if the influencer receives ownership of the film’s marketing and distribution rights", "Accept because follower count is the most reliable measure of promotional value", "Reject all influencer partnerships because paid promotion undermines artistic authenticity"], a: 0, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are running a production company whose income changes sharply from project to project. A manager proposes hiring a large permanent workforce to improve consistency, while another proposes using only temporary freelancers. How would you decide?", o: ["Balance fixed-cost exposure, project continuity, specialist skills, coordination needs, and organizational flexibility", "Use freelancers exclusively because flexible labour eliminates management and communication costs", "Hire permanently because stable employment always produces better creative quality", "Choose the cheaper option based only on daily wages, ignoring recruitment, coordination, and retention costs"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are negotiating with a broadcaster that wants to edit your documentary substantially before transmission. The edits may improve accessibility but could distort the film’s central argument. What should guide your response?", o: ["Allow the broadcaster to alter the argument if the edited version receives higher audience ratings", "Accept all edits because the broadcaster’s payment gives it unlimited control over content", "Reject all proposed edits to ensure the original cut remains identical across all audiences and distribution platforms", "Separate reasonable delivery adaptations from changes that compromise meaning, then negotiate approval limits and editorial safeguards"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are reviewing a failed film project whose budget was approved before the script, rights, audience, and distribution strategy were properly developed. Which lesson should shape your next project?", o: ["Treat development as a value-creation stage requiring market research, rights clearance, financing logic, and a viable release plan", "Prioritize starting principal photography immediately, as early shooting reduces project uncertainty more effectively than development", "Avoid audience research because commercial planning can compromise artistic originality", "Secure a large budget first, since financing automatically resolves rights, creative, and distribution problems"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film receives strong international festival recognition but weak domestic attendance. What is the most rigorous interpretation?", o: ["International acclaim guarantees eventual commercial profitability", "Low domestic attendance serves as definitive proof that the film lacks artistic value", "Festival recognition proves that domestic marketing is unnecessary", "Cultural prestige, market access, positioning, and audience conversion may diverge"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A platform commissions similar Nigerian stories because its recommendation data shows that viewers complete them more often. What critical risk should management examine?", o: ["Feedback loops may reward familiar content and reduce narrative diversity", "Audience data removes the need for editorial judgement", "Repetition is evidence that innovation has no market value", "Completion rates serve as an objective measure of cultural quality"], a: 0, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A producer accepts a grant with reporting requirements that consume creative time but increase funder accountability. How should this tension be evaluated?", o: ["Treat reporting as valuable only when it directly increases box-office revenue", "Compare administrative costs with legitimacy, accountability, resources, and mission protection", "Accept all reporting demands because funders should control project priorities", "Reject accountability because artistic projects cannot be evaluated institutionally"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film company owns valuable intellectual property but lacks distribution relationships and audience trust. What does this reveal about strategic resources?", o: ["Isolated assets may not create advantage without complementary capabilities", "Distribution relationships matter only after profitability is established", "Audience trust is a promotional outcome, not a strategic resource", "Copyright ownership automatically guarantees market power"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A public broadcaster commissions commercially unpopular programming that serves minority communities. Which evaluation best reflects media’s dual role?", o: ["Performance should include financial, cultural, democratic, and representational outcomes", "Public funding makes audience response economically irrelevant", "Low ratings prove that the programming fails its public responsibility", "Minority representation is only valuable if it attracts significant commercial advertising revenue"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film company wants to use a successful Nigerian character in a game, a television spin-off, and branded merchandise. What must management establish before exploiting the character across media?", o: ["A single cast release covering every future commercial application", "Ownership, adaptation rights, licensing scope, territories, media, duration, approvals, and revenue allocation", "Formal copyright registration for the original film to secure the underlying intellectual property rights", "Audience popularity as an implied licence for all derivative uses"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A streaming platform offers a producer a guaranteed fee but refuses to disclose viewing data. Why might this information asymmetry matter?", o: ["Audience data is useful only for advertisers, not producers or rights holders", "Confidential data has no economic relevance once distribution rights are transferred", "A guaranteed fee structure effectively eliminates all informational gaps and future bargaining concerns for the producer", "It limits the producer’s ability to assess performance, negotiate future terms, and detect unequal value distribution"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A production company must choose between an experienced but rigid workflow and a flexible experimental workflow for an uncertain interactive project. Which decision principle is strongest?", o: ["Implement rigid procedures because high uncertainty makes experimentation economically irrational and difficult to manage", "Use complete flexibility because creative projects cannot benefit from formal coordination", "Match organizational structure to task uncertainty while preserving accountability, learning, and timely coordination", "Select the structure preferred by the most senior creative employee"], a: 2, h: "Balance creative autonomy with clear roles, communication, accountability, quality standards, and realistic production constraints." },
-  { q: "A film’s advertising campaign generates enormous awareness but frames the film as a comedy although it is a serious drama. What failure does this best illustrate?", o: ["High levels of awareness ensure that brand equity remains positive even when the initial audience expectations are not met", "Poor box-office performance proves that the film required a larger advertising budget", "Genre misrepresentation is harmless because audiences evaluate films independently of marketing", "Promotional reach without accurate positioning can increase attention while reducing audience satisfaction and conversion"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A regulator proposes identical obligations for cinemas, broadcasters, and streaming platforms, although their technologies, costs, and market powers differ. What is the most defensible policy analysis?", o: ["Apply identical rules because equal treatment always produces equitable outcomes", "Exempt streaming platforms from all oversight, as digital services operate in a globalized space that falls outside the scope of national regulatory authority.", "Regulate only cinemas because physical exhibition has historically received the strongest public oversight", "Assess whether symmetry promotes fair competition without ignoring differences in economic viability, speech, access, and public-interest duties"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A filmmaker discovers that a project’s commercial success would depend on simplifying a politically complex story for mass appeal. Which decision best preserves both artistic and enterprise value?", o: ["Maintain all original elements and complexities, regardless of audience accessibility or marketability", "Reject commercial planning because artistic integrity and business strategy cannot coexist", "Identify the non-negotiable meaning, then adapt form, marketing, and distribution without distorting it", "Simplify the political argument completely because marketability determines a film’s value"], a: 2, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A production company has talented employees but repeatedly loses them after projects end. Which diagnosis best explains the enterprise-level problem?", o: ["Excessive audience fragmentation, because employees leave when markets become diverse", "Strong project-based organization, because temporary employment automatically improves commitment", "Insufficient equipment, because talent retention is primarily a technical issue", "Weak organizational continuity, incentives, career pathways, and knowledge retention"], a: 3, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A platform’s recommendation algorithm promotes content with high short-term engagement, while less popular documentaries generate significant civic value. What should management do?", o: ["Rank content solely by immediate engagement because measurable attention is the only reliable value", "Combine engagement metrics with editorial, cultural, social, and long-term audience-value criteria", "Exclude algorithmic data because social value cannot coexist with commercial measurement", "Promote documentaries automatically because public-interest content should always outrank audience preference"], a: 1, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "Two co-producers contribute equal funding, but one contributes the underlying intellectual property and the other controls international distribution. What is the fairest basis for allocating returns?", o: ["Give ownership entirely to the rights holder because copyright eliminates the value of financing and distribution", "Divide all profits equally because equal financing is the only relevant contribution", "Value both cash and non-cash contributions, then define rights, recoupment, control, and profit shares contractually", "Give control to the distributor because market access always outweighs intellectual property"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A media enterprise must choose between rapid expansion into several markets and gradual consolidation in its strongest market. Demand, regulation, and infrastructure are uncertain. Which strategy is most defensible?", o: ["Stage expansion, preserve strategic flexibility, and use evidence-based milestones for further commitment", "Expand immediately because scale eliminates uncertainty and creates guaranteed competitive advantage", "Enter every market simultaneously to prevent competitors from establishing first-mover advantages", "Consolidate permanently because uncertainty makes all expansion economically irrational"], a: 0, h: "Consider both the external structure of the market and the distinctive resources and capabilities the company can organise effectively." },
-  { q: "A filmmaker wants to preserve a community’s cultural meaning while adapting the story for international audiences. What is the strongest strategic approach?", o: ["Protect core meanings while adapting form, context, and distribution for audience accessibility", "Preserve every local convention unchanged to guarantee cultural authenticity", "Let international distributors determine which cultural elements remain", "Replace local meanings with globally familiar conventions to maximize marketability"], a: 0, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A production company has valuable creative talent but weak systems for contracts, budgeting, and delivery. Why may its talent fail to produce sustained advantage?", o: ["Creative resources require complementary organizational capabilities to become durable value", "Strong creative resources automatically compensate for weak financial controls", "Talent alone guarantees a competitive advantage if the creative work receives critical recognition", "Administrative systems matter only to large studios, not independent enterprises"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A streaming platform measures success only by total viewing hours, although some programmes serve small audiences with important social functions. What is the analytical weakness?", o: ["Small audiences have no meaningful value unless advertisers pay premium rates", "A single metric confuses measurable attention with the full range of economic, cultural, and public value", "Viewing hours are sufficient because social value is always reflected in the scale of the audience", "Public-interest content should be excluded from commercial performance analysis"], a: 1, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A producer must decide whether to accept a restrictive investor or wait for uncertain alternative funding. Which concept should guide the decision?", o: ["Reject restrictive funding because creative projects should never involve external control", "Accept the investor because present funding always dominates uncertain future funding", "Choose the largest offer because capital amount is the best measure of project value", "Compare immediate financing with the option value of waiting, control, risk, and future opportunities"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film enterprise wants to claim that its project succeeded because it won an award, gained social-media attention, and received a grant. What would make the conclusion analytically stronger?", o: ["Treat the award as definitive evidence because expert recognition subsumes other outcomes", "Treat grant receipt as proof that the project achieved its intended public impact", "Treat social-media attention as proof of audience satisfaction and commercial success", "Define success dimensions and triangulate evidence across artistic, audience, social, and financial outcomes"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian independent producer plans to finance a feature through equity, a cultural grant, and a pre-sale to a streaming platform. The grant requires public-interest outcomes, the investor demands recoupment before profit participation, and the platform requires delivery in specified technical formats. Which planning approach best manages the project’s interdependent obligations?", o: ["Prioritise the grant’s social objectives above all else, as public-interest funding requirements should take precedence over investor and platform contractual obligations", "Build an integrated finance-and-delivery plan linking funding conditions, recoupment waterfalls, rights allocation, measurable outcomes, and technical deliverables", "Allocate ownership according to the largest cash contribution and leave grant outcomes and delivery specifications to post-production", "Treat each funding source separately because financial, social, and technical obligations do not materially affect one another"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian production company owns a strong local brand and has experienced writers, directors, and producers, but lacks reliable cinema relationships and digital audience analytics. Using the Resource-Based View, which diagnosis is most defensible?", o: ["Its cinema relationships are external factors and therefore irrelevant to the firm’s internal competitive position", "Its lack of audience data proves that knowledge-based resources are less strategically important than physical equipment", "Its brand and talent guarantee sustained advantage because intangible resources cannot be weakened by distribution deficiencies", "Its valuable knowledge resources may create potential advantage, but missing complementary capabilities limit their effective exploitation"], a: 3, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A regulator is designing rules for cinemas, broadcasters, telecommunications providers, and OTT platforms operating in Nigeria’s converged media environment. Which policy problem requires the most sophisticated analysis?", o: ["Reconcile economic viability, competition, investment incentives, public-interest obligations, and differing speech or carriage principles", "Apply identical obligations to all providers because technological convergence eliminates meaningful institutional differences", "Exempt OTT services from regulation because internet distribution is inherently beyond national policy authority", "Prioritise consumer prices alone because affordability automatically resolves concerns about diversity and public accountability"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A producer is offered a co-production agreement in which the foreign partner supplies most financing, the Nigerian partner supplies local intellectual property and production access, and both claim final creative authority. Which contractual issue is most critical to resolve before production?", o: ["Transfer local intellectual property permanently in exchange for financing because international distribution requires complete ownership consolidation", "Divide creative control equally without specifying tie-breaking mechanisms because mutual trust prevents governance disputes", "Define contribution valuation, approval thresholds, chain of title, territorial rights, recoupment, profit sharing, and deadlock procedures", "Grant final authority to the largest financial contributor because cash investment determines every other form of project value"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film achieves strong festival recognition and critical praise but fails financially after an expensive theatrical campaign. A post-project review finds weak audience segmentation, poor release timing, and no negotiated secondary windows. Which conclusion demonstrates the deepest understanding of media value?", o: ["Critical recognition has little relevance to film value because only box-office revenue constitutes a valid outcome", "The production was necessarily artistically unsuccessful because financial loss indicates that audiences rejected its cultural meaning", "The failure proves that theatrical release is unsuitable for Nigerian films regardless of genre, audience, or market strategy", "Artistic and cultural value did not translate into commercial value because positioning, windowing, and distribution strategy were inadequate"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "An independent Nigerian producer is evaluating whether to retain an in-house post-production department or outsource editing, sound, and visual effects to specialist firms. The internal option offers tighter coordination but higher fixed costs; outsourcing offers flexibility but creates risks of opportunism, quality inconsistency, and knowledge leakage. Which analysis most appropriately integrates transaction-cost economics and media project management?", o: ["Compare coordination costs, asset specificity, monitoring, contractual safeguards, quality control, flexibility, and knowledge retention", "Prioritize the arrangement that maximizes immediate creative autonomy and minimizes the impact of external supplier-driven production delays", "Integrate all post-production permanently because vertical integration eliminates uncertainty", "Outsource whenever the quoted supplier price is below the internal wage bill"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian streaming platform is considering an aggressive introductory subscription price to build its user base. Its value depends partly on attracting both audiences and advertisers, while exclusive content creates high sunk costs and network effects. Which economic interpretation is most rigorous?", o: ["Evaluate penetration pricing, cross-side network effects, switching costs, content investment, price elasticity, and the path to sustainable monetisation", "Offer content free permanently because larger audiences automatically guarantee profitable advertising", "Implement marginal cost pricing strategies, assuming that digital distribution entails negligible reproduction costs and minimal variable expenses per new user", "Avoid low introductory prices because price reductions necessarily destroy long-term brand equity"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film enterprise’s board approves the acquisition of a Nigerian digital-content company after relying almost entirely on the chief executive’s convergence narrative. The acquisition later produces cultural conflict, debt pressure, duplicated operations, and audience decline. Which governance and strategic diagnosis is strongest?", o: ["Evidence that media convergence inevitably destroys value regardless of governance quality", "A normal post-merger adjustment, since cultural integration has little effect on media acquisition performance", "Weak independent oversight, inadequate due diligence, managerial overconfidence, poor integration planning, and failure to test strategic assumptions", "Transformational leadership that was ultimately undermined by temporary audience volatility and minor operational friction during the initial transition phase."], a: 2, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "A government proposes a film-production incentive requiring local employment, cultural representation, and domestic exhibition. Producers argue that compliance costs may discourage private investment, while policymakers claim the scheme advances national cultural objectives. Which framework best evaluates the policy?", o: ["Approve the scheme on the basis that national cultural objectives and public interest mandates must always take precedence over private commercial constraints and market viability", "Weigh cultural and public-interest benefits against financial viability, investor incentives, administrative costs, political legitimacy, and policy sustainability", "Measure success only by the number of films produced, without examining quality, investment, access, or cultural outcomes", "Reject the scheme because any production requirement is incompatible with private enterprise"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian production company has a distinctive storytelling culture, trusted local relationships, and skilled creative personnel, but its founder makes all decisions informally and the company struggles to scale across projects. Which management interpretation best explains the problem?", o: ["The company’s difficulty is primarily a copyright problem because organisational culture does not affect competitive performance", "Informal management is inherently superior for creative enterprises because formal structures suppress innovation and stifle the creative process.", "Scaling requires replacing local relationships with standardised international procedures", "Valuable knowledge-based resources are constrained by weak organisational systems, founder dependence, role ambiguity, and limited knowledge transfer"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "A Nigerian film enterprise wants to evaluate whether its distinctive production culture can remain a competitive advantage as it expands into international co-productions. Which analysis most accurately combines organisational culture theory and the Resource-Based View?", o: ["Measure cultural strength only through employee satisfaction and ignore its effects on production capabilities and market outcomes", "Assess whether the culture is valuable, rare, difficult to imitate, transferable across contexts, and supported by formal systems", "Replace the local culture with standardised international procedures to ensure consistent competitive performance", "Assume that cultural distinctiveness automatically creates advantage regardless of scalability or organisational support"], a: 1, h: "Assess artistic and cultural purpose alongside access, evidence of impact, audience needs, and financial sustainability." },
-  { q: "A streaming platform uses a freemium model: audiences receive limited content without payment, advertisers fund access, and premium subscribers pay for exclusive titles. Which media-economics analysis is most appropriate?", o: ["Examine cross-subsidisation, audience attention, price discrimination, network effects, advertiser demand, and conversion to paid tiers", "Classify the platform as a single-sided market because only subscribers generate economic value", "Focus solely on premium pricing to determine profitability, assuming that advertising revenue is independent of the total audience scale", "Treat free access as evidence that the content has no economic value to audiences or advertisers"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian producer discovers that a proposed film’s strongest commercial opportunity lies in a franchise, but the initial project has uncertain demand and expensive development costs. How should real-options theory inform the investment decision?", o: ["Stage development and investment so early market evidence can inform expansion, continuation, licensing, or abandonment", "Value the franchise only by discounting the first film’s expected cash flows and excluding managerial flexibility", "Produce all planned sequels immediately because franchise value depends on simultaneous market entry", "Reject the project because uncertain demand eliminates the financial value of future expansion opportunities"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A film company wants to measure the quality of a documentary that has strong professional reviews, mixed audience responses, and significant civic impact among a small community. Which evaluation is conceptually strongest?", o: ["Integrate objective, subjective, and social dimensions rather than treating one stakeholder’s judgement as definitive", "Rely solely on professional reviews, as expert critics are the only reliable assessors of cinematic quality", "Use financial performance alone because quality is ultimately demonstrated by market demand", "Use audience ratings alone because social impact cannot be assessed as part of product quality"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian media firm is deciding whether to adopt an emerging virtual-production technology. The technology may reduce location costs but requires staff retraining, new workflows, and uncertain compatibility with existing equipment. Which decision framework is most appropriate?", o: ["Evaluate strategic value, compatibility, complementarities, adoption costs, organisational readiness, learning effects, and competitive timing", "Base the decision solely on technical novelty and ignore organisational capabilities, market conditions, and implementation risks", "Adopt immediately because first movers always obtain sustainable advantage in media technology markets", "Reject the adoption because the high costs of staff retraining and new workflows suggest the technology is currently economically inefficient for the firm."], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian producer is assessing whether to release a politically sensitive feature through cinemas, a broadcaster, or an OTT platform. The project has high sunk costs, uncertain demand, possible regulatory scrutiny, and different revenue-sharing arrangements across outlets. Which analytical approach best captures the decision?", o: ["Select the outlet with the largest audience because reach determines total value", "Prioritize production costs and sunk costs as the primary metrics for selecting the most profitable distribution channel", "Combine political economy, industrial organisation, transaction costs, regulatory risk, windowing, and platform bargaining power", "Treat regulatory risk as irrelevant once the film has secured copyright protection"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian film company has developed a distinctive production method that combines local cultural knowledge, trusted community relationships, and efficient low-budget workflows. Competitors can observe the final films but cannot easily reproduce the underlying relationships and tacit knowledge. Which theoretical explanation is strongest?", o: ["Sustainable advantage based on valuable, rare, difficult-to-imitate, knowledge-based resources", "Monopoly power established through the legal protection of intellectual property and copyright laws", "Economies of scale generated solely by owning professional equipment", "Market dominance caused by perfect information among competing producers"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A streaming platform commissions films using algorithmic forecasts, but the forecasts are based mainly on previous viewing behaviour. The resulting commissions increasingly resemble earlier successes, while experimental and minority-language projects receive less investment. Which critique is most theoretically defensible?", o: ["Recommendation data measures artistic quality more accurately than professional or social evaluation", "Algorithmic commissioning eliminates uncertainty because past behaviour perfectly predicts future demand", "Data-driven decision-making may create feedback loops, reinforce historical bias, and narrow innovation", "Reduced experimentation proves that audiences have no interest in culturally specific content"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A Nigerian producer and foreign partner disagree over whether the local producer’s cultural expertise should be treated as an equivalent contribution to the foreign partner’s cash investment. Which contractual and economic principle should guide the negotiation?", o: ["Divide control equally without valuing contributions or establishing procedures for unresolved disputes", "Value financial and non-financial contributions, then link control, recoupment, rights, and profit shares to agreed terms", "Allocate all control to the cash investor because only monetary contributions create economic value", "Transfer the local producer’s intellectual property permanently because foreign financing creates superior bargaining rights"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "A government seeks to support Nigeria’s film industry through tax incentives, training grants, local-content requirements, and anti-piracy enforcement. Policymakers must justify the intervention to both investors and citizens. Which evaluation is most complete?", o: ["Reject intervention because media markets should be governed exclusively by consumer demand and private ownership", "Assess market failure, cultural externalities, investment incentives, administrative capacity, political feasibility, and measurable industry outcomes", "Assume that state intervention enhances cultural diversity and boosts private-sector profits without considering potential drawbacks or market dynamics.", "Judge the policy solely by the number of films produced after implementation"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing a Nigerian historical drama when a distributor proposes replacing local political references with generic conflict so the film can travel more easily. How would you protect both market access and the film’s cultural value?", o: ["Preserve the story’s essential meanings while adapting context, subtitles, positioning, and promotional framing", "Remove all culturally specific references because international audiences cannot engage with local political meaning", "Let the distributor rewrite the film because international marketability determines its cultural value", "Reject every adaptation because any change to the original cut destroys cultural authenticity"], a: 0, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are managing a multimedia start-up whose team includes filmmakers, software developers, marketers, and grant administrators. Each group uses different criteria to judge success, and decisions are becoming slow and adversarial. What should you do?", o: ["Give final authority to the department with the largest budget because financial control is the clearest measure of organisational importance", "Allow each department to pursue its own definition of success and reconcile disagreements only at project completion", "Standardise all evaluation around audience numbers because creative, technical, and social objectives cannot be compared meaningfully", "Establish shared objectives, decision rights, cross-functional processes, and criteria that recognise both creative and enterprise outcomes"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are offered an exclusive regional distribution deal for a film, but the distributor’s minimum-guarantee payment is tied to delivery and marketing conditions it has not clearly defined. What should you do before signing?", o: ["Transfer all regional rights immediately and negotiate technical and marketing conditions after the contract is executed", "Reject the deal because exclusive distribution agreements cannot accommodate performance conditions", "Clarify deliverables, acceptance standards, payment triggers, marketing duties, rights scope, audit access, and remedies for breach", "Accept the guarantee immediately, as a minimum payment makes any ambiguous delivery or marketing requirements financially insignificant."], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are reviewing a failed multimedia campaign. It generated many impressions, but independent research shows that the intended audience misunderstood the message and did not change behaviour. What is the most defensible assessment?", o: ["Conclude that audience behaviour cannot be evaluated reliably in multimedia campaigns", "Distinguish exposure from comprehension and impact, then revise the message, targeting, and evaluation design", "Increase media spending without changing the message because misunderstanding results primarily from insufficient reach", "Treat the campaign as successful because impressions are the most objective indicator of communication effectiveness"], a: 1, h: "Distinguish audience size from meaningful engagement, reliable data, monetisation, and the platform’s bargaining power." },
-  { q: "You are deciding whether to accept a government-backed production grant that requires local employment and cultural representation but may delay production through extensive reporting. How would you assess the offer?", o: ["Accept automatically because government support eliminates the need to evaluate contractual restrictions", "Reject the offer immediately, as public funding is inherently incompatible with independent creative decision-making.", "Focus only on the grant amount because reporting obligations have no effect on project value", "Compare funding value, compliance costs, creative autonomy, public benefits, schedule effects, and alternative financing"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing an interactive documentary when community participants disagree about how their testimonies should be edited and monetised. How would you protect both the project’s integrity and the participants’ interests?", o: ["Clarify consent, editorial boundaries, benefit expectations, withdrawal rights, and revenue arrangements before finalising the edit", "Assume that the initial release of testimony constitutes permanent consent for all future interactive and commercial applications", "Allow the highest-contributing funder to decide because financing determines ethical authority", "Remove participant involvement after recording to preserve complete editorial independence"], a: 0, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are preparing a film’s delivery package for several international platforms. Each requires different subtitles, aspect ratios, classifications, metadata, and technical specifications. What management approach best protects value?", o: ["Allow each platform to modify the film independently without producer oversight or version tracking to save time and resources.", "Delay technical planning until release because delivery requirements rarely affect distribution economics", "Build a rights-and-deliverables matrix linking territories, versions, approvals, costs, deadlines, and acceptance standards", "Produce one master file because digital platforms can adapt all technical and legal requirements automatically"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are offered a brand partnership for a film about environmental damage. The sponsor’s business practices are controversial, but its funding would substantially improve production quality. How should you evaluate the proposal?", o: ["Conceal the sponsorship to prevent audiences from questioning the film’s independence", "Assess reputational fit, audience trust, editorial safeguards, disclosure, funding dependence, and mission consequences", "Accept because increased production quality outweighs all concerns about sponsor credibility", "Reject the offer immediately, as any commercial sponsorship would inherently invalidate the film's social mission and integrity"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are managing a film project whose budget is being eroded by currency depreciation, imported equipment costs, and delayed investor payments. What is the most responsible response?", o: ["Maintain the original budget and schedule to avoid signaling managerial weakness or instability to your project investors", "Cut labour and safety costs first because they are the easiest expenses to reduce quickly", "Reforecast cash flow, prioritise essential costs, hedge or renegotiate exposure, preserve contingencies, and revise the schedule", "Borrow without a revised forecast because additional financing solves liquidity problems regardless of repayment risk"], a: 2, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are deciding whether to remake a successful foreign film for Nigerian audiences. The original has a proven commercial structure, but its humour, family relations, and social assumptions do not transfer directly. How would you create a viable adaptation?", o: ["Copy the original production design and marketing because cultural adaptation reduces brand recognition", "Remove all local cultural references to ensure the remake maintains an internationally universal appeal for a globalized audience", "Preserve the underlying dramatic function while redesigning characters, context, language, humour, rights, and audience positioning", "Translate the dialogue literally because commercial success depends mainly on retaining the original script"], a: 2, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are preparing a co-production agreement when your foreign partner proposes that all disputes be resolved in its home country, using unfamiliar arbitration rules and a language not used in your production documents. What should you secure before accepting the deal?", o: ["Equal profit sharing, since it automatically resolves procedural imbalance", "A formal verbal assurance from the partner that any potential disputes are unlikely to ever arise", "Nigerian law only, without specifying a forum or enforcement process", "A balanced dispute clause covering forum, governing law, language, procedure, costs, and enforceability"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are producing a film with a child performer whose scenes may later be used in trailers, games, and promotional campaigns. What is the most responsible rights-management decision?", o: ["Obtain appropriate guardian consent and define each permitted use, duration, territory, medium, compensation, and safeguarding condition", "Use the original performance everywhere because consent for filming covers all future exploitation", "Avoid written terms because detailed releases may restrict creative flexibility", "Transfer all future rights to the distributor under the assumption that minors lack the legal capacity to hold or manage any relevant interests"], a: 0, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are deciding whether to spend a limited marketing budget on a cinema premiere, targeted digital advertising, or influencer partnerships. Your audience research is incomplete, and each option produces different evidence about demand. How should you proceed?", o: ["Divide the budget equally because equal allocation produces neutral evidence", "Select the channel preferred by the director, as creative confidence is a reliable predictor of audience response.", "Spend the entire budget on the channel with the largest potential reach", "Use a staged, testable campaign with defined audience segments, conversion measures, and stop-or-scale criteria"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are reviewing an enterprise whose film earns revenue but repeatedly fails to pay crew on time, maintain insurance, or reserve funds for taxes and rights renewals. What deeper management problem should you identify?", o: ["A normal consequence of creative entrepreneurship that does not affect long-term enterprise value", "Weak governance and cash-flow controls that undermine operational, legal, and stakeholder sustainability", "A marketing problem that can be solved by increasing audience awareness", "An intellectual-property problem caused by insufficient copyright registration"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are asked to evaluate whether a film fund has improved Nigeria’s production ecosystem. The fund reports more films completed, but independent evidence shows little improvement in crew development, distribution access, revenue recovery, or production quality. What should your evaluation conclude?", o: ["The fund succeeded because increased production volume is the definitive measure of industry development", "Output growth alone is insufficient; assess additionality, quality, capacity, market access, sustainability, and unintended effects", "The fund’s impact is unmeasurable because cultural and economic outcomes are too distinct to be studied within a single evaluation framework.", "The fund failed because public support should produce immediate profitability for every recipient"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are reviewing a film whose social-media campaign produced intense debate, but the controversy came from misleading promotional claims that disappointed audiences after release. How would you evaluate the campaign’s effect on media value?", o: ["Measure success only through impressions and hashtag volume", "Conclude that negative reactions prove the film lacked artistic quality", "Treat controversy as successful engagement regardless of audience disappointment", "Distinguish attention from trust, satisfaction, retention, and long-term brand equity"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are negotiating with a platform that wants an exclusive first window but refuses to guarantee minimum promotion. Your film depends on visibility to create later television and licensing value. What should you seek?", o: ["Require unlimited promotion without specifying measurable obligations", "Accept exclusivity because platform availability guarantees audience discovery", "Reject windowing because all rights should be licensed simultaneously", "Define promotional commitments, window length, performance reporting, and rights reversion"], a: 3, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." },
-  { q: "You are managing a production where a famous actor’s fee consumes funds needed for safety, sound, and post-production. Investors believe the actor will attract audiences, but no evidence confirms this for the film’s target market. How would you decide?", o: ["Replace the actor immediately, as high celebrity fees are inherently unjustifiable for a production's budget.", "Allocate the remaining budget to marketing because promotion compensates for underfunded production", "Retain the actor because star power always outweighs technical production standards", "Test the star’s incremental value against opportunity costs, audience fit, risk, and essential production quality"], a: 3, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are assessing a film proposal that promises international success but provides no evidence of rights clearance, audience research, distribution partners, or a realistic budget. What is the most serious weakness?", o: ["The proposal needs only a more famous director to become financially credible", "The proposal confuses aspiration with an investable plan and lacks evidence of feasibility", "Rights and distribution can be negotiated after financing is secured", "International ambition makes local audience research unnecessary"], a: 1, h: "Separate headline profitability from cash timing, risk, obligations, and the value of the resources being committed." },
-  { q: "You are deciding whether to publish audience analytics from a documentary platform. The data may improve transparency but could expose small communities, reveal commercially sensitive behaviour, and encourage funders to reward only high-volume projects. What is the most responsible approach?", o: ["Withhold all analytics because audience data cannot ethically be used in media management", "Balance transparency with privacy, commercial confidentiality, representational fairness, and responsible interpretation", "Release only the most popular figures to present the project’s strongest performance clearly", "Publish all raw data immediately, as public access and total transparency should always outweigh confidentiality concerns"], a: 1, h: "Check exactly which rights are owned or licensed, for how long, in which territories, for what uses, and under whose approval." }
+  {
+    "q": "Film production as art differs from film production as business primarily because the artistic perspective emphasises _____, while the business perspective emphasises _____.",
+    "o": [
+      "market share; cultural expression",
+      "profitability; audience interpretation",
+      "distribution; authorship",
+      "creative expression; commercial viability"
+    ],
+    "a": 3,
+    "h": "Consider the primary purpose associated with each perspective."
+  },
+  {
+    "q": "A producer changes a film's ending to satisfy a distributor, although the director believes the original ending is artistically stronger. This illustrates:",
+    "o": [
+      "the absence of market forces",
+      "the separation of production and exhibition",
+      "the legal distinction between copyright and licensing",
+      "the tension between artistic vision and commercial objectives"
+    ],
+    "a": 3,
+    "h": "The disagreement involves competing priorities."
+  },
+  {
+    "q": "In analysing a film marketplace, supply and demand help explain:",
+    "o": [
+      "why production costs are unrelated to ticket prices",
+      "how copyright duration is calculated",
+      "how audience interest and available content influence market outcomes",
+      "why all films should receive equal funding"
+    ],
+    "a": 2,
+    "h": "Consider content availability relative to audience demand."
+  },
+  {
+    "q": "Which option best distinguishes value creation from value earning in film production?",
+    "o": [
+      "Creation generates benefits through content; earning captures revenue from those benefits",
+      "The terms describe exactly the same activity",
+      "Creation occurs only during exhibition",
+      "Creation refers to copyright registration"
+    ],
+    "a": 0,
+    "h": "One concerns generating value, the other monetising it."
+  },
+  {
+    "q": "The film value chain is best understood as:",
+    "o": [
+      "the legal period of copyright",
+      "a list of awards received by a film",
+      "connected activities through which a film is developed, produced, distributed and made available to audiences",
+      "the sequence of scenes in a screenplay"
+    ],
+    "a": 2,
+    "h": "Think of the stages connecting production to consumption."
+  },
+  {
+    "q": "Which sequence most accurately represents a broad film value chain?",
+    "o": [
+      "Exhibition, scripting, casting, financing",
+      "Distribution, development, copyright expiry, editing",
+      "Marketing, copyright, acting, script registration",
+      "Development and production, distribution, exhibition and audience access"
+    ],
+    "a": 3,
+    "h": "Follow the content from creation towards audiences."
+  },
+  {
+    "q": "A production company makes a film but cannot secure a distributor or exhibitor. Which part of the value chain is most directly weakened?",
+    "o": [
+      "Casting",
+      "Distribution and market access",
+      "Script breakdown",
+      "Development"
+    ],
+    "a": 1,
+    "h": "The film exists, but the route to its audience is missing."
+  },
+  {
+    "q": "A streaming platform pays a production company for the right to make its film available to subscribers. This is primarily an example of:",
+    "o": [
+      "licensing or distribution revenue",
+      "production insurance",
+      "equity dilution",
+      "merchandising"
+    ],
+    "a": 0,
+    "h": "The payment is connected to permission to exploit content."
+  },
+  {
+    "q": "Which revenue source is most directly associated with transactional video-on-demand (TVOD)?",
+    "o": [
+      "A cinema receiving tax relief",
+      "A brand paying for product placement",
+      "A viewer paying to rent or purchase access to a particular title",
+      "A viewer paying a recurring fee for a content library"
+    ],
+    "a": 2,
+    "h": "The payment is tied to an individual viewing transaction."
+  },
+  {
+    "q": "A platform earns revenue mainly by charging viewers a recurring fee for access to its content library. This model is:",
+    "o": [
+      "P&A",
+      "SVOD",
+      "TVOD",
+      "AVOD"
+    ],
+    "a": 1,
+    "h": "The first letter indicates subscription."
+  },
+  {
+    "q": "Which option correctly describes advertising-supported video-on-demand?",
+    "o": [
+      "The producer earns only from cinema tickets",
+      "The platform purchases copyright permanently",
+      "Viewers pay separately for every title",
+      "Content is accessible without a subscription fee, with advertising supporting revenue"
+    ],
+    "a": 3,
+    "h": "Advertising, rather than recurring viewer subscription, supports the model."
+  },
+  {
+    "q": "Direct-to-consumer distribution can benefit independent filmmakers because it may:",
+    "o": [
+      "remove every marketing cost",
+      "allow them to reach audiences without relying entirely on traditional intermediaries",
+      "eliminate the need for copyright ownership",
+      "guarantee that every viewer will pay"
+    ],
+    "a": 1,
+    "h": "Consider the reduction of dependence on middlemen."
+  },
+  {
+    "q": "Digital transformation affects the distribution value chain mainly by:",
+    "o": [
+      "removing the need to understand audiences",
+      "eliminating all competition",
+      "creating new delivery channels and changing revenue-sharing arrangements",
+      "making physical distribution the only viable option"
+    ],
+    "a": 2,
+    "h": "Think about platforms, direct delivery and revenue."
+  },
+  {
+    "q": "A film becomes popular online but earns little because its producer has no effective monetisation arrangement. This demonstrates that:",
+    "o": [
+      "copyright is unnecessary online",
+      "audience attention and revenue capture are not automatically identical",
+      "popularity eliminates business planning",
+      "distribution always guarantees profit"
+    ],
+    "a": 1,
+    "h": "A large audience does not by itself determine how money is captured."
+  },
+  {
+    "q": "Which factor is most likely to create demand uncertainty for a film project?",
+    "o": [
+      "The existence of a production schedule",
+      "The unpredictable response of audiences to a new title",
+      "The number of pages in the shooting script",
+      "The use of a written contract"
+    ],
+    "a": 1,
+    "h": "A film's reception cannot be known with certainty before release."
+  },
+  {
+    "q": "Why are creative workers distinctive in media management?",
+    "o": [
+      "They are motivated exclusively by equipment quality",
+      "Their contribution can be difficult to standardise and their preferences may affect production decisions",
+      "They never work under contracts",
+      "Their work has no influence on the final product"
+    ],
+    "a": 1,
+    "h": "Creative labour involves individual talent and judgement."
+  },
+  {
+    "q": "A producer offers an actor a clearly defined fee, working dates and performance obligations before filming. The main purpose is to:",
+    "o": [
+      "transfer copyright automatically",
+      "reduce uncertainty by clarifying expectations and obligations",
+      "replace the production budget",
+      "guarantee box-office performance"
+    ],
+    "a": 1,
+    "h": "Clear agreements reduce ambiguity between parties."
+  },
+  {
+    "q": "Which management approach is most closely associated with Frederick W. Taylor?",
+    "o": [
+      "Human relations through social belonging",
+      "Scientific management through systematic task analysis and efficiency",
+      "Resource-based strategy",
+      "Theory Z through collective participation"
+    ],
+    "a": 1,
+    "h": "Taylor is associated with scientific management."
+  },
+  {
+    "q": "Henri Fayol's administrative management approach focuses primarily on:",
+    "o": [
+      "the psychological needs of viewers",
+      "streaming subscription pricing",
+      "organisation-wide management functions and coordination",
+      "copyright protection"
+    ],
+    "a": 2,
+    "h": "Fayol examined management across the organisation."
+  },
+  {
+    "q": "Max Weber's bureaucratic model places particular emphasis on:",
+    "o": [
+      "marketing through audience analytics",
+      "employee creativity without structure",
+      "informal relationships replacing authority",
+      "clear hierarchy, division of labour, rules and technical qualifications"
+    ],
+    "a": 3,
+    "h": "Weber's model is built around formal organisation."
+  },
+  {
+    "q": "The Hawthorne effect is commonly used to explain how:",
+    "o": [
+      "higher ticket prices always increase demand",
+      "management attention can influence employee behaviour and productivity",
+      "copyright creates audience loyalty",
+      "streaming reduces production costs"
+    ],
+    "a": 1,
+    "h": "The concept arose from experiments involving worker attention."
+  },
+  {
+    "q": "According to Maslow's hierarchy, an employee's desire for recognition and respect is associated with:",
+    "o": [
+      "self-actualisation",
+      "safety needs",
+      "esteem needs",
+      "physiological needs"
+    ],
+    "a": 2,
+    "h": "This level concerns respect, status and recognition."
+  },
+  {
+    "q": "In Herzberg's two-factor theory, recognition and achievement are generally classified as:",
+    "o": [
+      "motivators",
+      "hygiene factors",
+      "market externalities",
+      "regulatory constraints"
+    ],
+    "a": 0,
+    "h": "These factors relate to satisfaction and growth."
+  },
+  {
+    "q": "A manager assumes crew members avoid responsibility and must be closely controlled. This reflects:",
+    "o": [
+      "the resource-based view",
+      "Theory Y",
+      "Theory X",
+      "Theory Z"
+    ],
+    "a": 2,
+    "h": "McGregor used this label for a control-oriented view of workers."
+  },
+  {
+    "q": "Which statement best captures McGregor's Theory Y?",
+    "o": [
+      "Employees can exercise self-direction and accept responsibility when conditions support it",
+      "Workers are motivated only by financial rewards",
+      "Management should avoid objectives",
+      "Employees must be controlled through punishment"
+    ],
+    "a": 0,
+    "h": "Theory Y takes a more positive view of employee motivation."
+  },
+  {
+    "q": "A production company sets measurable targets with each department and reviews progress against agreed objectives. This resembles:",
+    "o": [
+      "vertical integration",
+      "option contracting",
+      "management by objectives",
+      "market segmentation"
+    ],
+    "a": 2,
+    "h": "The approach involves shared goals and performance review."
+  },
+  {
+    "q": "Which statement best distinguishes leadership from management?",
+    "o": [
+      "Leadership concerns only accounting",
+      "Management is always informal",
+      "Leadership focuses on influence and direction, while management includes administering and coordinating organisational work",
+      "The concepts have no relationship"
+    ],
+    "a": 2,
+    "h": "One emphasises direction and influence; the other includes administration."
+  },
+  {
+    "q": "When setting up a film production company, market research helps founders:",
+    "o": [
+      "identify potential audiences, competitors and market opportunities",
+      "guarantee a grant award",
+      "determine copyright duration",
+      "avoid registering the business"
+    ],
+    "a": 0,
+    "h": "Research helps assess whether a viable market exists."
+  },
+  {
+    "q": "Which component of a business plan explains how a production company expects to generate income and manage expenditure?",
+    "o": [
+      "Director's treatment",
+      "Cast release",
+      "Shot list",
+      "Financial projections"
+    ],
+    "a": 3,
+    "h": "This component deals with expected finances."
+  },
+  {
+    "q": "A production outfit chooses a partnership rather than a sole proprietorship. Which consideration is most relevant?",
+    "o": [
+      "Whether it can ignore written agreements",
+      "Whether its films become public domain",
+      "Whether the company can avoid all tax obligations",
+      "How ownership, responsibilities, control and liabilities will be shared"
+    ],
+    "a": 3,
+    "h": "The legal form affects ownership and responsibility."
+  },
+  {
+    "q": "Which is a common operational challenge for film and multimedia enterprises?",
+    "o": [
+      "Guaranteed audience demand",
+      "Consistent access to funding and reliable cash flow",
+      "Absence of creative disagreements",
+      "Elimination of technological change"
+    ],
+    "a": 1,
+    "h": "Production companies often face irregular income and financing needs."
+  },
+  {
+    "q": "A production company repeatedly loses experienced crew members after each project. This is most directly an issue of:",
+    "o": [
+      "talent retention and workforce continuity",
+      "market concentration",
+      "audience segmentation",
+      "copyright duration"
+    ],
+    "a": 0,
+    "h": "The problem concerns keeping skilled personnel."
+  },
+  {
+    "q": "A producer and advertising agent disagree because the campaign promises a different experience from the film itself. This illustrates a challenge in:",
+    "o": [
+      "calculating depreciation",
+      "securing a property release",
+      "obtaining adaptation rights",
+      "aligning creative vision with marketing strategy"
+    ],
+    "a": 3,
+    "h": "Marketing claims need to match the product's identity."
+  },
+  {
+    "q": "A broadcaster requires a film to meet specified technical standards before accepting it. This is a:",
+    "o": [
+      "cast release",
+      "merchandising agreement",
+      "option period",
+      "delivery requirement"
+    ],
+    "a": 3,
+    "h": "Networks and platforms commonly specify delivery formats and standards."
+  },
+  {
+    "q": "Copyright primarily protects:",
+    "o": [
+      "every business idea discussed in a meeting",
+      "all facts and historical events",
+      "original works of authorship expressed in protectable forms",
+      "ideas in the abstract"
+    ],
+    "a": 2,
+    "h": "Copyright protects original expression, not bare ideas."
+  },
+  {
+    "q": "Which is generally a right associated with copyright ownership?",
+    "o": [
+      "The right to reproduce and distribute the protected work",
+      "The right to control unrelated works",
+      "The right to own every similar idea",
+      "The right to prevent anyone discussing the work"
+    ],
+    "a": 0,
+    "h": "Think of the exclusive rights granted to copyright holders."
+  },
+  {
+    "q": "A filmmaker pays for a limited period to decide whether to acquire the rights to adapt a novel. The agreement is likely a/an:",
+    "o": [
+      "crew release",
+      "option agreement",
+      "exhibition licence",
+      "distribution report"
+    ],
+    "a": 1,
+    "h": "An option secures a time-limited opportunity to acquire rights."
+  },
+  {
+    "q": "How does a licensing agreement differ from an outright transfer of copyright ownership?",
+    "o": [
+      "A licence always transfers every right permanently",
+      "There is no legal distinction",
+      "A licence applies only to performers' likenesses",
+      "A licence grants permission to use specified rights while ownership may remain with the rights holder"
+    ],
+    "a": 3,
+    "h": "Permission to use a work does not necessarily change ownership."
+  },
+  {
+    "q": "A production company wants to distribute a film in West Africa but retain control elsewhere. Which contractual issue is especially important?",
+    "o": [
+      "Scene order in the final cut",
+      "Territorial scope of distribution rights",
+      "Actor costume measurements",
+      "Number of cameras used"
+    ],
+    "a": 1,
+    "h": "Distribution rights can be limited by territory."
+  },
+  {
+    "q": "A location owner signs a document permitting the production to film on private property. This is most closely associated with a:",
+    "o": [
+      "property release",
+      "option agreement",
+      "music cue sheet",
+      "shareholder agreement"
+    ],
+    "a": 0,
+    "h": "The permission concerns identifiable property and its use."
+  },
+  {
+    "q": "Why are cast releases important in film production?",
+    "o": [
+      "They replace all payment agreements",
+      "They guarantee indefinite promotion by an actor",
+      "They document permission relating to performers' participation, performance and likeness",
+      "They automatically transfer the screenplay to the director"
+    ],
+    "a": 2,
+    "h": "They help secure permissions connected to performers."
+  },
+  {
+    "q": "A producer includes an original song without obtaining permission from its rights holders. The principal risk concerns:",
+    "o": [
+      "copyright infringement and unauthorised use",
+      "production scheduling",
+      "employee motivation",
+      "market segmentation"
+    ],
+    "a": 0,
+    "h": "Music is protected material and may involve multiple rights."
+  },
+  {
+    "q": "Which item would most directly strengthen a sponsorship pitch?",
+    "o": [
+      "A clear explanation of the project's audience, brand fit and benefits to the sponsor",
+      "A budget with no explanation",
+      "A promise that the sponsor owns all future projects",
+      "A list of unrelated films watched by the director"
+    ],
+    "a": 0,
+    "h": "Sponsors need to understand the value they receive."
+  },
+  {
+    "q": "A grant-making organisation prioritises projects supporting local cultural expression. A proposal seeking its funding should:",
+    "o": [
+      "demonstrate how the project meets the funder's stated objectives",
+      "focus only on box-office profit",
+      "use an unchanged proposal for every funder",
+      "avoid explaining the audience"
+    ],
+    "a": 0,
+    "h": "Grant proposals should respond to the funder's mission and criteria."
+  },
+  {
+    "q": "Which set of components is most appropriate in a concise film project pitch?",
+    "o": [
+      "Concept, synopsis, target audience, budget, team and distribution strategy",
+      "Copyright duration, camera serial numbers and seating plans",
+      "Unrelated awards and social media passwords",
+      "Cast photographs, costume colours and personal hobbies only"
+    ],
+    "a": 0,
+    "h": "A pitch should explain the project and how it can reach audiences."
+  },
+  {
+    "q": "The main purpose of a co-production agreement is to:",
+    "o": [
+      "ensure only one company controls every decision",
+      "guarantee profitability",
+      "remove the need for copyright clearance",
+      "define how participating parties contribute, collaborate and share rights and benefits"
+    ],
+    "a": 3,
+    "h": "Co-production requires agreed contributions and shared arrangements."
+  },
+  {
+    "q": "Two production companies co-produce a film but fail to specify who controls distribution in different territories. Which area is underdeveloped?",
+    "o": [
+      "Camera placement",
+      "Distribution rights and territorial exploitation",
+      "Makeup design",
+      "Audience age classification"
+    ],
+    "a": 1,
+    "h": "The agreement should establish where and how the film may be distributed."
+  },
+  {
+    "q": "A film has a large production budget but performs poorly because its story does not appeal to its intended audience. Which lesson is most relevant?",
+    "o": [
+      "Commercial outcome is independent of audience preferences",
+      "Production cost always determines demand",
+      "Marketing completely replaces a suitable product",
+      "High expenditure alone does not guarantee market success"
+    ],
+    "a": 3,
+    "h": "Market fit matters independently of spending."
+  },
+  {
+    "q": "A company relies on one major streaming platform for nearly all its revenue. What risk does this create?",
+    "o": [
+      "Automatic protection against piracy",
+      "Guaranteed access to all global markets",
+      "Dependence on a single distribution partner and its terms",
+      "Elimination of revenue sharing"
+    ],
+    "a": 2,
+    "h": "Concentration of revenue sources can increase vulnerability."
+  },
+  {
+    "q": "Why is it important to analyse unsuccessful film projects?",
+    "o": [
+      "It reveals how budgeting, market fit, creative direction and distribution decisions can contribute to failure",
+      "It proves experimental films should be avoided",
+      "It establishes that companies cannot learn from outcomes",
+      "It shows audience research is unnecessary"
+    ],
+    "a": 0,
+    "h": "Failure analysis helps identify avoidable weaknesses."
+  },
+  {
+    "q": "A production company wants to enter a market where a few large distributors control access to cinemas and major streaming outlets. Which feature of market structure is most directly illustrated?",
+    "o": [
+      "Low barriers to entry and perfect competition",
+      "Concentration of market power among a limited number of intermediaries",
+      "Complete absence of vertical relationships",
+      "A market in which every producer has equal bargaining power"
+    ],
+    "a": 1,
+    "h": "Consider how control over distribution channels can influence the bargaining position of producers."
+  },
+  {
+    "q": "In analysing the film-multimedia marketplace, why should a producer distinguish between the production, distribution and exhibition segments?",
+    "o": [
+      "The segments are legally required to be owned by one company",
+      "Exhibition takes place before production and determines the script",
+      "Distribution refers only to the physical storage of finished films",
+      "Each segment performs a different function in bringing content to audiences and capturing value"
+    ],
+    "a": 3,
+    "h": "Think about where content is created, how it reaches viewers, and where it is presented."
+  },
+  {
+    "q": "A platform combines films from many independent producers into one searchable catalogue and charges viewers a subscription. What role does the platform primarily perform in the value chain?",
+    "o": [
+      "An aggregation and distribution intermediary",
+      "A cast agency",
+      "A production financier only",
+      "A copyright registration office"
+    ],
+    "a": 0,
+    "h": "The key is the platform's role in bringing different content suppliers together for audiences."
+  },
+  {
+    "q": "Explain why an increase in the number of films available online does not necessarily mean that every producer will earn more revenue.",
+    "o": [
+      "More titles automatically increase each producer's share of subscription income",
+      "Streaming platforms guarantee equal visibility to all titles",
+      "Content saturation can intensify competition for attention, discovery and audience time",
+      "The supply of content has no relationship with audience demand"
+    ],
+    "a": 2,
+    "h": "Distinguish the size of the catalogue from the attention available to each title."
+  },
+  {
+    "q": "Which of the following best describes a barrier to entry in the film-multimedia marketplace?",
+    "o": [
+      "A contractual clause that gives every new producer equal access to cinemas",
+      "A factor that makes it difficult for a new enterprise to enter or compete effectively",
+      "A marketing activity that increases audience awareness",
+      "A production technique used to reduce shooting time"
+    ],
+    "a": 1,
+    "h": "Think of conditions that protect established firms or make market entry costly."
+  },
+  {
+    "q": "A new studio has capable filmmakers but cannot secure cinema bookings because established distributors have long-standing relationships with exhibitors. Which marketplace issue is most evident?",
+    "o": [
+      "The absence of consumer demand",
+      "A failure of copyright protection",
+      "The elimination of competition",
+      "Unequal access to distribution networks"
+    ],
+    "a": 3,
+    "h": "The obstacle is not necessarily making the film, but getting it to the audience."
+  },
+  {
+    "q": "What is the main economic significance of audience fragmentation for a film or multimedia enterprise?",
+    "o": [
+      "It divides audiences among different interests, platforms or niches, affecting reach and marketing choices",
+      "It guarantees that mass-market content will become more profitable",
+      "It removes the need for audience research",
+      "It makes audience preferences identical across territories"
+    ],
+    "a": 0,
+    "h": "Consider how audiences may be spread across genres, platforms and demographic groups."
+  },
+  {
+    "q": "A producer discovers that a documentary has a small but highly engaged audience among professional educators. Which strategy may be more appropriate than pursuing an expensive mass-market campaign?",
+    "o": [
+      "Abandon distribution because only large audiences have economic value",
+      "Spend the entire budget on celebrity endorsements",
+      "Target the relevant niche and identify suitable specialist channels or institutional partners",
+      "Release the documentary without identifying any audience"
+    ],
+    "a": 2,
+    "h": "A smaller audience can still be valuable when it is clearly defined and reachable."
+  },
+  {
+    "q": "Which statement best distinguishes market demand from the mere existence of audience interest?",
+    "o": [
+      "Demand is established whenever a viewer says a film sounds interesting",
+      "Demand involves willingness and ability to access or pay for a product under particular market conditions",
+      "Demand is determined only by the producer's estimate of production quality",
+      "Demand is unrelated to price, access or consumer behaviour"
+    ],
+    "a": 1,
+    "h": "Look beyond stated preference to the conditions under which people actually consume."
+  },
+  {
+    "q": "Why might a production company choose to specialise in documentaries rather than compete across every film genre?",
+    "o": [
+      "Specialisation removes all commercial uncertainty",
+      "A specialised company is automatically exempt from competition",
+      "Documentary production does not require distribution or marketing",
+      "Specialisation can help concentrate expertise, reputation and resources in a defined market segment"
+    ],
+    "a": 3,
+    "h": "Consider the strategic value of focused capabilities and a recognisable market position."
+  },
+  {
+    "q": "A company owns a cinema chain and also produces films for release in its theatres. Which industry relationship does this arrangement illustrate?",
+    "o": [
+      "Vertical integration across different stages of the value chain",
+      "Horizontal separation",
+      "Consumer segmentation",
+      "A complete absence of commercial coordination"
+    ],
+    "a": 0,
+    "h": "The same enterprise has interests in more than one stage of getting content to audiences."
+  },
+  {
+    "q": "A production company outsources visual-effects work to a specialist firm rather than establishing its own VFX department. What is the clearest business rationale?",
+    "o": [
+      "To transfer copyright automatically to the specialist",
+      "To avoid the need for quality control",
+      "To access specialised capability without maintaining the full internal facility",
+      "To eliminate all coordination and contractual responsibilities"
+    ],
+    "a": 2,
+    "h": "Think about the difference between buying a service and owning the capacity to provide it."
+  },
+  {
+    "q": "A partnership agreement states that one partner provides equipment while another contributes cash and management services. Why should these contributions be clearly documented?",
+    "o": [
+      "To ensure that only the partner providing cash can make decisions",
+      "To establish each partner's agreed contribution and reduce later disputes about obligations and returns",
+      "To make the enterprise independent of all legal requirements",
+      "To prevent the company from earning revenue"
+    ],
+    "a": 1,
+    "h": "Clear records help define what each participant has committed to the business."
+  },
+  {
+    "q": "Which item is most useful in assessing whether a proposed production company can operate sustainably beyond its first project?",
+    "o": [
+      "The founder's preferred film genre",
+      "The number of social media followers owned by one crew member",
+      "A list of actors who have appeared in popular films",
+      "A financial and operational plan that considers recurring costs, income sources and cash requirements"
+    ],
+    "a": 3,
+    "h": "Look for evidence about the enterprise's ability to meet ongoing obligations."
+  },
+  {
+    "q": "A company reports a profit on completed projects but repeatedly cannot pay crew members on time because clients pay months after delivery. Which problem is most directly involved?",
+    "o": [
+      "Cash-flow management",
+      "Copyright infringement",
+      "Audience fragmentation",
+      "Brand dilution"
+    ],
+    "a": 0,
+    "h": "Profit and the timing of cash receipts are not the same thing."
+  },
+  {
+    "q": "Why is it important for a production company to maintain reliable financial records for each project?",
+    "o": [
+      "They make it unnecessary to negotiate contracts",
+      "They guarantee that every project will be profitable",
+      "They support cost monitoring, accountability, budgeting and evaluation of project performance",
+      "They replace the need for a business plan"
+    ],
+    "a": 2,
+    "h": "Think about how management knows what was spent, received and still owed."
+  },
+  {
+    "q": "A production manager notices frequent delays because departments receive incomplete information about schedule changes. Which management response addresses the underlying problem most directly?",
+    "o": [
+      "Increase the advertising budget",
+      "Establish clear communication channels, reporting responsibilities and updated production information",
+      "Replace the entire cast",
+      "Reduce the film's running time"
+    ],
+    "a": 1,
+    "h": "The difficulty concerns coordination and the flow of information between teams."
+  },
+  {
+    "q": "A lead actor requests a change to a scene that conflicts with the director's interpretation. What is the most appropriate managerial approach?",
+    "o": [
+      "Allow the disagreement to continue until shooting becomes impossible",
+      "Ignore the actor because performers should never contribute ideas",
+      "Cancel the production immediately",
+      "Facilitate discussion around the project's creative objectives, authority and agreed responsibilities"
+    ],
+    "a": 3,
+    "h": "The course guide identifies creative differences as a challenge requiring coordination."
+  },
+  {
+    "q": "Which issue is most likely to arise when a production company works with an advertising agent?",
+    "o": [
+      "Reconciling the campaign's creative direction, budget and target-audience strategy",
+      "Determining the actor's legal name",
+      "Deciding which camera lens should be used for every shot",
+      "Registering the producer's business name"
+    ],
+    "a": 0,
+    "h": "Marketing partners must agree on how the project will be positioned and promoted."
+  },
+  {
+    "q": "A broadcaster accepts a film but rejects the delivered master because it does not meet the broadcaster's technical specifications. What should the producer have addressed earlier?",
+    "o": [
+      "The film's original casting choices only",
+      "The personal preferences of the production accountant",
+      "Delivery requirements and technical standards in the distribution agreement",
+      "The number of awards won by the director"
+    ],
+    "a": 2,
+    "h": "Network relationships involve more than agreeing on a broadcast fee."
+  },
+  {
+    "q": "Why should a producer examine a distributor's reporting and accounting obligations before signing an agreement?",
+    "o": [
+      "Because reporting requirements determine the film's genre",
+      "Because they affect the producer's ability to verify exploitation, revenue and amounts payable",
+      "Because distributors are not allowed to deduct any costs",
+      "Because the agreement automatically transfers all future projects"
+    ],
+    "a": 1,
+    "h": "Consider how the rights holder can monitor the use and financial performance of the work."
+  },
+  {
+    "q": "A distributor proposes to exploit a film in West Africa for five years but not elsewhere. Which contractual dimensions are being defined?",
+    "o": [
+      "The film's production schedule and cast list",
+      "The director's artistic style",
+      "The company's ownership structure",
+      "Territory and duration of the distribution licence"
+    ],
+    "a": 3,
+    "h": "Identify the geographic scope and time limit of the permission granted."
+  },
+  {
+    "q": "A producer grants a television network permission to broadcast a film but retains the right to license it to a streaming service later. What does this arrangement demonstrate?",
+    "o": [
+      "Different exploitation rights or windows can be licensed separately",
+      "Copyright has been abandoned",
+      "The network owns every version of the film",
+      "The producer cannot enter further distribution agreements"
+    ],
+    "a": 0,
+    "h": "Rights can be divided by use, platform, territory or period, depending on the agreement."
+  },
+  {
+    "q": "A writer gives a producer the exclusive opportunity to acquire screen rights within an agreed period, but ownership is not transferred immediately. Which agreement is most relevant?",
+    "o": [
+      "A property release",
+      "A crew release",
+      "An option agreement",
+      "A general advertising contract"
+    ],
+    "a": 2,
+    "h": "The producer is securing a time-limited opportunity to obtain rights later."
+  },
+  {
+    "q": "What is the key distinction between a rights purchase agreement and a licensing agreement?",
+    "o": [
+      "A licence always transfers ownership permanently",
+      "A purchase may transfer specified rights, while a licence grants permission to use rights under stated conditions",
+      "A purchase agreement applies only to actors",
+      "A licence cannot specify territory or duration"
+    ],
+    "a": 1,
+    "h": "Focus on ownership transfer versus permission to exploit."
+  },
+  {
+    "q": "A filmmaker uses a popular song in a documentary after obtaining permission from the performer but not from the relevant music rights holders. What is the central problem?",
+    "o": [
+      "The performer has no connection to music",
+      "The documentary cannot be distributed online",
+      "Music rights are automatically included in a location release",
+      "Permission from one participant may not clear all separate rights in the musical work or recording"
+    ],
+    "a": 3,
+    "h": "A song may involve distinct rights and more than one rights holder."
+  },
+  {
+    "q": "A production company films inside a privately owned building after receiving verbal approval from the caretaker. What document should it seek from the relevant property owner?",
+    "o": [
+      "A property release",
+      "A distribution statement",
+      "A cast release",
+      "A music licence"
+    ],
+    "a": 0,
+    "h": "The document concerns permission to use a location or property in the production."
+  },
+  {
+    "q": "Why might a producer obtain cast releases even when actors have signed performance contracts?",
+    "o": [
+      "A release automatically gives the producer ownership of the actor's future performances",
+      "A release replaces the need to pay agreed fees",
+      "A release can document permission for the use of an individual's likeness or performance in the project",
+      "A release transfers the actor's personal property to the production company"
+    ],
+    "a": 2,
+    "h": "Distinguish engagement terms from permissions concerning the use of a person's image or performance."
+  },
+  {
+    "q": "A company acquires the right to adapt a novel into a film but later plans to develop a television series from the same story. What should it verify?",
+    "o": [
+      "Whether the original novel is popular on social media",
+      "Whether the acquired rights include the proposed adaptation and format",
+      "Whether the film's editor approves the series title",
+      "Whether the actors have signed crew releases"
+    ],
+    "a": 1,
+    "h": "Permission for one format does not automatically establish permission for every other format."
+  },
+  {
+    "q": "Which statement best explains why copyright clearance is part of project development rather than merely a final delivery task?",
+    "o": [
+      "Copyright becomes relevant only after a film has earned revenue",
+      "Clearance is necessary only for foreign productions",
+      "A completed edit automatically removes third-party rights concerns",
+      "Uncleared material can create legal and commercial obstacles to financing, distribution and exploitation"
+    ],
+    "a": 3,
+    "h": "Rights problems can affect whether a project can be financed or commercially used."
+  },
+  {
+    "q": "A producer discovers that an earlier agreement gave a distributor exclusive rights in a territory where a new platform now wants to release the film. What should be examined first?",
+    "o": [
+      "The scope, duration and exclusivity terms of the existing distribution agreement",
+      "The film's box-office poster",
+      "The number of crew members employed",
+      "The director's next project"
+    ],
+    "a": 0,
+    "h": "The producer must establish what permissions have already been granted."
+  },
+  {
+    "q": "In a co-production, one company contributes financing while another provides access to locations, local talent and distribution contacts. What is the most important reason to record these contributions in the agreement?",
+    "o": [
+      "To ensure that the party contributing cash automatically owns the entire film",
+      "To avoid identifying which company is responsible for delivery",
+      "To clarify the parties' commitments and provide a basis for allocating control, rights, risks and returns",
+      "To make profit sharing unnecessary"
+    ],
+    "a": 2,
+    "h": "Co-production terms should reflect more than the cash contribution alone."
+  },
+  {
+    "q": "Two production companies agree to co-produce a film but fail to specify who has final approval over the script and casting. Which key element of the deal has been left unclear?",
+    "o": [
+      "Audience measurement",
+      "Creative control and decision-making authority",
+      "The film's running time",
+      "The release date of unrelated projects"
+    ],
+    "a": 1,
+    "h": "The agreement needs to state how important creative decisions will be made."
+  },
+  {
+    "q": "A foreign co-production partner offers access to an international market, but local regulations require particular approvals and documentation. What should the parties do?",
+    "o": [
+      "Ignore local rules because the project has foreign financing",
+      "Transfer all responsibilities to the local cast",
+      "Wait until the film is released before considering compliance",
+      "Address legal and regulatory compliance as part of the co-production arrangement"
+    ],
+    "a": 3,
+    "h": "Compliance is one of the elements the course guide identifies in co-production deals."
+  },
+  {
+    "q": "Which of the following is a potential benefit of co-production beyond pooling financial resources?",
+    "o": [
+      "It can provide access to new markets, creative talent and cultural perspectives",
+      "It guarantees that the film will be commercially successful",
+      "It removes the need for a distribution strategy",
+      "It prevents cultural differences between production teams"
+    ],
+    "a": 0,
+    "h": "The benefits include market access and talent as well as finance."
+  },
+  {
+    "q": "A co-production partner promises access to a foreign broadcaster but refuses to specify whether that access is guaranteed or merely an introduction. What should the producer request?",
+    "o": [
+      "A larger cast list",
+      "An agreement that leaves all responsibilities informal",
+      "A clear description of the partner's obligations, deliverables and any conditions attached to the promised access",
+      "A clause transferring all local intellectual property automatically"
+    ],
+    "a": 2,
+    "h": "Commercial promises should be translated into specific and verifiable commitments."
+  },
+  {
+    "q": "A producer approaches a grant-making organisation with a proposal that is artistically strong but does not address the funder's stated priorities. What is the proposal's main weakness?",
+    "o": [
+      "It includes a synopsis",
+      "It is not sufficiently aligned with the funder's objectives and guidelines",
+      "It identifies a production team",
+      "It explains the project's intended audience"
+    ],
+    "a": 1,
+    "h": "A grant proposal must respond to the particular organisation being approached."
+  },
+  {
+    "q": "Which combination most fully reflects the components of a strong project presentation identified in the course guide?",
+    "o": [
+      "Cast photographs, celebrity endorsements and a slogan only",
+      "A list of equipment and the director's biography only",
+      "A proposed title and an estimated running time only",
+      "Concept, synopsis, target audience, budget, team, marketing strategy and distribution plan"
+    ],
+    "a": 3,
+    "h": "The presentation should explain both the project and how it will be delivered to audiences."
+  },
+  {
+    "q": "A company pitches a documentary to a bank as a grant-funded public-interest project without explaining the bank's commercial benefit. What important distinction has it overlooked?",
+    "o": [
+      "A sponsorship pitch should explain the value offered to the sponsor, such as audience reach and brand association",
+      "A bank cannot support media projects",
+      "A documentary cannot attract sponsors",
+      "A grant and a sponsorship arrangement are identical"
+    ],
+    "a": 0,
+    "h": "A sponsor usually needs a clear account of the return or value connected to its support."
+  },
+  {
+    "q": "Why is rehearsing a funding pitch considered part of the proposal process?",
+    "o": [
+      "It guarantees that the funder will approve the requested amount",
+      "It replaces the need for a realistic budget",
+      "It helps ensure that the presentation is clear, concise and confidently delivered",
+      "It allows the applicant to avoid answering questions"
+    ],
+    "a": 2,
+    "h": "Preparation affects how persuasively the proposal is communicated."
+  },
+  {
+    "q": "A producer submits the same proposal to several funders without changing its objectives, language or budget emphasis. What is the likely weakness of this approach?",
+    "o": [
+      "It creates too much alignment with each funder",
+      "It ignores the different missions, priorities and interests of the funding bodies",
+      "It guarantees that every funder will reject the project",
+      "It removes the need for audience identification"
+    ],
+    "a": 1,
+    "h": "Funding applications should be tailored to the organisation being approached."
+  },
+  {
+    "q": "A documentary proposal promises to reach 500,000 viewers but provides no distribution partners, marketing activities or audience rationale. What is missing?",
+    "o": [
+      "A cast release",
+      "A copyright duration clause",
+      "A co-production profit-sharing formula",
+      "A credible explanation of how the intended audience will be reached"
+    ],
+    "a": 3,
+    "h": "A projected audience figure needs a plausible route to reach those viewers."
+  },
+  {
+    "q": "A sponsor offers equipment and promotional support instead of cash. How should the producer treat this contribution in project planning?",
+    "o": [
+      "Record the contribution and clarify its value, conditions, timing and any sponsor benefits",
+      "Ignore it because only cash has economic value",
+      "Assume it creates no obligations for either party",
+      "Treat it as proof that the film has already recovered its full budget"
+    ],
+    "a": 0,
+    "h": "Non-cash support still affects the project's resources and contractual commitments."
+  },
+  {
+    "q": "A production company wants to assess whether a proposed film is financially feasible before committing major funds. Which approach is most appropriate?",
+    "o": [
+      "Rely solely on the director's confidence in the script",
+      "Assume that a popular genre guarantees recovery of the budget",
+      "Compare expected costs, plausible revenue sources, market conditions and downside risks",
+      "Exclude distribution and marketing costs from the estimate"
+    ],
+    "a": 2,
+    "h": "Feasibility requires comparing the resources required with realistic prospects for earning value."
+  },
+  {
+    "q": "A film earns modest theatrical revenue but later attracts strong television and streaming licensing offers. Which lesson does this illustrate?",
+    "o": [
+      "Theatrical revenue is the only valid measure of a film's value",
+      "A project may earn value through several revenue channels and exploitation windows",
+      "Later licensing income cannot be connected to earlier distribution",
+      "A film cannot generate revenue after its cinema release"
+    ],
+    "a": 1,
+    "h": "Consider the different ways a completed work can be monetised over time."
+  },
+  {
+    "q": "A producer evaluates a distressed film project and finds that its budget greatly exceeded the likely audience demand. Which failure factor is most directly indicated?",
+    "o": [
+      "A shortage of release posters",
+      "The existence of a co-production partner",
+      "The use of a documentary format",
+      "Overspending relative to the project's market potential"
+    ],
+    "a": 3,
+    "h": "Compare the scale of the financial commitment with the realistic market opportunity."
+  },
+  {
+    "q": "A film performs poorly despite a large advertising campaign because its themes and style do not connect with the intended audience. Which explanation is most relevant?",
+    "o": [
+      "Poor market fit between the product and its intended audience",
+      "The company used a written contract",
+      "The film had a distribution window",
+      "The producer hired specialist crew"
+    ],
+    "a": 0,
+    "h": "Marketing expenditure cannot necessarily correct a mismatch between content and audience expectations."
+  },
+  {
+    "q": "A project receives favourable reviews but struggles commercially. Which conclusion best reflects the course's treatment of film as both art and enterprise?",
+    "o": [
+      "Positive reviews guarantee profitability",
+      "Weak revenue proves that the film has no artistic value",
+      "Artistic or critical value and commercial performance are related but distinct dimensions of evaluation",
+      "Commercial performance is irrelevant to an enterprise"
+    ],
+    "a": 2,
+    "h": "Avoid treating artistic merit and market performance as identical measures."
+  },
+  {
+    "q": "A company plans to launch a film in cinemas, then on a subscription platform, and later license it to television broadcasters. What should guide the timing and sequence of these releases?",
+    "o": [
+      "The rights available, audience behaviour, revenue opportunities and the effect of each window on later exploitation",
+      "The producer's personal preference alone",
+      "A rule that every film must use the same release sequence",
+      "The number of actors appearing in the film"
+    ],
+    "a": 0,
+    "h": "Release windows should be considered in relation to rights and commercial strategy."
+  },
+  {
+    "q": "A producer's local film attracts an international distributor because its story has cultural specificity but also communicates themes with wider relevance. What does this suggest about the potential value of local content?",
+    "o": [
+      "Local cultural detail necessarily prevents international distribution",
+      "Distinctive local stories may reach wider markets when distribution and audience positioning are effective",
+      "International audiences only consume films made in their own countries",
+      "Cultural specificity removes the need for marketing"
+    ],
+    "a": 1,
+    "h": "A locally grounded story may still connect with audiences beyond its place of origin."
+  },
+  {
+    "q": "In media management, what is the central tension between an idealistic and a realistic view of a media enterprise?",
+    "o": [
+      "The conflict between public-service responsibilities and the pressure to maximise profit and return on investment",
+      "The conflict between analogue cameras and digital cameras",
+      "The difference between local and foreign actors",
+      "The choice between cinema exhibition and television broadcasting only"
+    ],
+    "a": 0,
+    "h": "The course guide contrasts social or public-service aims with commercial performance demands."
+  },
+  {
+    "q": "A media company removes investigative programmes because they attract smaller audiences than entertainment shows, even though the programmes serve an important public-information role. Which management tension does this illustrate?",
+    "o": [
+      "A conflict between pre-production and post-production",
+      "A conflict between copyright and adaptation rights",
+      "A conflict between public-interest responsibilities and commercial priorities",
+      "A conflict between a sole proprietorship and a partnership"
+    ],
+    "a": 2,
+    "h": "Consider the pressure to balance audience revenue with the wider responsibilities of media."
+  },
+  {
+    "q": "Which statement best distinguishes organisational culture from organisational climate in the course guide?",
+    "o": [
+      "Culture is the daily weather of the office, while climate is the company's registered business name",
+      "Culture is the acquired knowledge base, while climate is the atmosphere reflecting beliefs and expectations",
+      "Culture refers only to written policies, while climate refers only to financial statements",
+      "Culture and climate are interchangeable terms for the company's market share"
+    ],
+    "a": 1,
+    "h": "The guide treats one as a deeper shared knowledge base and the other as the experienced organisational atmosphere."
+  },
+  {
+    "q": "A production company claims to value collaboration, but crew members report that managers discourage questions and punish honest reporting of delays. What is the most useful management diagnosis?",
+    "o": [
+      "The company has a strong positive climate because its mission statement is clear",
+      "The company has solved its communication problems through formal hierarchy",
+      "The problem is exclusively a shortage of production equipment",
+      "There is a gap between the stated organisational values and the climate experienced by employees"
+    ],
+    "a": 3,
+    "h": "Compare the company's declared values with the atmosphere employees actually experience."
+  },
+  {
+    "q": "Why does the course guide describe media managers as intermediaries between business demands and creative ideals?",
+    "o": [
+      "They must coordinate commercial requirements while preserving the conditions needed for creative work",
+      "They are expected to replace all creative personnel with accountants",
+      "They determine audience preferences without conducting research",
+      "They are responsible only for the technical operation of cameras"
+    ],
+    "a": 0,
+    "h": "The role involves balancing cost, profit and the creative objectives of production."
+  },
+  {
+    "q": "A production manager insists that every department follow identical procedures even when the project requires experimentation and rapid creative decisions. Which risk is most apparent?",
+    "o": [
+      "The company will automatically achieve economies of scale",
+      "The film will no longer be protected by copyright",
+      "Rigid control may restrict creative initiative and adaptation to project needs",
+      "The production will become a co-production by default"
+    ],
+    "a": 2,
+    "h": "Consider the possible cost of applying uniform control to creative work."
+  },
+  {
+    "q": "Which of the following is the best example of stakeholder relationship management in a production enterprise?",
+    "o": [
+      "Keeping investors, employees and partners uninformed until a project is completed",
+      "Building trust through communication, clear expectations and accountable working relationships",
+      "Treating the audience as the only stakeholder whose interests matter",
+      "Avoiding written agreements to demonstrate personal trust"
+    ],
+    "a": 1,
+    "h": "The guide emphasises trust and psychological partnership with employees and other stakeholders."
+  },
+  {
+    "q": "Why is work-life balance relevant to the management of film and multimedia production teams?",
+    "o": [
+      "It guarantees that every project will finish below budget",
+      "It removes the need for production schedules",
+      "It ensures that creative disagreements never occur",
+      "It can support employee well-being and sustained effectiveness in demanding production environments"
+    ],
+    "a": 3,
+    "h": "Production work can involve stress, long hours and burnout, which affect people and performance."
+  },
+  {
+    "q": "What does the term 'infotainment' describe in the media-management context?",
+    "o": [
+      "The blending of information and entertainment, often influenced by advertising and audience demands",
+      "A system for registering copyright in television programmes",
+      "A financial arrangement for sharing production equipment",
+      "A method of distributing films exclusively through cinemas"
+    ],
+    "a": 0,
+    "h": "The term combines two types of media content and reflects commercial pressures."
+  },
+  {
+    "q": "A media conglomerate acquires several production and distribution businesses. Which potential benefit is commonly associated with conglomeration?",
+    "o": [
+      "It guarantees that every subsidiary will produce independent content",
+      "It removes the need for corporate governance",
+      "Economies of scale and the ability to coordinate complementary resources across businesses",
+      "It eliminates competition from digital platforms"
+    ],
+    "a": 2,
+    "h": "Consider the cost and coordination advantages that may arise from operating at greater scale."
+  },
+  {
+    "q": "Which concern may arise when a large media conglomerate pursues economies of scale by standardising its content?",
+    "o": [
+      "Every niche audience becomes more profitable",
+      "Content may become more homogeneous, reducing diversity of expression",
+      "The company loses all access to advertising",
+      "The enterprise is automatically converted into a public institution"
+    ],
+    "a": 1,
+    "h": "The guide notes a possible relationship between scale-seeking and content homogenisation."
+  },
+  {
+    "q": "In the Structure-Conduct-Performance approach, what is the general relationship being examined?",
+    "o": [
+      "The relationship between actors' salaries and film running time",
+      "The relationship between copyright duration and music licensing",
+      "The relationship between production design and colour correction",
+      "How industry structure influences firms' conduct and, in turn, market performance"
+    ],
+    "a": 3,
+    "h": "The framework connects the organisation of an industry with firm behaviour and outcomes."
+  },
+  {
+    "q": "A researcher studies the number and size of competing streaming platforms, the degree of concentration, and barriers to entry before examining their pricing and commissioning practices. Which approach is most directly reflected?",
+    "o": [
+      "Industrial Organisation analysis",
+      "The Resource-Based View alone",
+      "A cast-release audit",
+      "A production schedule review"
+    ],
+    "a": 0,
+    "h": "This approach begins with the external structure of the industry."
+  },
+  {
+    "q": "How does the Resource-Based View differ from an approach that focuses mainly on industry structure?",
+    "o": [
+      "It assumes that all firms possess identical resources",
+      "It focuses only on government regulation",
+      "It examines how distinctive internal resources and capabilities can support competitive advantage",
+      "It treats audience loyalty as irrelevant to strategy"
+    ],
+    "a": 2,
+    "h": "The Resource-Based View looks inside the enterprise at resources competitors may not easily replicate."
+  },
+  {
+    "q": "A small studio has a distinctive animation team, proprietary workflow and strong relationships with local storytellers. Which strategic interpretation best fits the Resource-Based View?",
+    "o": [
+      "Its resources have no strategic value unless it owns a cinema chain",
+      "Its distinctive capabilities may provide a basis for differentiation and competitive advantage",
+      "Its advantage depends entirely on the number of competing studios",
+      "It should abandon its specialisation and imitate the largest studio"
+    ],
+    "a": 1,
+    "h": "Identify the internal capabilities that may be difficult for competitors to reproduce."
+  },
+  {
+    "q": "Which question is most consistent with Porter's Five Forces analysis of a film-distribution market?",
+    "o": [
+      "How many scenes are in the screenplay?",
+      "Which actor has the largest social-media following?",
+      "What colour palette best suits the film?",
+      "How strong are rivalry, buyer power, supplier power, substitutes and the threat of new entrants?"
+    ],
+    "a": 3,
+    "h": "The framework assesses competitive pressures surrounding an industry."
+  },
+  {
+    "q": "A streaming platform depends heavily on a small number of studios for exclusive titles. Which force in Porter's framework may give those studios considerable influence?",
+    "o": [
+      "Bargaining power of suppliers",
+      "Threat of substitutes",
+      "Threat of new entrants",
+      "Bargaining power of individual viewers only"
+    ],
+    "a": 0,
+    "h": "The studios supply content that the platform needs to attract and retain subscribers."
+  },
+  {
+    "q": "A cinema chain faces competition from streaming services, free online video and other leisure activities. Which competitive force is most directly illustrated?",
+    "o": [
+      "Supplier concentration",
+      "The bargaining power of production crew",
+      "Threat of substitute products or services",
+      "The ownership structure of the cinema chain"
+    ],
+    "a": 2,
+    "h": "The alternatives compete for the same audience time or spending."
+  },
+  {
+    "q": "What is meant by a two-sided market in media economics?",
+    "o": [
+      "A market in which a film has two different endings",
+      "A platform serves two interdependent groups, such as audiences and advertisers",
+      "A market where producers must use two cameras",
+      "A market in which every transaction must involve two production companies"
+    ],
+    "a": 1,
+    "h": "The platform creates value by connecting groups whose participation can affect one another."
+  },
+  {
+    "q": "A free video platform attracts viewers with content and sells advertisers access to those viewers. Why is it misleading to analyse the platform only as a seller of video content?",
+    "o": [
+      "The platform does not have an audience",
+      "Advertisers are not part of the media marketplace",
+      "The platform's content is necessarily free of copyright",
+      "It also sells audience attention or access to an audience, creating a second side to the market"
+    ],
+    "a": 3,
+    "h": "The guide identifies the audience and advertisers as connected sides of media products."
+  },
+  {
+    "q": "What is a network effect in a media platform market?",
+    "o": [
+      "The value of a service to users may increase as more relevant users or participants join",
+      "The number of cameras connected to a production monitor",
+      "The automatic transfer of copyright to a platform",
+      "A rule that every viewer must subscribe to two services"
+    ],
+    "a": 0,
+    "h": "Think about how participation by additional users can make a platform more useful or attractive."
+  },
+  {
+    "q": "A new streaming service struggles to attract viewers because it has few titles, while producers hesitate to supply content because it has few viewers. Which problem does this illustrate?",
+    "o": [
+      "A successful merger",
+      "A completed copyright assignment",
+      "A two-sided market coordination problem involving indirect network effects",
+      "A reduction in production overhead"
+    ],
+    "a": 2,
+    "h": "Each side is waiting for the other side to become sufficiently attractive."
+  },
+  {
+    "q": "Why are information goods such as films and digital programmes economically distinctive?",
+    "o": [
+      "They cannot be copied or transmitted",
+      "They can often be reproduced or distributed digitally at relatively low marginal cost after the initial creation",
+      "Their value is determined only by the physical materials used to create them",
+      "They cannot be licensed to more than one platform"
+    ],
+    "a": 1,
+    "h": "Consider the difference between the cost of creating the first copy and distributing further copies."
+  },
+  {
+    "q": "Which strategic issue is associated with the low marginal cost of distributing digital content?",
+    "o": [
+      "Every additional viewer must require a new physical film print",
+      "The producer must charge the same price in every territory",
+      "Digital distribution removes the need to protect intellectual property",
+      "A producer may reach additional users efficiently, but must still manage access, rights, pricing and monetisation"
+    ],
+    "a": 3,
+    "h": "Low distribution cost creates opportunities, not automatic revenue or rights clearance."
+  },
+  {
+    "q": "A producer releases a film first in cinemas, later on transactional video-on-demand, and subsequently through a subscription service. What industry practice does this illustrate?",
+    "o": [
+      "Windowing",
+      "Conglomeration",
+      "Financial restructuring",
+      "Organisational climate"
+    ],
+    "a": 0,
+    "h": "The content is being made available through different channels at different stages."
+  },
+  {
+    "q": "Why might a producer avoid releasing a film on every platform at the same time?",
+    "o": [
+      "Simultaneous release is illegal in every territory",
+      "A film can only be shown on one platform during its entire copyright term",
+      "Different release windows may help manage exclusivity, audience behaviour and revenue opportunities",
+      "The producer must wait until all cast members leave the industry"
+    ],
+    "a": 2,
+    "h": "Release timing can affect the value of each distribution opportunity."
+  },
+  {
+    "q": "What is the principal strategic concern when a media enterprise diversifies into unrelated business areas?",
+    "o": [
+      "Diversification always increases the company's creative quality",
+      "The new activities may stretch managerial attention and resources without creating meaningful strategic fit",
+      "The enterprise no longer needs specialist managers",
+      "The company becomes exempt from market competition"
+    ],
+    "a": 1,
+    "h": "Diversification should be assessed in terms of capability, fit and resource demands."
+  },
+  {
+    "q": "A production company forms an alliance with a technology firm to develop interactive content. What is a key strategic reason for such a network relationship?",
+    "o": [
+      "To avoid defining each partner's responsibilities",
+      "To ensure that the technology firm owns every future project",
+      "To eliminate all commercial risk",
+      "To access complementary resources and capabilities that the company does not possess internally"
+    ],
+    "a": 3,
+    "h": "Strategic networks can provide access to resources, expertise and markets."
+  },
+  {
+    "q": "Which statement best distinguishes a strategic alliance from a full merger?",
+    "o": [
+      "An alliance allows firms to cooperate in defined areas while remaining separate organisations",
+      "An alliance always transfers ownership of both companies to one partner",
+      "A merger is simply a short-term marketing campaign",
+      "There is no difference between the two arrangements"
+    ],
+    "a": 0,
+    "h": "The key distinction concerns whether the organisations remain separate entities."
+  },
+  {
+    "q": "A media company considers acquiring a smaller studio to gain its animation expertise and intellectual property. Which management activity is being considered?",
+    "o": [
+      "Audience fragmentation",
+      "A cast release",
+      "Merger and acquisition strategy",
+      "A theatrical exhibition window"
+    ],
+    "a": 2,
+    "h": "The proposed transaction involves gaining control of another business or its assets."
+  },
+  {
+    "q": "Why can a merger or acquisition fail to create the value expected by its promoters?",
+    "o": [
+      "Because larger companies cannot own intellectual property",
+      "Because integration costs, cultural differences, overpayment or weak strategic fit may undermine expected benefits",
+      "Because media firms are not permitted to employ managers",
+      "Because economies of scale are impossible in media industries"
+    ],
+    "a": 1,
+    "h": "The expected benefits must be weighed against the difficulties of combining businesses."
+  },
+  {
+    "q": "What is the purpose of independent oversight by a company's board of directors?",
+    "o": [
+      "To allow executives to avoid reporting decisions",
+      "To guarantee that every project receives public funding",
+      "To replace all operational managers",
+      "To monitor management, address conflicts of interest and protect the organisation's proper interests"
+    ],
+    "a": 3,
+    "h": "The guide links governance with independent oversight and accountability."
+  },
+  {
+    "q": "A board approves a major transaction without receiving adequate information from executives and includes members with undisclosed interests in the deal. Which governance weaknesses are evident?",
+    "o": [
+      "Limited information flow and conflicts of interest",
+      "Strong independence and transparent accountability",
+      "Effective risk management and full disclosure",
+      "Successful audience segmentation"
+    ],
+    "a": 0,
+    "h": "The scenario contains two of the governance failure points identified in the guide."
+  },
+  {
+    "q": "Why is corporate governance relevant even to a privately owned production company?",
+    "o": [
+      "Only publicly listed companies can experience conflicts of interest",
+      "Governance applies only to cinema ticket pricing",
+      "Clear accountability and decision procedures can protect owners, investors, employees and partners",
+      "Private ownership removes the need for financial records"
+    ],
+    "a": 2,
+    "h": "Governance is about how an enterprise is directed and held accountable, not just its stock-market status."
+  },
+  {
+    "q": "In media branding, what does brand equity broadly refer to?",
+    "o": [
+      "The total number of cameras owned by a production company",
+      "The distinctive response or value associated with a brand in consumers' minds",
+      "The amount of money spent on one film's opening weekend",
+      "The legal duration of a copyright licence"
+    ],
+    "a": 1,
+    "h": "The guide connects brand equity with how consumers respond to marketing because of the brand."
+  },
+  {
+    "q": "Why can a recognised media brand reduce the perceived risk of choosing unfamiliar content?",
+    "o": [
+      "It guarantees that the content will match every viewer's taste",
+      "It removes the need for trailers and reviews",
+      "It makes all competing content legally unavailable",
+      "Familiarity and prior associations can help audiences make choices with greater confidence"
+    ],
+    "a": 3,
+    "h": "Brands can simplify choice and create expectations for audiences."
+  },
+  {
+    "q": "A media company launches several unrelated programmes under one brand, but audiences become uncertain about what the brand represents. Which risk is most apparent?",
+    "o": [
+      "Brand dilution through inconsistent positioning",
+      "Automatic copyright expiration",
+      "A reduction in the number of market entrants",
+      "An increase in production insurance"
+    ],
+    "a": 0,
+    "h": "A brand needs a recognisable identity and a clear promise to its audience."
+  },
+  {
+    "q": "What is the significance of convergence for media marketing?",
+    "o": [
+      "It prevents audiences from using more than one platform",
+      "It means all media products must have identical content",
+      "It blurs boundaries between media forms and can create opportunities for cross-platform and niche marketing",
+      "It removes the need to understand audience behaviour"
+    ],
+    "a": 2,
+    "h": "Convergence changes how content and audiences move across media channels."
+  },
+  {
+    "q": "A production enterprise is deciding whether to adopt a new virtual-production technology. Which assessment is most complete according to the course guide?",
+    "o": [
+      "Consider only whether the technology is new",
+      "Assess compatibility, cost, utility, strategic value, managerial knowledge, networks and market conditions",
+      "Adopt it immediately if a competitor has purchased it",
+      "Reject it if it changes any existing workflow"
+    ],
+    "a": 1,
+    "h": "The guide identifies firm, technology, network, managerial and external factors."
+  },
+  {
+    "q": "A small studio adopts expensive production software but has no trained staff and cannot integrate it into its workflow. What does this example demonstrate?",
+    "o": [
+      "New technology always improves productivity",
+      "The software is necessarily unsuitable for all studios",
+      "Technology adoption depends only on the purchase price",
+      "Acquisition alone does not ensure successful adoption; capability and organisational fit matter"
+    ],
+    "a": 3,
+    "h": "Technology must be supported by skills and workable processes."
+  },
+  {
+    "q": "A media manager delays a major technology investment until audience demand becomes clearer, while preserving the option to invest later. Which financial concept is most relevant?",
+    "o": [
+      "Real options analysis",
+      "A cast release",
+      "Brand equity",
+      "The structure-conduct-performance model"
+    ],
+    "a": 0,
+    "h": "The value lies partly in retaining flexibility under uncertainty."
+  },
+  {
+    "q": "What is the central idea behind the Trade-Off Theory of capital structure?",
+    "o": [
+      "A firm should never borrow under any circumstances",
+      "A firm should finance every project only through grants",
+      "A firm balances the benefits of debt, such as tax advantages, against the costs of financial distress",
+      "Debt and equity have no effect on financial decisions"
+    ],
+    "a": 2,
+    "h": "The theory weighs advantages of borrowing against the risks created by excessive debt."
+  },
+  {
+    "q": "How does the Pecking Order Theory generally describe firms' financing preferences?",
+    "o": [
+      "They always issue new shares before considering internal funds",
+      "They tend to prefer internal funds, then debt, and issue equity as a later option",
+      "They select financing randomly because information is equally available to all investors",
+      "They avoid internal funds because retained earnings have no economic value"
+    ],
+    "a": 1,
+    "h": "The theory is associated with financing preferences shaped partly by information asymmetry."
+  },
+  {
+    "q": "A media enterprise has several business units with different investment needs and performance profiles. Why might financial restructuring be considered?",
+    "o": [
+      "To ensure that every unit uses the same budget regardless of performance",
+      "To replace all creative staff with financial analysts",
+      "To remove the company's obligations to stakeholders",
+      "To reorganise financial arrangements or ownership structures to better reflect and unlock the value of its units"
+    ],
+    "a": 3,
+    "h": "The guide discusses restructuring tools as ways of addressing value and financial organisation."
+  },
+  {
+    "q": "A media organisation earns strong revenue but faces criticism for inaccurate reporting and harmful content. Which public-interest distinction should guide its response?",
+    "o": [
+      "The ethical imperative to act responsibly may extend beyond minimum regulatory compliance",
+      "The public interest is defined only by the organisation's revenue",
+      "Regulatory compliance makes ethical judgement unnecessary",
+      "The public interest applies only to government-owned broadcasters"
+    ],
+    "a": 0,
+    "h": "The guide distinguishes social responsibility as an ethical imperative from formal regulatory mandates."
+  },
+  {
+    "q": "A broadcaster meets every formal content regulation but knowingly publishes misleading information because it attracts attention. Which assessment best reflects the public-interest framework?",
+    "o": [
+      "Compliance proves that the broadcaster has fulfilled every ethical responsibility",
+      "Public interest is irrelevant when advertising revenue is high",
+      "Legal compliance and ethical responsibility are related but not identical",
+      "Misleading content is acceptable if it is entertaining"
+    ],
+    "a": 2,
+    "h": "A regulatory minimum does not necessarily exhaust the ethical responsibilities of media."
+  },
+  {
+    "q": "A media manager must decide whether to air a locally important public-health programme that has limited advertising appeal. Which response best recognises the course's management concerns?",
+    "o": [
+      "Cancel it automatically because commercial content always takes priority",
+      "Consider public-service obligations alongside scheduling, funding and sustainable operational choices",
+      "Ignore audience access because public-interest programmes require no planning",
+      "Air it without assessing accuracy or production standards"
+    ],
+    "a": 1,
+    "h": "The challenge is to balance public value with the economic realities of running a media enterprise."
+  },
+  {
+    "q": "A media company uses audience data to decide which genres to commission, but the data reflect only current subscribers and exclude potential viewers who cannot access the service. What limitation should managers recognise?",
+    "o": [
+      "The data prove that non-subscribers have no interest in the content",
+      "Audience research is unnecessary once a platform has launched",
+      "The company can treat current subscriber preferences as universal",
+      "The data may reproduce a narrow picture of demand and overlook audiences outside the existing user base"
+    ],
+    "a": 3,
+    "h": "Consider whose behaviour is represented in the data and whose is missing."
+  },
+  {
+    "q": "A production enterprise wants to preserve its creative identity while entering a partnership with a larger distributor. Which governance measure can help protect its strategic interests?",
+    "o": [
+      "Define approval rights, reserved decisions, reporting duties and dispute-resolution procedures in the agreement",
+      "Allow the distributor to make every decision without consultation",
+      "Avoid recording the parties' responsibilities",
+      "Transfer all intellectual property before discussing the partnership"
+    ],
+    "a": 0,
+    "h": "The arrangement should make decision-making authority and accountability explicit."
+  },
+  {
+    "q": "A media firm invests in a technology because it is fashionable, but the tool does not solve a production problem or support its business strategy. Which lesson is most relevant?",
+    "o": [
+      "Technology adoption should be judged by novelty rather than usefulness",
+      "Adoption decisions should be linked to organisational needs, compatibility and expected benefits",
+      "A competitor's purchase is sufficient evidence of strategic value",
+      "Technology investments do not require managerial evaluation"
+    ],
+    "a": 1,
+    "h": "The course guide includes utility and perceived strategic value among adoption factors."
+  },
+  {
+    "q": "In assessing a film project as a business proposition, why should a producer distinguish between the film's production cost and its total cost of reaching an audience?",
+    "o": [
+      "Marketing, distribution, exhibition and other release expenses may substantially affect the amount that must be recovered",
+      "Production cost excludes every payment made to cast and crew",
+      "The two figures are always identical",
+      "Only the production budget determines whether audiences will attend"
+    ],
+    "a": 0,
+    "h": "A completed film still has to be promoted, delivered and made available to viewers."
+  },
+  {
+    "q": "A film earns modest theatrical revenue but performs strongly through later television and streaming licences. What does this demonstrate about the film's commercial value?",
+    "o": [
+      "Theatrical performance is the only valid measure of a film's value",
+      "Later licensing revenue is unrelated to distribution rights",
+      "A film's earning potential may extend beyond its initial cinema release through subsequent rights and windows",
+      "A film cannot generate revenue after its first exhibition"
+    ],
+    "a": 2,
+    "h": "Consider the different channels through which a title can continue earning."
+  },
+  {
+    "q": "Which factor most directly helps explain why a film may be commercially successful in one territory but perform poorly in another?",
+    "o": [
+      "The film's running time must be identical in every market",
+      "Differences in cultural preferences, purchasing power, access and local competition",
+      "Copyright prevents audiences in other countries from watching it",
+      "The producer is required to use the same advertising message worldwide"
+    ],
+    "a": 1,
+    "h": "Market demand is shaped by local conditions, not simply by the film's existence."
+  },
+  {
+    "q": "A producer estimates likely revenue using only the number of social-media views on a trailer. What important weakness does this approach contain?",
+    "o": [
+      "Trailer views automatically convert into ticket purchases",
+      "Social-media metrics cannot be used in film marketing",
+      "The producer has already calculated net profit",
+      "Online attention is not necessarily equivalent to willingness or ability to pay"
+    ],
+    "a": 3,
+    "h": "Separate awareness and engagement from actual purchase behaviour."
+  },
+  {
+    "q": "Why is audience segmentation useful when planning the marketing of a film?",
+    "o": [
+      "It helps identify groups with different needs and tailor promotional messages and channels",
+      "It allows a producer to avoid identifying a target audience",
+      "It guarantees that every viewer will respond in the same way",
+      "It replaces the need for a distribution plan"
+    ],
+    "a": 0,
+    "h": "The purpose is to understand meaningful differences among potential viewers."
+  },
+  {
+    "q": "A film's campaign attracts attention from an audience that is unlikely to buy tickets or subscribe to the platform carrying it. What does this reveal about the campaign?",
+    "o": [
+      "The campaign has succeeded because impressions are always the main objective",
+      "The film no longer needs a distribution strategy",
+      "Reach alone is insufficient if the campaign fails to reach likely customers or convert interest into action",
+      "The audience's purchasing behaviour is irrelevant to marketing"
+    ],
+    "a": 2,
+    "h": "A useful campaign connects awareness to the intended commercial or audience outcome."
+  },
+  {
+    "q": "What is the principal reason for preparing a realistic cash-flow forecast for a production enterprise?",
+    "o": [
+      "To determine the film's critical interpretation",
+      "To anticipate when money will enter and leave the business so obligations can be met",
+      "To establish the copyright term of every creative work",
+      "To guarantee that investors will recover their contributions"
+    ],
+    "a": 1,
+    "h": "A profitable project can still experience a cash shortage if receipts arrive too late."
+  },
+  {
+    "q": "A production company has signed a distribution agreement that promises payment several months after delivery, but crew wages and location fees are due immediately. Which financial issue is it facing?",
+    "o": [
+      "A lack of brand equity",
+      "A failure of audience segmentation",
+      "An absence of copyright ownership",
+      "A mismatch between cash inflows and cash outflows"
+    ],
+    "a": 3,
+    "h": "Look at the timing of payments rather than only the total projected revenue."
+  },
+  {
+    "q": "Why should a producer include contingency in a project budget?",
+    "o": [
+      "To provide for reasonably foreseeable uncertainties and unexpected costs",
+      "To create an unallocated fund for personal spending",
+      "To increase the budget without explaining any assumptions",
+      "To avoid preparing a production schedule"
+    ],
+    "a": 0,
+    "h": "Production involves risks that cannot always be priced precisely in advance."
+  },
+  {
+    "q": "Which of the following is the strongest basis for deciding whether to accept an investment offer for a film project?",
+    "o": [
+      "Choosing the offer with the largest headline figure regardless of conditions",
+      "Accepting any offer that does not require a written agreement",
+      "Assessing the amount, repayment or return terms, investor rights, control implications and project risks",
+      "Comparing investors only by their public popularity"
+    ],
+    "a": 2,
+    "h": "The amount offered is only one part of the financing arrangement."
+  },
+  {
+    "q": "A producer receives funding from a grant-making body that requires the project to address a specified social objective and submit expenditure reports. What should shape the proposal most directly?",
+    "o": [
+      "The producer's preferred genre regardless of the grant's purpose",
+      "The grant's objectives, eligibility rules, assessment criteria and accountability requirements",
+      "A promise that the project will earn the highest box-office revenue",
+      "The distributor's preferred release date alone"
+    ],
+    "a": 1,
+    "h": "A grant proposal must respond to the funder's stated priorities and conditions."
+  },
+  {
+    "q": "Why is it important to distinguish a grant from an equity investment when planning a film's financing?",
+    "o": [
+      "Both arrangements always give the funder ownership of the film",
+      "A grant must always be repaid with interest",
+      "An equity investor cannot receive any financial return",
+      "They may involve different expectations about repayment, ownership, control and reporting"
+    ],
+    "a": 3,
+    "h": "Consider whether the funding is a contribution or an investment in ownership and returns."
+  },
+  {
+    "q": "A sponsor offers to support a documentary in exchange for brand visibility and association with its subject. Which proposal element should make this exchange clear?",
+    "o": [
+      "A defined sponsorship value proposition explaining audience reach, visibility and brand association",
+      "A list of unrelated films the producer admires",
+      "A promise that the sponsor will control the documentary's editorial conclusions",
+      "A budget containing no promotional expenses"
+    ],
+    "a": 0,
+    "h": "The sponsor needs to understand what value the partnership offers."
+  },
+  {
+    "q": "A producer pitches a project to a funder but cannot explain who the intended audience is or how the project will reach them. Which weakness is most serious?",
+    "o": [
+      "The proposal contains too much information about the project concept",
+      "The project has already secured a cast release",
+      "The proposal lacks a clear account of audience and distribution, making its impact and viability difficult to assess",
+      "The producer has used a written synopsis"
+    ],
+    "a": 2,
+    "h": "A funder needs to see not only what will be made, but who it is for and how it will be accessed."
+  },
+  {
+    "q": "What is the function of a project synopsis in a funding proposal?",
+    "o": [
+      "To replace the detailed budget and production schedule",
+      "To provide a concise account of the project's central subject, story or content",
+      "To list every clause in the co-production agreement",
+      "To guarantee a particular level of audience attendance"
+    ],
+    "a": 1,
+    "h": "A synopsis communicates the core project idea efficiently."
+  },
+  {
+    "q": "Why should the production team and key personnel be identified in a funding pitch?",
+    "o": [
+      "The funder is expected to hire the entire crew",
+      "A named team removes all production risks",
+      "The team list determines the film's copyright duration",
+      "The team's experience and relevant capabilities help demonstrate the project's capacity to be delivered"
+    ],
+    "a": 3,
+    "h": "The proposal should establish that the people involved can carry out the work."
+  },
+  {
+    "q": "A producer submits the same proposal unchanged to several funding bodies, although their missions and eligibility conditions differ. What is the likely problem?",
+    "o": [
+      "The proposal may fail to address each funder's specific priorities and requirements",
+      "The proposal becomes legally binding on all funders",
+      "The project automatically qualifies for every grant",
+      "The producer has demonstrated strong audience segmentation"
+    ],
+    "a": 0,
+    "h": "Funding applications should be aligned with the particular funder."
+  },
+  {
+    "q": "Which statement best explains why rehearsing a project pitch matters?",
+    "o": [
+      "It guarantees that the funder will approve the proposal",
+      "It allows the producer to avoid answering questions about the budget",
+      "It helps the presenter communicate the proposal clearly, confidently and within the available time",
+      "It removes the need for supporting documents"
+    ],
+    "a": 2,
+    "h": "A persuasive idea still needs an organised and credible presentation."
+  },
+  {
+    "q": "In a co-production, why must the parties agree on how creative control will be exercised?",
+    "o": [
+      "Creative control is automatically held by the party contributing the most equipment",
+      "The parties may have different expectations about script approval, casting, editing and final decisions",
+      "Creative control is unrelated to the production agreement",
+      "Only the distributor is permitted to make creative decisions"
+    ],
+    "a": 1,
+    "h": "Creative authority can become a source of dispute if it is left undefined."
+  },
+  {
+    "q": "Two production companies agree to share the cost of a project but do not specify how losses will be handled if the project exceeds its budget. What is the principal weakness?",
+    "o": [
+      "The companies have already agreed on every financial issue",
+      "The agreement is automatically invalid because costs are shared",
+      "The project has become a grant rather than a co-production",
+      "An important financial risk and responsibility has been left unclear"
+    ],
+    "a": 3,
+    "h": "A sound deal addresses overruns and other possible financial outcomes, not just planned contributions."
+  },
+  {
+    "q": "Why should distribution territories be addressed in a co-production agreement?",
+    "o": [
+      "The parties need clarity about where each partner may exploit or license the finished work",
+      "Territorial rights are always owned by the actor playing the lead role",
+      "The film cannot be shown outside the country where it was shot",
+      "Territories matter only when the project is animated"
+    ],
+    "a": 0,
+    "h": "Market access is one of the potential benefits of co-production, but rights must be allocated."
+  },
+  {
+    "q": "A co-producer contributes access to a foreign distribution network rather than providing an equal amount of cash. How should this contribution be treated?",
+    "o": [
+      "It should be ignored because only cash contributions count",
+      "It automatically gives that partner complete ownership of the film",
+      "It should be clearly described and valued in the agreement, including any obligations attached to it",
+      "It removes the need to agree on profit sharing"
+    ],
+    "a": 2,
+    "h": "Contributions may be financial or non-financial, but the parties should define them."
+  },
+  {
+    "q": "What is a major reason for including a dispute-resolution procedure in a co-production contract?",
+    "o": [
+      "To ensure that disagreements are never discussed",
+      "To establish an agreed process for handling disagreements without leaving the project paralysed",
+      "To transfer all rights to the first party that complains",
+      "To replace the need to define each party's responsibilities"
+    ],
+    "a": 1,
+    "h": "A clear process can reduce uncertainty when partners disagree."
+  },
+  {
+    "q": "A foreign co-production partner offers access to a new market, but the proposed arrangement conflicts with local legal or regulatory requirements. What should the producers do?",
+    "o": [
+      "Proceed because international partnerships are exempt from local rules",
+      "Ignore the conflict until the film is released",
+      "Transfer all production responsibilities to the actors",
+      "Resolve the legal and regulatory issues before committing to the arrangement"
+    ],
+    "a": 3,
+    "h": "The course guide identifies legal and regulatory compliance as a key element of co-production."
+  },
+  {
+    "q": "Which description best captures the potential value of cultural exchange in an international co-production?",
+    "o": [
+      "It can bring different perspectives, talent and cultural knowledge into the project",
+      "It requires the film to avoid all local cultural references",
+      "It guarantees that the film will succeed in every country",
+      "It means that the partners must use identical production methods"
+    ],
+    "a": 0,
+    "h": "Cultural exchange is a potential creative benefit, not a guarantee of commercial success."
+  },
+  {
+    "q": "A producer's agreement with an actor covers salary but says nothing about publicity appearances, reshoots or availability for promotional activities. What is the likely consequence?",
+    "o": [
+      "The actor automatically becomes a co-owner of the production company",
+      "The agreement has settled every possible employment issue",
+      "Expectations may conflict because important work obligations have not been clearly agreed",
+      "The producer no longer needs a production schedule"
+    ],
+    "a": 2,
+    "h": "Consider the obligations that arise beyond the actor's on-set performance."
+  },
+  {
+    "q": "Why can high turnover among production crew create management difficulties?",
+    "o": [
+      "It always reduces the total production budget",
+      "It can interrupt continuity, increase recruitment and training demands, and weaken coordination",
+      "It guarantees a more experienced team",
+      "It eliminates communication gaps"
+    ],
+    "a": 1,
+    "h": "Changes in personnel can affect both workflow and accumulated project knowledge."
+  },
+  {
+    "q": "A director and marketing agent disagree because the campaign presents a serious drama as a comedy. Which issue from the course guide is most directly involved?",
+    "o": [
+      "Copyright registration",
+      "Co-production financing",
+      "The distinction between debt and equity",
+      "Aligning the marketing campaign with the creative vision of the project"
+    ],
+    "a": 3,
+    "h": "The guide specifically notes the need to align marketing with the project's creative intent."
+  },
+  {
+    "q": "A television network accepts a completed programme but rejects its technical delivery because the file does not meet the agreed specifications. What should the producer have managed more carefully?",
+    "o": [
+      "The network's technical and content delivery requirements",
+      "The film's genre classification",
+      "The actors' social-media profiles",
+      "The producer's personal brand"
+    ],
+    "a": 0,
+    "h": "Delivery standards should be understood before final submission."
+  },
+  {
+    "q": "Why should a producer clarify performance metrics with a broadcaster or network?",
+    "o": [
+      "Metrics automatically determine copyright ownership",
+      "The broadcaster is not allowed to measure viewership",
+      "The parties need a shared understanding of the audience or performance measures relevant to the agreement",
+      "Performance metrics replace the need for a contract"
+    ],
+    "a": 2,
+    "h": "The course guide identifies audience share and viewership goals as matters to understand."
+  },
+  {
+    "q": "A production company has a strong project but repeatedly misses deadlines because its creative and administrative departments do not share updated information. Which challenge is most evident?",
+    "o": [
+      "A shortage of distribution territories",
+      "Communication gaps between people with different roles and responsibilities",
+      "An absence of audience demand",
+      "The inability to register a company"
+    ],
+    "a": 1,
+    "h": "The course guide identifies communication gaps as a challenge when working across production roles."
+  },
+  {
+    "q": "Which of the following best illustrates a distressed production enterprise rather than a single unsuccessful film?",
+    "o": [
+      "A film receives a poor review after release",
+      "A project changes its poster design during marketing",
+      "A director chooses to shoot a scene twice",
+      "A company repeatedly struggles with cash flow, debt, operations and the ability to complete or distribute projects"
+    ],
+    "a": 3,
+    "h": "A distressed enterprise faces broader organisational or financial difficulty."
+  },
+  {
+    "q": "When analysing why a film underperformed, why is it inadequate to blame the director alone?",
+    "o": [
+      "Performance can be affected by market fit, budget, creative decisions, marketing and distribution together",
+      "The director has no influence on a film's quality",
+      "The director is always responsible for distribution contracts",
+      "The director's role makes audience research unnecessary"
+    ],
+    "a": 0,
+    "h": "The study guide identifies several possible causes of project failure."
+  },
+  {
+    "q": "A film receives strong reviews but attracts few paying viewers. Which conclusion is most careful?",
+    "o": [
+      "Positive reviews guarantee box-office success",
+      "The film must have violated copyright law",
+      "Critical approval and commercial performance are different measures and do not always move together",
+      "The film has no value because it did not earn enough in cinemas"
+    ],
+    "a": 2,
+    "h": "Distinguish critical reception from the ability to attract paying audiences."
+  },
+  {
+    "q": "A project spends heavily on production but allocates little for marketing and distribution. Which risk is most apparent?",
+    "o": [
+      "The project will automatically become a co-production",
+      "The completed film may struggle to reach its intended audience and recover its investment",
+      "The production company will gain a larger market share by default",
+      "The film's copyright will expire earlier"
+    ],
+    "a": 1,
+    "h": "A finished product needs a route to its audience."
+  },
+  {
+    "q": "Why is poor market fit a useful factor when analysing a distressed film project?",
+    "o": [
+      "It means that the film has no creative concept",
+      "It proves that the production budget was accurately prepared",
+      "It is another term for a cast release",
+      "The project's content, positioning or release strategy may not match the interests or circumstances of its intended audience"
+    ],
+    "a": 3,
+    "h": "Market fit concerns the relationship between the offering and the audience it is meant to serve."
+  },
+  {
+    "q": "A film's budget rises substantially because of repeated delays, reshoots and weak cost control. Which explanation is most relevant to its financial distress?",
+    "o": [
+      "Cost overruns have weakened the project's ability to recover its investment",
+      "A successful windowing strategy",
+      "A strong brand association",
+      "An increase in the number of distribution territories"
+    ],
+    "a": 0,
+    "h": "The issue is the gap between planned and actual expenditure."
+  },
+  {
+    "q": "Why can a film with a large production budget still fail to achieve commercial success?",
+    "o": [
+      "A large budget automatically prevents the film from being copyrighted",
+      "The film must have been produced by a public broadcaster",
+      "High expenditure does not guarantee audience demand, effective marketing or suitable distribution",
+      "High-budget films are legally barred from streaming"
+    ],
+    "a": 2,
+    "h": "Spending more does not by itself create a market."
+  },
+  {
+    "q": "A case study compares a successful local film with a distressed international production. What is the strongest analytical approach?",
+    "o": [
+      "Assume that the local film succeeded only because it was locally produced",
+      "Compare relevant factors such as audience fit, budget discipline, creative execution, marketing and distribution",
+      "Rank the films only by the fame of their directors",
+      "Ignore the conditions in which each project was released"
+    ],
+    "a": 1,
+    "h": "Case-study analysis should identify factors that help explain different outcomes."
+  },
+  {
+    "q": "What does the global reach of a Nollywood title such as *The Wedding Party* or *Lionheart* help illustrate in the course guide?",
+    "o": [
+      "That Nigerian films no longer need domestic audiences",
+      "That local production companies cannot work with international distributors",
+      "That every Nigerian film has the same international revenue",
+      "That Nigerian film projects can reach audiences beyond their immediate domestic market"
+    ],
+    "a": 3,
+    "h": "The examples are used to discuss Nollywood's reach beyond its local market."
+  },
+  {
+    "q": "Which challenge is identified in the study guide as affecting the Nigerian film industry?",
+    "o": [
+      "Funding constraints, piracy and inadequate infrastructure",
+      "A complete absence of local creative talent",
+      "A legal prohibition on all streaming services",
+      "An inability to produce films in local languages"
+    ],
+    "a": 0,
+    "h": "The guide lists structural challenges affecting production and distribution."
+  },
+  {
+    "q": "How can streaming platforms create opportunities and pressures for Nigerian film producers at the same time?",
+    "o": [
+      "They guarantee that every local film will earn a fixed amount",
+      "They eliminate the need for rights agreements",
+      "They can widen international access while increasing competition and the need to meet platform expectations",
+      "They remove the need to understand audience preferences"
+    ],
+    "a": 2,
+    "h": "The guide describes both expanded reach and stronger competition."
+  },
+  {
+    "q": "Why should figures about the size and economic contribution of Nollywood in a study guide be treated carefully?",
+    "o": [
+      "All industry statistics are legally confidential",
+      "They may be estimates tied to the period and methodology of the source, rather than permanent current facts",
+      "A film industry cannot be measured economically",
+      "The figures prove that every production enterprise is profitable"
+    ],
+    "a": 1,
+    "h": "Statistics need context, date and a clear basis of measurement."
+  },
+  {
+    "q": "A producer wants to use a case study of a financially unsuccessful film to improve a new project. What is the most useful outcome of the analysis?",
+    "o": [
+      "Copy the unsuccessful film's budget exactly",
+      "Avoid every genre used by the earlier film",
+      "Assume that commercial failure is always caused by audience ignorance",
+      "Identify the decisions and conditions that contributed to the poor outcome and adapt planning accordingly"
+    ],
+    "a": 3,
+    "h": "The purpose of a case study is to draw practical lessons from evidence."
+  },
+  {
+    "q": "A production company is considering making several projects in partnership with the same distributor. What should it examine before treating the relationship as a long-term strategy?",
+    "o": [
+      "The partner's reliability, market access, contractual terms, strategic fit and record of performance",
+      "Whether the distributor has a recognisable logo only",
+      "Whether the distributor promises success without contractual obligations",
+      "Whether the partnership removes all market uncertainty"
+    ],
+    "a": 0,
+    "h": "A repeat partnership should be assessed on evidence and the value it brings."
+  },
+  {
+    "q": "Which statement best explains why a production enterprise should monitor both project-level and company-level performance?",
+    "o": [
+      "Company performance is determined only by the latest film's reviews",
+      "Project budgets are irrelevant once a company is registered",
+      "A film may perform acceptably while the company still faces wider financial or operational problems",
+      "A successful company cannot produce an unsuccessful film"
+    ],
+    "a": 2,
+    "h": "A single project's outcome does not necessarily describe the health of the whole enterprise."
+  },
+  {
+    "q": "A company earns income from production services, licensing, branded content and distribution partnerships rather than relying on one film's box office. What is the strategic advantage?",
+    "o": [
+      "It guarantees that all revenue streams will grow equally",
+      "Diversified income sources may reduce dependence on a single project or channel",
+      "It removes the need for financial planning",
+      "It makes the company exempt from market forces"
+    ],
+    "a": 1,
+    "h": "Multiple revenue sources can spread exposure to the uncertainty of individual projects."
+  },
+  {
+    "q": "A producer evaluates a proposed film by asking whether its expected audience, available financing, distribution route and production capacity are mutually consistent. What is being assessed?",
+    "o": [
+      "The film's colour scheme",
+      "The director's personal taste",
+      "The legal ownership of the producer's office",
+      "The overall feasibility and coherence of the project plan"
+    ],
+    "a": 3,
+    "h": "The elements of the plan should support one another."
+  },
+  {
+    "q": "Why should the producer keep records of how grant funds are spent?",
+    "o": [
+      "To demonstrate accountability and compliance with the funder's reporting and expenditure conditions",
+      "Because grant funding automatically transfers copyright to the funder",
+      "Because financial records are useful only if the project makes a profit",
+      "Because the producer can change the grant's conditions after receiving the money"
+    ],
+    "a": 0,
+    "h": "Grant support commonly comes with conditions on use and reporting."
+  },
+  {
+    "q": "A co-production partner contributes a larger share of financing but the other partner contributes key creative talent and local market knowledge. What should guide their negotiation of benefits and decision rights?",
+    "o": [
+      "The financial contributor must automatically control every creative decision",
+      "The parties should negotiate a clear arrangement that reflects their agreed contributions and responsibilities rather than assume money alone decides everything",
+      "The creative partner should receive no recognition in the agreement",
+      "The parties should avoid discussing profit sharing"
+    ],
+    "a": 1,
+    "h": "The study guide lists financial contributions, creative control, distribution and profit sharing as key deal elements."
+  },
+  {
+    "q": "In the film value chain, what is the main economic function of distribution?",
+    "o": [
+      "To connect completed content with markets and audiences through promotion, licensing and delivery",
+      "To originate every story idea before development begins",
+      "To replace the creative work of the production team",
+      "To determine the personal income of every cast member"
+    ],
+    "a": 0,
+    "h": "Distribution concerns the route from completed content to its intended audience."
+  },
+  {
+    "q": "How does exhibition differ from distribution in the film marketplace?",
+    "o": [
+      "Exhibition is the process of writing the screenplay",
+      "Exhibition refers only to selling production equipment",
+      "Exhibition is the presentation or screening of content to audiences, while distribution arranges its circulation and access",
+      "There is no meaningful distinction between the two functions"
+    ],
+    "a": 2,
+    "h": "One function makes content available to outlets; the other presents it to viewers."
+  },
+  {
+    "q": "A producer licenses a film to a television broadcaster for a defined period and territory. Which value-chain activity is most directly involved?",
+    "o": [
+      "Development",
+      "Distribution and rights exploitation",
+      "Principal photography",
+      "Casting"
+    ],
+    "a": 1,
+    "h": "The producer is granting a defined form of access to an existing work."
+  },
+  {
+    "q": "Why is securing underlying rights an important development activity?",
+    "o": [
+      "It guarantees that the film will receive positive reviews",
+      "It removes the need for a production budget",
+      "It ensures that every actor will accept the offered fee",
+      "It establishes the legal basis for adapting or using material before substantial investment is made"
+    ],
+    "a": 3,
+    "h": "Rights clearance should precede costly development and production commitments."
+  },
+  {
+    "q": "A producer wants to adapt a novel into a feature film. Which permission is most directly required before making the adaptation?",
+    "o": [
+      "A licence or assignment of the relevant adaptation rights from the rights holder",
+      "A release signed by the cinema audience",
+      "A distribution agreement with a streaming platform",
+      "A sponsorship letter from an equipment supplier"
+    ],
+    "a": 0,
+    "h": "The source material is protected, so adaptation requires authority from the relevant rights holder."
+  },
+  {
+    "q": "Which statement best distinguishes copyright ownership from a copyright licence?",
+    "o": [
+      "A licence always transfers ownership permanently",
+      "A licence makes the work part of the public domain",
+      "Ownership identifies who holds the relevant rights, while a licence authorises specified uses without necessarily transferring ownership",
+      "Ownership and licensing are identical legal concepts"
+    ],
+    "a": 2,
+    "h": "A licence can grant permission while the underlying ownership remains elsewhere."
+  },
+  {
+    "q": "A producer grants a platform exclusive streaming rights for three years in West Africa. Which three limitations are being defined?",
+    "o": [
+      "Genre, cast size and production format",
+      "The permitted medium, duration and territory of exploitation",
+      "Budget, shooting schedule and crew size",
+      "The film's critical reception, rating and running time"
+    ],
+    "a": 1,
+    "h": "The licence is limited by how, how long and where the content may be used."
+  },
+  {
+    "q": "Why should a licence specify whether rights are exclusive or non-exclusive?",
+    "o": [
+      "Because all licences are automatically exclusive",
+      "Because exclusivity determines the film's running time",
+      "Because non-exclusive rights cannot generate revenue",
+      "Because the parties need to know whether the rights holder may grant similar permissions to other parties"
+    ],
+    "a": 3,
+    "h": "The distinction affects the licensee's competitive position and the owner's freedom to license elsewhere."
+  },
+  {
+    "q": "A producer pays for a music track but has not obtained permission to synchronise it with moving images. What is the most accurate conclusion?",
+    "o": [
+      "Payment alone does not necessarily secure the separate rights needed to use the music in the film",
+      "Buying a copy of a track automatically grants every exploitation right",
+      "Music rights are irrelevant once a film has been completed",
+      "The composer automatically becomes the film's distributor"
+    ],
+    "a": 0,
+    "h": "Owning a copy or paying a fee is not the same as obtaining the necessary usage permissions."
+  },
+  {
+    "q": "Why may a film require clearance for both a musical composition and a particular sound recording?",
+    "o": [
+      "Because the two rights always belong to the same person",
+      "Because copyright does not apply to recorded music",
+      "The composition and the recorded performance may involve distinct rights and rights holders",
+      "Because the sound recording is protected only when used in a cinema"
+    ],
+    "a": 2,
+    "h": "The underlying work and the specific recording are separate copyright subject matters."
+  },
+  {
+    "q": "What is the principal purpose of a location release?",
+    "o": [
+      "To transfer the screenplay to the property owner",
+      "To document permission to film at a location and address agreed conditions of use",
+      "To appoint the location owner as executive producer",
+      "To give the location owner automatic ownership of the finished film"
+    ],
+    "a": 1,
+    "h": "The release records access and use permissions for the place being filmed."
+  },
+  {
+    "q": "A documentary includes an identifiable person speaking on camera about a sensitive personal experience. Why might a release or consent process be important?",
+    "o": [
+      "It guarantees that the documentary cannot be criticised",
+      "It gives the producer ownership of the person's life story in every context",
+      "It removes the need to consider privacy and ethical issues",
+      "It helps document the person's permission and clarify agreed uses of their contribution"
+    ],
+    "a": 3,
+    "h": "The producer should address both permission and the scope of intended use."
+  },
+  {
+    "q": "What is the main function of a cast or performer release?",
+    "o": [
+      "To record agreed permissions concerning the recording and use of a performer's contribution",
+      "To give the performer ownership of the production company",
+      "To replace the performer's employment or services agreement in every respect",
+      "To guarantee the film's distribution in all territories"
+    ],
+    "a": 0,
+    "h": "The release addresses the use of the recorded performance."
+  },
+  {
+    "q": "A production uses a photograph found online without contacting its creator. Which assumption is unsafe?",
+    "o": [
+      "That photographs can never be copyrighted",
+      "That online availability automatically places the photograph in the public domain",
+      "That the image is free to reuse commercially because it can be downloaded",
+      "That the photograph's creator has surrendered all rights"
+    ],
+    "a": 2,
+    "h": "Public accessibility does not itself grant permission for reuse."
+  },
+  {
+    "q": "Which statement most accurately describes the purpose of a non-disclosure agreement during project development?",
+    "o": [
+      "It transfers copyright in the project to every person who signs it",
+      "It can impose confidentiality obligations concerning information shared between parties",
+      "It guarantees that a funder will finance the project",
+      "It gives the distributor unrestricted rights to the final film"
+    ],
+    "a": 1,
+    "h": "The agreement concerns the handling of confidential information."
+  },
+  {
+    "q": "Why should a producer document chain of title for a film?",
+    "o": [
+      "To establish the order in which scenes appear in the final edit",
+      "To calculate the film's audience rating",
+      "To identify the order of actors in the closing credits",
+      "To show the sequence of ownership and permissions supporting the project's rights"
+    ],
+    "a": 3,
+    "h": "A buyer, broadcaster or distributor may need evidence that the producer can grant the rights being offered."
+  },
+  {
+    "q": "A distributor asks a producer to warrant that all necessary rights and permissions have been obtained. What is the distributor seeking?",
+    "o": [
+      "Assurance that the producer has authority to exploit the work and has addressed relevant clearances",
+      "A promise that the film will earn a particular amount",
+      "A guarantee that the director will attend every screening",
+      "A transfer of the distributor's own company shares"
+    ],
+    "a": 0,
+    "h": "The distributor wants confidence that the rights being licensed are properly secured."
+  },
+  {
+    "q": "Which issue is most likely to be addressed by an indemnity clause in a production or distribution contract?",
+    "o": [
+      "The artistic meaning of the film's ending",
+      "The number of scenes that must be included in the trailer",
+      "How specified losses or claims will be allocated between the parties",
+      "The order in which the cast appears on the poster"
+    ],
+    "a": 2,
+    "h": "An indemnity allocates responsibility for defined losses or liabilities."
+  },
+  {
+    "q": "Why should a production contract define what happens if a key contributor becomes unavailable?",
+    "o": [
+      "Because every contract automatically ends when one person is absent",
+      "To clarify replacement, delay, cancellation or other remedies if an important obligation cannot be performed",
+      "To guarantee that no production delay can occur",
+      "Because availability has no effect on production planning"
+    ],
+    "a": 1,
+    "h": "The parties should plan for foreseeable disruption and its consequences."
+  },
+  {
+    "q": "A producer signs an agreement with a sales agent but does not define commission, expenses or accounting periods. What is the main risk?",
+    "o": [
+      "The agent automatically owns the film",
+      "The agreement becomes a copyright registration",
+      "The film cannot be exhibited in its country of origin",
+      "The parties may disagree over deductions, payment calculations and when accounts must be rendered"
+    ],
+    "a": 3,
+    "h": "Financial terms should be specific enough to make the agent's compensation auditable."
+  },
+  {
+    "q": "What is the significance of a minimum guarantee in some distribution arrangements?",
+    "o": [
+      "It is an agreed minimum payment or advance against specified rights, subject to the contract's terms",
+      "It is a promise that the film will receive a minimum number of awards",
+      "It guarantees that every territory will screen the film",
+      "It is a payment made only after the copyright expires"
+    ],
+    "a": 0,
+    "h": "The guarantee is a contractual financial commitment, not a guarantee of audience success."
+  },
+  {
+    "q": "A producer agrees to deliver a programme in a broadcaster's required format, duration and technical standard. What does this illustrate?",
+    "o": [
+      "A copyright assignment",
+      "A cast release",
+      "Contractual delivery specifications",
+      "A co-production profit share"
+    ],
+    "a": 2,
+    "h": "The deliverable is defined by the recipient's agreed technical and editorial requirements."
+  },
+  {
+    "q": "Why might a broadcaster reject content that is otherwise creatively strong?",
+    "o": [
+      "Broadcasters are prohibited from acquiring independent productions",
+      "It may fail agreed technical, legal, editorial or scheduling requirements",
+      "Creative quality is irrelevant to every broadcaster",
+      "The programme automatically belongs to the broadcaster once submitted"
+    ],
+    "a": 1,
+    "h": "Acceptance may depend on compliance with the commission or acquisition requirements."
+  },
+  {
+    "q": "What is a key economic implication of content saturation on OTT platforms?",
+    "o": [
+      "Every title receives equal visibility",
+      "The platform no longer needs recommendation systems",
+      "The cost of producing every programme becomes zero",
+      "Individual titles may struggle to attract attention amid a large volume of competing content"
+    ],
+    "a": 3,
+    "h": "A large catalogue increases choice but also intensifies competition for attention."
+  },
+  {
+    "q": "Why is quality control important for an OTT service with a large volume of content?",
+    "o": [
+      "It helps maintain platform standards and audience confidence despite the volume of available titles",
+      "It ensures that every title has the same storyline",
+      "It prevents users from selecting what to watch",
+      "It guarantees that all content will be profitable"
+    ],
+    "a": 0,
+    "h": "The study guide links rapid content growth with concerns about quality standards."
+  },
+  {
+    "q": "Which statement best explains the attraction of OTT distribution to independent filmmakers?",
+    "o": [
+      "It guarantees a large advance payment to every independent producer",
+      "It removes all marketing and rights-clearance responsibilities",
+      "It can provide access to audiences beyond the reach of traditional exhibition routes",
+      "It makes a producer's content immune to international regulation"
+    ],
+    "a": 2,
+    "h": "OTT services can widen access, although they do not guarantee success."
+  },
+  {
+    "q": "A platform offers a monthly subscription for access to a catalogue of films. Which revenue model is being used?",
+    "o": [
+      "AVOD",
+      "SVOD",
+      "TVOD",
+      "A one-time theatrical box-office model"
+    ],
+    "a": 1,
+    "h": "The payment is recurring and provides access to a service or catalogue."
+  },
+  {
+    "q": "A platform allows viewers to pay separately to rent or purchase an individual title digitally. Which model is this?",
+    "o": [
+      "SVOD",
+      "AVOD",
+      "A grant-funded distribution model",
+      "TVOD"
+    ],
+    "a": 3,
+    "h": "The viewer makes a transaction for a particular item of content."
+  },
+  {
+    "q": "A free streaming service earns income by inserting advertisements into programmes. Which model is most directly illustrated?",
+    "o": [
+      "AVOD",
+      "SVOD",
+      "TVOD",
+      "Equity financing"
+    ],
+    "a": 0,
+    "h": "The service is funded through advertising rather than a required subscription payment."
+  },
+  {
+    "q": "A media enterprise uses both subscription and advertising income. What is the most accurate description?",
+    "o": [
+      "It has abandoned commercial activity",
+      "It is using a grant rather than earning value",
+      "It is combining revenue models to monetise different aspects of its audience and service",
+      "It is no longer part of the media marketplace"
+    ],
+    "a": 2,
+    "h": "Different revenue streams can be combined, depending on the platform's design."
+  },
+  {
+    "q": "How can social media contribute to value creation for a film project before release?",
+    "o": [
+      "It replaces the need to develop the film",
+      "It can build awareness, stimulate audience interaction and provide signals about audience interest",
+      "It guarantees that the film will be profitable",
+      "It transfers the film's copyright to followers"
+    ],
+    "a": 1,
+    "h": "Social media can support engagement and help producers observe audience responses."
+  },
+  {
+    "q": "A producer tracks comments, shares and audience discussions around a teaser campaign. What can these interactions usefully provide?",
+    "o": [
+      "Proof of the film's final profit",
+      "Evidence that every commenter will buy a ticket",
+      "Automatic permission to use commenters' images in the film",
+      "Signals about audience response, interest and possible promotional opportunities"
+    ],
+    "a": 3,
+    "h": "Engagement data can inform marketing, but should not be confused with confirmed sales."
+  },
+  {
+    "q": "What is one potential commercial use of audience data in multimedia production?",
+    "o": [
+      "To inform commissioning, targeting, product design and distribution decisions",
+      "To replace all creative judgement with an algorithm",
+      "To establish copyright ownership without written records",
+      "To make every viewer pay the same price"
+    ],
+    "a": 0,
+    "h": "Audience information can help an enterprise understand demand and tailor its offering."
+  },
+  {
+    "q": "Why does diversity and inclusion matter to the film-multimedia marketplace described in the study guide?",
+    "o": [
+      "It requires all productions to tell the same story",
+      "It removes the need for market research",
+      "It responds to audience demand and social expectations for varied representation and narratives",
+      "It applies only to publicly funded productions"
+    ],
+    "a": 2,
+    "h": "The guide links representation to social movements and audience demand."
+  },
+  {
+    "q": "A producer wants to reach a niche audience that is poorly served by mainstream cinema. Which OTT benefit is most relevant?",
+    "o": [
+      "OTT platforms prohibit specialised content",
+      "Digital catalogues can make niche genres and diverse voices more accessible to interested audiences",
+      "Niche content cannot be monetised online",
+      "A niche audience must always be larger than a mass audience"
+    ],
+    "a": 1,
+    "h": "Online distribution can make specialised content easier to discover and access."
+  },
+  {
+    "q": "How can virtual reality create a different form of audience engagement from conventional film viewing?",
+    "o": [
+      "It requires every viewer to become a professional filmmaker",
+      "It removes the need for a story or designed experience",
+      "It is simply another term for subscription video",
+      "It can place users within an interactive or immersive audiovisual environment"
+    ],
+    "a": 3,
+    "h": "VR can alter the relationship between the audience and the mediated environment."
+  },
+  {
+    "q": "Which example most clearly illustrates the use of augmented reality in a multimedia experience?",
+    "o": [
+      "A mobile device overlays digital information or imagery onto a view of the physical environment",
+      "A viewer watches a film on a conventional television screen",
+      "A cinema sells tickets through a website",
+      "A producer uploads a screenplay as a PDF"
+    ],
+    "a": 0,
+    "h": "AR adds digital elements to a view of the real world."
+  },
+  {
+    "q": "A production company uses AI-assisted editing tools to organise footage and identify possible cuts. Which conclusion is most appropriate?",
+    "o": [
+      "The tool automatically owns the finished film",
+      "The editor is no longer responsible for reviewing the result",
+      "AI can support parts of the workflow, while creative judgement and quality control remain important",
+      "The production no longer needs to budget for post-production"
+    ],
+    "a": 2,
+    "h": "The guide describes AI as reshaping processes, not eliminating human responsibility."
+  },
+  {
+    "q": "Why can technological innovation make film production more accessible to smaller enterprises?",
+    "o": [
+      "It guarantees that smaller companies will outperform major studios",
+      "It can lower some barriers to production and provide tools previously available mainly to larger organisations",
+      "It eliminates the need for trained personnel",
+      "It removes the need to secure financing"
+    ],
+    "a": 1,
+    "h": "Technology can reduce certain barriers, though resources and expertise still matter."
+  },
+  {
+    "q": "A new production technology is technically impressive but incompatible with the company's existing workflow and staff capabilities. What should management consider?",
+    "o": [
+      "Whether the technology has received online attention",
+      "Whether competitors have posted about it",
+      "Whether the technology has a memorable brand name",
+      "The costs of integration, training, workflow changes and the actual value it adds"
+    ],
+    "a": 3,
+    "h": "Adoption needs to account for organisational readiness, not novelty alone."
+  },
+  {
+    "q": "How can global competition affect the pricing decisions of a local film enterprise?",
+    "o": [
+      "It may place pressure on pricing and positioning as audiences compare local offerings with international alternatives",
+      "It prevents local producers from setting any prices",
+      "It makes audience willingness to pay identical across countries",
+      "It guarantees that local content will be cheaper than imported content"
+    ],
+    "a": 0,
+    "h": "Competition changes the alternatives available to audiences."
+  },
+  {
+    "q": "What is the economic significance of demand uncertainty during film development?",
+    "o": [
+      "Demand is always fixed once a screenplay is completed",
+      "A producer can calculate exact revenue from the number of cast members",
+      "Producers commit resources before knowing with certainty how audiences will respond",
+      "Uncertainty affects only the film's visual style"
+    ],
+    "a": 2,
+    "h": "The project involves investment before the final market response is known."
+  },
+  {
+    "q": "If the supply of similar films increases while audience demand remains broadly unchanged, what pressure may arise?",
+    "o": [
+      "Every film will automatically earn more",
+      "Greater competition for audience attention and spending may reduce the returns available to individual titles",
+      "The market ceases to operate",
+      "Copyright protection becomes unnecessary"
+    ],
+    "a": 1,
+    "h": "More competing offerings are seeking the attention and spending of a relatively stable audience."
+  },
+  {
+    "q": "Why should a producer consider price sensitivity when choosing a distribution or access model?",
+    "o": [
+      "All audiences respond identically to every price",
+      "Price has no relationship to demand for digital content",
+      "Price sensitivity determines who owns the screenplay",
+      "Different audience groups may respond differently to changes in price or payment structure"
+    ],
+    "a": 3,
+    "h": "The audience's willingness and ability to pay influence demand."
+  },
+  {
+    "q": "A platform lowers the price of a rental but earns more total revenue because substantially more viewers purchase access. Which concept does this illustrate?",
+    "o": [
+      "The relationship between price, quantity demanded and total revenue",
+      "A complete absence of demand",
+      "A copyright transfer",
+      "A fixed-cost accounting error"
+    ],
+    "a": 0,
+    "h": "The revenue outcome depends on how strongly quantity responds to the price change."
+  },
+  {
+    "q": "A producer releases a film with a strong local following but has no plan for subtitling, localisation or international promotion. What opportunity may be missed?",
+    "o": [
+      "The right to register the production company",
+      "The ability to pay crew wages",
+      "Potential access to audiences in other language and cultural markets",
+      "The legal existence of the original screenplay"
+    ],
+    "a": 2,
+    "h": "International reach may require adapting access and promotion to different audiences."
+  },
+  {
+    "q": "Why can global distribution create regulatory challenges for an OTT platform?",
+    "o": [
+      "Every country has identical copyright and content rules",
+      "Different territories may apply different rules to content, licensing and copyright",
+      "Global distribution is exempt from local law",
+      "Regulatory requirements apply only to theatrical films"
+    ],
+    "a": 1,
+    "h": "The study guide notes that international rules can complicate distribution."
+  },
+  {
+    "q": "A production company wants to exploit a documentary through cinemas, television, educational licences and online platforms. What should it do before promising the same rights to multiple buyers?",
+    "o": [
+      "Assume that every buyer can receive unrestricted exclusive rights",
+      "Ignore the documentary's underlying source materials",
+      "Transfer all rights to the first buyer without reviewing the offer",
+      "Map the rights it controls and allocate compatible media, territories, terms and exclusivity carefully"
+    ],
+    "a": 3,
+    "h": "A rights plan prevents conflicting promises and helps maximise legitimate exploitation."
+  },
+  {
+    "q": "Which statement best explains how a film can create cultural value even when its direct financial return is limited?",
+    "o": [
+      "It may contribute to representation, collective memory, discussion and understanding beyond its immediate earnings",
+      "Cultural value is identical to box-office revenue",
+      "A film has no value unless it attracts advertisers",
+      "Artistic value can be measured only by production cost"
+    ],
+    "a": 0,
+    "h": "The course treats value as economic, cultural, social and artistic."
+  },
+  {
+    "q": "A producer chooses a commercially promising concept but modifies its themes to appeal to the widest possible audience. What tension from the course guide is illustrated?",
+    "o": [
+      "The difference between a location release and a cast release",
+      "The possible conflict between marketability and artistic integrity",
+      "The distinction between debt and equity financing",
+      "The relationship between a film's running time and its frame rate"
+    ],
+    "a": 1,
+    "h": "The guide notes that prioritising mass-market appeal can affect creative expression."
+  },
+  {
+    "q": "Before registering a film production company, why should its founders define the type of services and projects it intends to undertake?",
+    "o": [
+      "It helps determine the enterprise's structure, resources and market position",
+      "It guarantees that every proposed film will receive funding",
+      "It removes the need to identify potential clients",
+      "It allows the founders to avoid preparing financial records"
+    ],
+    "a": 0,
+    "h": "The purpose and scope of a business should guide its establishment."
+  },
+  {
+    "q": "Which document most directly sets out a production company's objectives, target market, operating plan and financial expectations?",
+    "o": [
+      "A business plan",
+      "A performer release",
+      "A distribution cue sheet",
+      "A post-production continuity report"
+    ],
+    "a": 0,
+    "h": "It brings the enterprise's commercial and operational intentions together."
+  },
+  {
+    "q": "A group of filmmakers wants to establish a company but has not investigated demand for its services. What should it do before committing substantial resources?",
+    "o": [
+      "Purchase production equipment immediately",
+      "Recruit a full crew for an unconfirmed project",
+      "Conduct market research and assess the intended customers",
+      "Set salaries without estimating likely income"
+    ],
+    "a": 2,
+    "h": "Understand the market before making major commitments."
+  },
+  {
+    "q": "Why is a clear ownership arrangement important when two or more people establish a production company?",
+    "o": [
+      "It guarantees equal creative ability among the founders",
+      "It clarifies each founder's stake, responsibilities and decision-making rights",
+      "It removes the need for written contracts with clients",
+      "It ensures that all future projects make a profit"
+    ],
+    "a": 1,
+    "h": "It reduces uncertainty about who owns and controls the enterprise."
+  },
+  {
+    "q": "Which consideration is most relevant when choosing a legal form for a production enterprise?",
+    "o": [
+      "Ownership, liability, taxation and the intended scale of operations",
+      "The preferred colour scheme for the company's logo",
+      "The number of scenes in its first film",
+      "The personal popularity of its proposed director"
+    ],
+    "a": 0,
+    "h": "The legal form affects ownership, governance and responsibility."
+  },
+  {
+    "q": "A production company begins operating without separating company money from the owner's personal funds. What difficulty may follow?",
+    "o": [
+      "The enterprise's financial position and personal transactions become difficult to distinguish",
+      "The company automatically loses its copyright",
+      "The company becomes exempt from tax obligations",
+      "The owner can no longer negotiate contracts"
+    ],
+    "a": 0,
+    "h": "Sound records require a clear distinction between business and personal transactions."
+  },
+  {
+    "q": "Why should a newly established production company identify its core competencies?",
+    "o": [
+      "To ensure it undertakes every kind of production work",
+      "To focus its resources on activities in which it can offer credible value",
+      "To avoid responding to changes in client demand",
+      "To replace the need for a marketing strategy"
+    ],
+    "a": 1,
+    "h": "Core competencies help an enterprise decide where it can compete."
+  },
+  {
+    "q": "A small company has limited capital but receives requests for editing, production management and equipment rental. Which response is most commercially cautious?",
+    "o": [
+      "Assess demand, costs and capacity before deciding which services to offer",
+      "Accept every request regardless of available staff",
+      "Buy all equipment required for every possible service",
+      "Set prices below cost to attract as many clients as possible"
+    ],
+    "a": 0,
+    "h": "Growth should match the enterprise's actual resources."
+  },
+  {
+    "q": "What is the main purpose of an organisational structure in a production enterprise?",
+    "o": [
+      "To determine the artistic meaning of every film",
+      "To define roles, reporting relationships and the allocation of responsibilities",
+      "To guarantee that departments never disagree",
+      "To replace project schedules and budgets"
+    ],
+    "a": 1,
+    "h": "It clarifies how work and authority are arranged."
+  },
+  {
+    "q": "A producer assigns two people to approve the same expenditure, while no one is responsible for monitoring the production schedule. Which management problem is evident?",
+    "o": [
+      "Excessive audience segmentation",
+      "Overlapping distribution windows",
+      "Unclear allocation of authority and responsibility",
+      "Insufficient copyright duration"
+    ],
+    "a": 2,
+    "h": "The problem concerns accountability for management functions."
+  },
+  {
+    "q": "Why should a production company distinguish between permanent staff and project-based crew?",
+    "o": [
+      "Their employment needs, costs and engagement periods may differ",
+      "Project-based crew cannot be covered by written agreements",
+      "Permanent staff cannot participate in creative work",
+      "Only permanent staff can contribute to a film's value"
+    ],
+    "a": 0,
+    "h": "Film enterprises combine continuing functions with temporary project teams."
+  },
+  {
+    "q": "A company has several projects in development but no confirmed production dates. What is a sensible staffing approach?",
+    "o": [
+      "Employ the full crew for every project immediately",
+      "Retain essential management capacity and engage additional crew when projects are secured",
+      "Avoid keeping any administrative staff",
+      "Treat all proposed projects as completed productions"
+    ],
+    "a": 1,
+    "h": "Staffing should reflect ongoing operations and uncertain project activity."
+  },
+  {
+    "q": "Which management activity is most directly concerned with ensuring that departments complete their tasks in the required sequence?",
+    "o": [
+      "Copyright registration",
+      "Audience measurement",
+      "Brand positioning",
+      "Coordination"
+    ],
+    "a": 3,
+    "h": "It links separate contributions so production proceeds as planned."
+  },
+  {
+    "q": "Why should a producer establish a reporting system for project expenditure?",
+    "o": [
+      "To prevent financiers from asking about the project",
+      "To make the final production cost impossible to calculate",
+      "To transfer all financial responsibility to the editor",
+      "To compare actual spending with the approved budget and identify variances"
+    ],
+    "a": 3,
+    "h": "Regular reporting identifies budget deviations."
+  },
+  {
+    "q": "A production enterprise earns income irregularly because projects are commissioned at different times. Which financial practice is especially important?",
+    "o": [
+      "Assuming that projected contracts will all pay immediately",
+      "Spending all receipts as soon as they arrive",
+      "Ignoring payment schedules when preparing budgets",
+      "Maintaining cash-flow forecasts and reserves for operating expenses"
+    ],
+    "a": 3,
+    "h": "Irregular income makes the timing of receipts and payments important."
+  },
+  {
+    "q": "Why is working capital necessary for a film production enterprise?",
+    "o": [
+      "It determines the film's genre and narrative structure",
+      "It gives the company automatic ownership of performers' work",
+      "It replaces the need for long-term business planning",
+      "It helps meet short-term operating obligations while income is pending"
+    ],
+    "a": 3,
+    "h": "It concerns funds available for day-to-day operations."
+  },
+  {
+    "q": "A company owns equipment that is rarely used and is expensive to maintain. What should management examine?",
+    "o": [
+      "Whether ownership remains more economical than renting or outsourcing",
+      "Whether the equipment can be listed as the film's lead character",
+      "Whether the equipment removes the need for insurance",
+      "Whether the company should stop preparing project budgets"
+    ],
+    "a": 0,
+    "h": "Compare the full costs and benefits of owning an asset with alternatives."
+  },
+  {
+    "q": "What is the main purpose of insurance in film and multimedia production?",
+    "o": [
+      "To guarantee that a production will earn its projected revenue",
+      "To prevent every accident or delay from occurring",
+      "To replace contracts with cast and crew",
+      "To transfer specified financial risks arising from covered events"
+    ],
+    "a": 3,
+    "h": "Insurance can reduce financial consequences of specified risks."
+  },
+  {
+    "q": "A producer identifies possible location delays, equipment damage and the unavailability of a lead actor. What should follow this identification?",
+    "o": [
+      "Remove all contingency from the budget",
+      "Assess the likelihood and impact of each risk and plan responses",
+      "Assume that the risks cannot affect the project",
+      "Publish the risk list as the film's marketing synopsis"
+    ],
+    "a": 1,
+    "h": "Risk management involves more than naming possible problems."
+  },
+  {
+    "q": "Which of the following best illustrates a contingency plan?",
+    "o": [
+      "Increasing the film's ticket price after production is complete",
+      "Changing the copyright owner without an agreement",
+      "Arranging an alternative location if the approved site becomes unavailable",
+      "Replacing the business plan with a poster"
+    ],
+    "a": 2,
+    "h": "A contingency is a prepared response to a foreseeable disruption."
+  },
+  {
+    "q": "Why should a production company evaluate the creditworthiness of a prospective client?",
+    "o": [
+      "To determine whether the client's preferred genre is fashionable",
+      "To estimate the risk that payment for its services may be delayed or not received",
+      "To establish who owns the film's underlying story",
+      "To calculate the number of camera angles required"
+    ],
+    "a": 1,
+    "h": "The concern is whether the client will meet payment obligations."
+  },
+  {
+    "q": "A company repeatedly accepts projects with low fees, extensive revisions and uncertain payment terms. Which business weakness does this suggest?",
+    "o": [
+      "Excessive reliance on exhibition revenue",
+      "Poor client and contract selection",
+      "Overprotection of intellectual property",
+      "A shortage of potential film genres"
+    ],
+    "a": 1,
+    "h": "Commercial sustainability depends partly on selecting workable engagements."
+  },
+  {
+    "q": "What is the purpose of a break-even analysis for a production enterprise?",
+    "o": [
+      "To identify the ideal cast for a feature film",
+      "To determine the moral message of a documentary",
+      "To establish the duration of a copyright licence",
+      "To estimate the level of revenue needed to cover its costs"
+    ],
+    "a": 3,
+    "h": "It relates costs, revenue and the point at which neither profit nor loss is made."
+  },
+  {
+    "q": "A producer compares two projects with similar expected revenue, but one requires much higher upfront expenditure. Which additional measure would improve the comparison?",
+    "o": [
+      "The number of names appearing in each film's credits",
+      "The timing and risk of cash flows as well as total costs",
+      "The colour palette proposed by each production designer",
+      "The length of each project's working title"
+    ],
+    "a": 1,
+    "h": "A comparison should consider when money is spent and received."
+  },
+  {
+    "q": "Why should a production company avoid relying on a single source of income?",
+    "o": [
+      "It guarantees that all projects will have identical audiences",
+      "It eliminates the need to monitor expenses",
+      "Diversified income can reduce dependence on one client, project or market",
+      "It prevents the enterprise from entering partnerships"
+    ],
+    "a": 2,
+    "h": "A narrow income base makes a company vulnerable."
+  },
+  {
+    "q": "A company earns most of its income from one broadcaster, which changes its commissioning policy. What is the immediate strategic concern?",
+    "o": [
+      "The company's films automatically enter the public domain",
+      "The company no longer needs to market its services",
+      "The company is guaranteed access to international distribution",
+      "The company's revenue is exposed to the decisions of one major customer"
+    ],
+    "a": 3,
+    "h": "Customer concentration creates commercial dependence."
+  },
+  {
+    "q": "Which factor should be considered when setting the price of a production service?",
+    "o": [
+      "The producer's personal preference alone",
+      "The runtime of the company's most recent film only",
+      "The number of followers on the producer's private account",
+      "The cost of delivering the service, market conditions and the value offered to the client"
+    ],
+    "a": 3,
+    "h": "Pricing relates to delivery economics and market conditions."
+  },
+  {
+    "q": "A producer quotes a fee that covers shooting days but excludes preparation, editing and delivery. What is the likely result?",
+    "o": [
+      "The client automatically receives copyright ownership",
+      "The project becomes exempt from contractual obligations",
+      "The production is guaranteed to finish ahead of schedule",
+      "The company may underestimate the full cost of providing the service"
+    ],
+    "a": 3,
+    "h": "A quote should account for the complete scope of work."
+  },
+  {
+    "q": "What is the main commercial purpose of a company's portfolio or showreel?",
+    "o": [
+      "To replace all written proposals and contracts",
+      "To demonstrate its capabilities and provide evidence of previous work",
+      "To guarantee that prospective clients will commission it",
+      "To disclose confidential details of every former client"
+    ],
+    "a": 1,
+    "h": "It provides practical evidence of what the enterprise can deliver."
+  },
+  {
+    "q": "Why should a production enterprise maintain relationships with distributors, broadcasters and platforms?",
+    "o": [
+      "They remove the need to understand audience preferences",
+      "They guarantee that every project will be acquired",
+      "These relationships can create routes to audiences and commercial opportunities",
+      "They transfer all production costs to the distributor"
+    ],
+    "a": 2,
+    "h": "Industry relationships can support access to markets and buyers."
+  },
+  {
+    "q": "A producer has a completed film but has not identified who will acquire, exhibit or otherwise reach its intended audience. Which planning weakness is most apparent?",
+    "o": [
+      "Distribution has not been integrated adequately into the project plan",
+      "The film's cast has not been assigned a company shareholding",
+      "The production company has overestimated its office space",
+      "The film's copyright has necessarily expired"
+    ],
+    "a": 0,
+    "h": "A completed work still needs a route to its audience."
+  },
+  {
+    "q": "Why should a producer understand the bargaining position of a distributor before negotiating?",
+    "o": [
+      "It allows the producer to ignore the distributor's market reach",
+      "It removes the need to define the rights being licensed",
+      "It guarantees that the distributor will accept every demand",
+      "It helps the producer assess the terms, alternatives and value of the proposed deal"
+    ],
+    "a": 3,
+    "h": "Negotiation is stronger when each party understands its alternatives."
+  },
+  {
+    "q": "A distributor requests worldwide rights for a long period, while the producer expects to exploit some territories independently. What should be clarified?",
+    "o": [
+      "The number of staff employed by the distributor",
+      "The producer's preferred editing software",
+      "The precise territories, duration, media and exclusivity of the rights granted",
+      "The order in which the film's scenes were shot"
+    ],
+    "a": 2,
+    "h": "Rights grants should be defined by scope."
+  },
+  {
+    "q": "Which issue should be addressed when a producer appoints a sales agent?",
+    "o": [
+      "The private social-media passwords of the cast",
+      "The director's unrelated personal investments",
+      "The agent's authority, commission, expenses, reporting and duration of appointment",
+      "The number of rehearsals held during pre-production"
+    ],
+    "a": 2,
+    "h": "The agreement should define the agent's authority and the terms of engagement."
+  },
+  {
+    "q": "A film project has several potential funders, each with different priorities. What should the producer do?",
+    "o": [
+      "Match the project's funding approach to each funder's objectives and conditions",
+      "Send every funder an identical budget without explanation",
+      "Promise every funder exclusive control over the same rights",
+      "Avoid checking eligibility until after the funds are received"
+    ],
+    "a": 0,
+    "h": "Applications should be tailored to the funder's requirements."
+  },
+  {
+    "q": "Why is a funding plan stronger when it identifies more than one plausible source of finance?",
+    "o": [
+      "It can reduce dependence on a single funder and expose any remaining financing gap",
+      "It guarantees that all sources will approve the project",
+      "It removes the need to disclose other financial contributions",
+      "It ensures that the producer can spend funds without restrictions"
+    ],
+    "a": 0,
+    "h": "A financing plan should show how the project can be funded if one source is unavailable."
+  },
+  {
+    "q": "A producer receives conditional approval for a grant, but the project still lacks enough money to proceed. What should the producer recognise?",
+    "o": [
+      "The grant approval automatically covers every production expense",
+      "The project should begin before the grant conditions are reviewed",
+      "The project is not fully financed until the remaining funding gap is addressed",
+      "The producer can treat the proposed grant as earned box-office revenue"
+    ],
+    "a": 2,
+    "h": "Partial support is not the same as a complete financing package."
+  },
+  {
+    "q": "What is the importance of a financing schedule in a production proposal?",
+    "o": [
+      "It determines the sequence in which scenes appear in the film",
+      "It assigns copyright to the actors in order of appearance",
+      "It shows when funds are expected and when project expenses must be paid",
+      "It replaces the production timetable"
+    ],
+    "a": 2,
+    "h": "It connects funding availability with the timing of expenditure."
+  },
+  {
+    "q": "A co-production agreement gives each partner a share of revenue but does not define which costs may be deducted first. What uncertainty remains?",
+    "o": [
+      "Which camera format must be used for every scene",
+      "How gross receipts will be converted into distributable net proceeds",
+      "Whether the project has a target audience",
+      "Who is responsible for obtaining any required rights"
+    ],
+    "a": 1,
+    "h": "Revenue-sharing terms need a clear accounting basis."
+  },
+  {
+    "q": "Why should co-producers agree on approval procedures for major budget changes?",
+    "o": [
+      "To prevent disputes over spending commitments and each partner's authority",
+      "To ensure that no partner can ever suggest creative changes",
+      "To make the original budget legally irrelevant",
+      "To avoid keeping records of additional expenditure"
+    ],
+    "a": 0,
+    "h": "A change-control process clarifies how significant decisions are authorised."
+  },
+  {
+    "q": "Two partners disagree about whether a co-produced film should prioritise local or international audiences. Which agreement area may help resolve the issue?",
+    "o": [
+      "The project's agreed creative, marketing and distribution strategy",
+      "The personal hobbies of the partners",
+      "The order of the production company's office furniture",
+      "The film's camera serial numbers"
+    ],
+    "a": 0,
+    "h": "Partners should agree how audience positioning and exploitation decisions will be made."
+  },
+  {
+    "q": "What should a producer examine before accepting an in-kind contribution from a co-production partner?",
+    "o": [
+      "Whether it can be excluded from all project records",
+      "Whether it automatically grants the partner complete copyright ownership",
+      "Its agreed value, usefulness to the project and effect on each partner's contribution",
+      "Whether it removes the need to agree profit shares"
+    ],
+    "a": 2,
+    "h": "Non-cash contributions still need to be understood and accounted for."
+  },
+  {
+    "q": "A project proposal contains an attractive concept but no evidence that the team can deliver it. Which proposal component is weakest?",
+    "o": [
+      "The production plan and demonstration of the team's capacity",
+      "The project's working title",
+      "The choice of a typeface for the cover page",
+      "The number of alternative taglines"
+    ],
+    "a": 0,
+    "h": "Funders and partners need confidence that the work is achievable."
+  },
+  {
+    "q": "Why should a producer include measurable outcomes in a grant-oriented proposal?",
+    "o": [
+      "They guarantee positive reviews from critics",
+      "They allow the funder and project team to assess whether stated objectives have been achieved",
+      "They replace the need for a project budget",
+      "They allow the producer to avoid reporting on activities"
+    ],
+    "a": 1,
+    "h": "Outcomes connect the project's aims with evidence of performance."
+  },
+  {
+    "q": "A project meets its delivery deadline but spends far more than its approved budget. How should its performance be assessed?",
+    "o": [
+      "As automatically successful because the deadline was met",
+      "By considering both delivery results and financial performance",
+      "As automatically profitable because the film was completed",
+      "Only by counting the number of crew members"
+    ],
+    "a": 1,
+    "h": "Project performance has more than one dimension."
+  },
+  {
+    "q": "A production company repeatedly completes individual films successfully but cannot meet its own rent, salaries and administrative costs between projects. What does this reveal?",
+    "o": [
+      "The company has no need for a business model",
+      "The films must all have defective copyright",
+      "The company is necessarily earning excessive distribution revenue",
+      "Project success has not translated into sustainable enterprise management"
+    ],
+    "a": 3,
+    "h": "The company must be assessed separately from any single production."
+  },
+  {
+    "q": "A case study shows that a film had a strong concept, but weak planning caused repeated delays and rising costs. Which lesson is most defensible?",
+    "o": [
+      "A strong concept makes planning unnecessary",
+      "Cost increases are always evidence of artistic quality",
+      "A production should avoid monitoring its schedule",
+      "Creative promise must be supported by effective production and financial management"
+    ],
+    "a": 3,
+    "h": "The case links creative ideas with the systems needed to realise them."
+  },
+  {
+    "q": "When comparing a successful enterprise with a distressed one, why should the analyst examine management decisions as well as market conditions?",
+    "o": [
+      "Market conditions have no influence on production businesses",
+      "Enterprise outcomes may reflect both external pressures and internal choices",
+      "Management decisions are unrelated to financial performance",
+      "A case study should consider only the film's cast"
+    ],
+    "a": 1,
+    "h": "A balanced case distinguishes the environment from the organisation's response."
+  },
+  {
+    "q": "A company expands rapidly by accepting more projects than its management team can supervise. Which danger is most immediate?",
+    "o": [
+      "Its copyright automatically becomes invalid",
+      "Its target audience will necessarily become smaller",
+      "Operational capacity may fail to keep pace with the company's growth",
+      "Its distribution rights will transfer to competitors"
+    ],
+    "a": 2,
+    "h": "Growth strains an enterprise when systems and resources do not keep pace."
+  },
+  {
+    "q": "A production enterprise wants to remain viable during periods when no film is in active production. Which approach is most likely to help?",
+    "o": [
+      "Retain all project crew on full-time salaries regardless of workload",
+      "Stop marketing the company until the next film is financed",
+      "Develop complementary services and manage reserves for periods between projects",
+      "Treat proposed projects as guaranteed income"
+    ],
+    "a": 2,
+    "h": "A company needs a plan for ongoing operations between shoots."
+  }
 ];
